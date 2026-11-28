@@ -89,7 +89,9 @@ html[data-theme="dark"] .lineup-note{background:rgba(76,194,90,.12)}
 html[data-theme="dark"] .lineup-alert{background:rgba(242,140,40,.14)}
 table{width:100%;border-collapse:collapse;font-size:.92rem}
 th,td{text-align:left;padding:8px 9px;border-bottom:1px solid var(--line);vertical-align:top;hyphens:manual}
-th{color:var(--mut);font-weight:650;font-size:.82rem;text-transform:uppercase;letter-spacing:.03em}
+th{color:var(--mut);font-weight:650;font-size:.76rem;text-transform:uppercase;letter-spacing:.02em;white-space:nowrap;word-break:normal;overflow-wrap:normal}
+th,td{word-break:normal;overflow-wrap:normal}
+table.rt td[data-l="Ημ/νία"],table.rt td[data-l="Απόδ."]{white-space:nowrap}
 .tw{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:12px}
 .kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:16px 0}
 .kpi div{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px 14px 12px;box-shadow:var(--card-shadow)}
