@@ -160,5 +160,11 @@
  ],
  "generator": "llm+editor",
  "model": "cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast",
- "edited_at": "2026-11-28T15:43:41+02:00"
+ "edited_at": "2026-11-28T15:43:41+02:00",
+ "lineup_notes": {
+  "d7172d2f4df7": {
+   "kind": "ok",
+   "text": "Ενδεκάδες επιβεβαιώθηκαν (16:39), χωρίς σημαντικές απουσίες."
+  }
+ }
 }
