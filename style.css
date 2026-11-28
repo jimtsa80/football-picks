@@ -120,6 +120,17 @@ html[data-theme="dark"] .sec-goals .sec-pill{color:#8FE09A}
 .sec-block h2{display:flex;align-items:center;gap:10px;margin-top:0}
 .sec-block h2:before{content:"";width:6px;height:1.1em;border-radius:3px;background:var(--blue)}
 .sec-block.sec-goals h2:before{background:var(--green)}
+.recap{margin:30px 0 8px;padding:14px 16px 12px;border-radius:var(--radius);background:var(--card);border:1px solid var(--line);
+  border-left:6px solid var(--navy);box-shadow:var(--card-shadow)}
+html[data-theme="dark"] .recap{border-left-color:var(--acc)}
+.recap h2{margin:0 0 .2em;font-size:1.15rem}
+.recap h3{margin:.9em 0 .3em;font-size:.95rem;color:var(--mut);font-weight:650}
+.recap .rc-sum{margin:.15em 0 .5em;font-size:.95rem}
+.recap table{font-size:.9rem}.recap td.num,.recap th.num{text-align:right;white-space:nowrap}
+.recap .pos{color:var(--ok);font-weight:700}.recap .neg{color:var(--bad);font-weight:700}
+.recap th,.recap td{overflow-wrap:normal;word-break:normal}
+@media(max-width:520px){.recap table{font-size:.8rem}.recap th,.recap td{padding:6px 5px}.recap .hide-sm{display:none}}
+.recap .paused{margin:.7em 0 0;padding:8px 12px;border-radius:10px;border:1px solid rgba(242,140,40,.5);background:rgba(242,140,40,.10);font-size:.9rem}
 .rg{margin:28px 0 0;padding:14px 16px;border:1px solid rgba(242,140,40,.55);background:rgba(242,140,40,.08);border-radius:var(--radius);font-size:.9rem;max-width:100%}
 footer{border-top:1px solid var(--line);margin-top:40px;padding:18px 0 44px;color:var(--mut);font-size:.85rem;background:rgba(15,42,74,.03)}
 html[data-theme="dark"] footer{background:rgba(0,0,0,.2)}
