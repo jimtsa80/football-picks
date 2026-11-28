@@ -125,6 +125,16 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:18px 0 44px;colo
 html[data-theme="dark"] footer{background:rgba(0,0,0,.2)}
 svg{width:100%;height:auto;display:block}
 ul{padding-left:1.15em}
+@media(max-width:640px){
+  table:not(.rt){font-size:.84rem}table:not(.rt) th{white-space:nowrap;letter-spacing:0;font-size:.72rem}table:not(.rt) th,table:not(.rt) td{padding:7px 6px}
+  table.rt,table.rt tbody,table.rt tr,table.rt td{display:block;width:100%}
+  table.rt tr:first-child{display:none}
+  table.rt tr{border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:0 0 10px}
+  table.rt td{display:flex;justify-content:space-between;gap:12px;border:0;padding:4px 0;text-align:right}
+  table.rt td:before{content:attr(data-l);color:var(--mut);font-size:.8rem;text-align:left;flex:none}
+  table.rt td.rt-m{display:block;text-align:left;font-weight:600;padding-bottom:6px;border-bottom:1px solid var(--line);margin-bottom:4px}
+  table.rt td.rt-m:before{display:none}
+}
 @media(max-width:520px){
   .site-header .w{align-items:flex-start}.site-nav{margin-left:0;width:100%}
   .brand{font-size:1.02rem}
