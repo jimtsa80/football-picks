@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jimtsa80.github.io/football-picks/sitemap.xml
