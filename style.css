@@ -70,7 +70,14 @@ a{color:var(--acc)}a:focus-visible{outline:2px solid var(--green);outline-offset
 .badge-ok{background:rgba(76,194,90,.18);color:var(--ok);border-color:rgba(76,194,90,.4)}
 .badge-warn{background:rgba(242,140,40,.18);color:var(--warn);border-color:rgba(242,140,40,.45)}
 .badge-neu{background:rgba(107,119,133,.14);color:var(--neu);border-color:rgba(107,119,133,.3)}
+.badge-bad{background:rgba(180,35,24,.12);color:var(--bad);border-color:rgba(180,35,24,.4)}
+.badge-norec{font-size:.78rem;padding:4px 11px}
 .badge-meta{background:rgba(15,42,74,.05);color:var(--mut);border-color:var(--line);font-weight:600}
+.sharp-explain{margin:.7em 0 0;padding:10px 13px;border-radius:10px;border:1px solid rgba(180,35,24,.28);
+  border-left:4px solid var(--bad);background:rgba(180,35,24,.07);font-size:.95rem;line-height:1.65;text-align:left;color:var(--fg);max-width:100%}
+.sharp-note{border-left-color:var(--acc);border-color:var(--line);background:rgba(43,123,196,.08)}
+html[data-theme="dark"] .sharp-explain{background:rgba(180,35,24,.16)}
+html[data-theme="dark"] .sharp-note{background:rgba(43,123,196,.14)}
 html[data-theme="dark"] .badge-cat-value{color:#8EC5F0}
 html[data-theme="dark"] .badge-cat-fun{color:#8FE09A}
 html[data-theme="dark"] .badge-cat-fun2{color:#FFC07A}
