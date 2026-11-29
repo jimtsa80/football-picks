@@ -295,7 +295,7 @@ html[data-theme="dark"] .lv-live .lv-min{color:#FFA94D}
 .wl-bar i{display:block}.wl-bar .w{background:var(--ok)}.wl-bar .l{background:var(--bad)}
 .rec-help{font-size:.88rem;color:var(--mut);margin:6px 0 14px}
 .rec-chart{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:10px 8px 4px;box-shadow:var(--card-shadow);margin:10px 0}
-.rec-chart svg{display:block;width:100%;height:auto}
+.rec-chart svg{display:block;width:100%;max-width:600px;height:auto;margin:0 auto}
 .rec-tab{width:100%;border-collapse:collapse;font-size:.94rem;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
 .rec-tab th{font-size:.76rem;color:var(--mut);text-align:left;font-weight:650;padding:8px 10px;border-bottom:1px solid var(--line)}
 .rec-tab td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
