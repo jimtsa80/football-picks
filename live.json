@@ -1,0 +1,161 @@
+{
+ "date": "2026-11-29",
+ "updated_at": "2026-11-29T19:34:10+02:00",
+ "updated_hm": "19:34",
+ "picks": {
+  "fab872db5093": {
+   "st": "ft",
+   "ko": "15:00",
+   "score": "3-1",
+   "min": "",
+   "out": "loss",
+   "locked": true
+  },
+  "28dfe14cd4cd": {
+   "st": "ns",
+   "ko": "19:30",
+   "score": null,
+   "min": "",
+   "out": null,
+   "locked": false
+  },
+  "a2b9be655044": {
+   "st": "ft",
+   "ko": "17:00",
+   "score": "0-4",
+   "min": "",
+   "out": "win",
+   "locked": true
+  },
+  "290f924e1a8e": {
+   "st": "ft",
+   "ko": "14:00",
+   "score": "1-1",
+   "min": "",
+   "out": "loss",
+   "locked": true
+  },
+  "92700bd2345a": {
+   "st": "ht",
+   "ko": "18:30",
+   "score": "0-4",
+   "min": "Ημίχρ.",
+   "out": "loss",
+   "locked": false
+  },
+  "bc08e322a88c": {
+   "st": "ft",
+   "ko": "14:30",
+   "score": "1-1",
+   "min": "",
+   "out": "loss",
+   "locked": true
+  },
+  "2d96202571d9": {
+   "st": "ns",
+   "ko": "20:15"
+  },
+  "e0ed2b902dd2": {
+   "st": "ns",
+   "ko": "22:00"
+  },
+  "4397b833d5d2": {
+   "st": "ft",
+   "ko": "16:00",
+   "score": "0-0",
+   "min": "",
+   "out": "win",
+   "locked": true
+  },
+  "092511ab7005": {
+   "st": "ft",
+   "ko": "16:00",
+   "score": "0-1",
+   "min": "",
+   "out": "win",
+   "locked": true
+  },
+  "9efb53bb2258": {
+   "st": "ns",
+   "ko": "22:00"
+  },
+  "f68307934e29": {
+   "st": "ft",
+   "ko": "16:00",
+   "score": "0-2",
+   "min": "",
+   "out": "win",
+   "locked": true
+  },
+  "a0c200992d62": {
+   "st": "ft",
+   "ko": "15:30",
+   "score": "1-1",
+   "min": "",
+   "out": "win",
+   "locked": true
+  },
+  "1c85184eebae": {
+   "st": "ns",
+   "ko": "20:30"
+  },
+  "ece6c5448b73": {
+   "st": "live",
+   "ko": "19:00",
+   "score": "0-0",
+   "min": "29′",
+   "out": "win",
+   "locked": false
+  },
+  "e1c8d5cf3573": {
+   "st": "ns",
+   "ko": "22:00"
+  },
+  "240602ef0e2e": {
+   "st": "ft",
+   "ko": "17:00",
+   "score": "0-4",
+   "min": "",
+   "out": "loss",
+   "locked": true
+  },
+  "718e2632132a": {
+   "st": "ft",
+   "ko": "16:05",
+   "score": "1-2",
+   "min": "",
+   "out": "win",
+   "locked": true
+  },
+  "8a79ddc982c6": {
+   "st": "ft",
+   "ko": "17:30",
+   "score": "1-0",
+   "min": "",
+   "out": "loss",
+   "locked": true
+  },
+  "f6e376ede9c2": {
+   "st": "live",
+   "ko": "18:00",
+   "score": "2-0",
+   "min": "70′",
+   "out": "loss",
+   "locked": false
+  }
+ },
+ "summary": {
+  "won": 4,
+  "lost": 3,
+  "running": 1,
+  "not_started": 4,
+  "total": 12
+ },
+ "summary_all": {
+  "won": 6,
+  "lost": 5,
+  "running": 3,
+  "not_started": 6,
+  "total": 20
+ }
+}

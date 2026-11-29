@@ -202,9 +202,9 @@ html[data-theme="dark"] .sort-btn[aria-pressed="true"]{background:var(--acc);bor
 .ts-ko{display:inline-flex;flex-direction:column;align-items:center;min-width:3.4em;padding:3px 7px;border-radius:10px;
   background:var(--header);color:var(--header-fg);font-weight:750;font-variant-numeric:tabular-nums;line-height:1.1}
 .ts-ko small{font-size:.6rem;font-weight:600;opacity:.75;text-transform:uppercase;letter-spacing:.04em}
-.today-sum .ts-match a{font-weight:700;color:var(--fg);text-decoration:none!important}
+.today-sum .ts-match a,.today-sum td.c-match a{font-weight:700;color:var(--fg);text-decoration:none!important}
 .ts-table td.c-nums{white-space:nowrap}
-.today-sum .ts-match a:hover{text-decoration:underline}
+.today-sum .ts-match a:hover,.today-sum td.c-match a:hover{text-decoration:underline}
 .ts-table .badge,.ts-selt{white-space:nowrap}
 .ts-table td.c-sel{white-space:nowrap}
 .ts-lg{display:block;color:var(--mut);font-size:.76rem;margin-top:1px}
@@ -253,3 +253,34 @@ details.legacy .card{opacity:.92}
 .sharp-note{font-size:.84rem;color:var(--mut);margin-top:6px}
 .sort-btn{white-space:nowrap}
 @media (max-width:520px){.sort-btn{flex:1 1 auto;padding-left:10px;padding-right:10px;font-size:.86rem}}
+
+.today-sum:not(.has-live) .c-live{display:none}
+.ts-table td.c-live{white-space:nowrap}
+.lv{display:inline-flex;align-items:center;gap:5px;font-size:.84rem;font-variant-numeric:tabular-nums}
+.lv-ic{font-size:.95rem;line-height:1}
+.lv-sc{font-weight:800}
+.lv-min{color:var(--mut);font-size:.76rem;font-weight:650}
+.lv-live .lv-min{color:#C2410C}
+.lv-dot{width:7px;height:7px;border-radius:50%;background:#E03131;display:inline-block;animation:lvp 1.4s infinite}
+@keyframes lvp{0%,100%{opacity:1}50%{opacity:.25}}
+.lv-lock{font-size:.66rem;font-weight:750;padding:1px 6px;border-radius:999px;background:rgba(15,42,74,.07);color:var(--mut)}
+.lv-ft{font-size:.66rem;font-weight:750;text-transform:uppercase;letter-spacing:.04em;color:var(--mut)}
+.ts-table tr.lv-row-win td{background:rgba(47,158,68,.07)}
+.ts-table tr.lv-row-loss td{background:rgba(224,49,49,.06)}
+.ts-live{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:6px 0 10px;padding:8px 12px;border-radius:12px;
+  background:rgba(15,42,74,.045);border:1px solid var(--line);font-size:.86rem}
+.ts-live b{font-variant-numeric:tabular-nums}
+.ts-live .lv-k{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+.ts-live .lv-upd{color:var(--mut);font-size:.76rem;margin-left:auto;white-space:nowrap}
+.ts-live.lv-stale .lv-upd{color:#A85A10}
+.ts-live[hidden]{display:none}
+html[data-theme="dark"] .ts-live{background:rgba(255,255,255,.04)}
+html[data-theme="dark"] .lv-live .lv-min{color:#FFA94D}
+@media (max-width:640px){
+  .ts-table tr{grid-template-areas:"ko match lab" "ko sel nums" "ko live live"}
+  .ts-table td.c-live{grid-area:live;text-align:left}
+  .ts-table tr.lv-row-win td,.ts-table tr.lv-row-loss td{background:transparent}
+  .ts-table tr.lv-row-win{background:rgba(47,158,68,.07)}.ts-table tr.lv-row-loss{background:rgba(224,49,49,.06)}
+  .today-sum:not(.has-live) .ts-table tr{grid-template-areas:"ko match lab" "ko sel nums"}
+  .ts-live .lv-upd{margin-left:0;width:100%}
+}
