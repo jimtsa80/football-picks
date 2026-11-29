@@ -1,11 +1,17 @@
 {
- "updated": "2026-11-30T00:48:16+02:00",
+ "updated": "2026-11-30T00:56:39+02:00",
  "results": {
   "88c739e044e9": {
    "status": "won",
    "ft": "2-2",
    "profit_flat": 0.908,
    "clv": 0.0127
+  },
+  "092511ab7005": {
+   "status": "won",
+   "ft": "0-1",
+   "profit_flat": 0.53,
+   "clv": -0.0304
   },
   "1c85184eebae": {
    "status": "won",
@@ -19,6 +25,30 @@
    "profit_flat": -1.0,
    "clv": 0.0154
   },
+  "28dfe14cd4cd": {
+   "status": "lost",
+   "ft": "3-1",
+   "profit_flat": -1.0,
+   "clv": 0.0096
+  },
+  "290f924e1a8e": {
+   "status": "lost",
+   "ft": "1-1",
+   "profit_flat": -1.0,
+   "clv": 0.0169
+  },
+  "2d96202571d9": {
+   "status": "won",
+   "ft": "3-1",
+   "profit_flat": 0.52,
+   "clv": 0.0181
+  },
+  "4397b833d5d2": {
+   "status": "won",
+   "ft": "0-0",
+   "profit_flat": 0.6,
+   "clv": -0.0025
+  },
   "718e2632132a": {
    "status": "won",
    "ft": "1-2",
@@ -31,11 +61,41 @@
    "profit_flat": -1.0,
    "clv": -0.0339
   },
+  "92700bd2345a": {
+   "status": "lost",
+   "ft": "0-4",
+   "profit_flat": -1.0,
+   "clv": 0.009
+  },
+  "9efb53bb2258": {
+   "status": "won",
+   "ft": "2-4",
+   "profit_flat": 0.78,
+   "clv": 0.0218
+  },
   "a0c200992d62": {
    "status": "won",
    "ft": "1-1",
    "profit_flat": 0.648,
    "clv": 0.0
+  },
+  "a2b9be655044": {
+   "status": "won",
+   "ft": "0-4",
+   "profit_flat": 0.5,
+   "clv": -0.0053
+  },
+  "bc08e322a88c": {
+   "status": "lost",
+   "ft": "1-1",
+   "profit_flat": -1.0,
+   "clv": 0.055
+  },
+  "e0ed2b902dd2": {
+   "status": "won",
+   "ft": "1-0",
+   "profit_flat": 0.5,
+   "clv": 0.0225
   },
   "e1c8d5cf3573": {
    "status": "lost",
@@ -43,11 +103,29 @@
    "profit_flat": -1.0,
    "clv": 0.0307
   },
+  "ece6c5448b73": {
+   "status": "lost",
+   "ft": "0-2",
+   "profit_flat": -1.0,
+   "clv": null
+  },
+  "f68307934e29": {
+   "status": "won",
+   "ft": "0-2",
+   "profit_flat": 0.45,
+   "clv": -0.0075
+  },
   "f6e376ede9c2": {
    "status": "lost",
    "ft": "3-0",
    "profit_flat": -1.0,
    "clv": 0.001
+  },
+  "fab872db5093": {
+   "status": "lost",
+   "ft": "3-1",
+   "profit_flat": -1.0,
+   "clv": 0.0676
   }
  }
 }
