@@ -184,6 +184,50 @@ html[data-theme="dark"] .sort-btn[aria-pressed="true"]{background:var(--acc);bor
   .sort-btn{flex:1 1 0;min-height:44px;text-align:center}
 }
 
+.rank-tag{display:inline-flex;align-items:center;padding:2px 8px;border-radius:999px;font-size:.72rem;font-weight:750;
+  color:var(--mut);background:transparent;border:1px dashed var(--line);font-variant-numeric:tabular-nums}
+.today-sum{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--card-shadow);
+  padding:14px 14px 8px;margin:8px 0 22px;border-top:4px solid var(--orange)}
+.today-sum .ts-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px;margin-bottom:6px}
+.today-sum h2{margin:0;font-size:1.2rem}
+.today-sum .ts-sub{color:var(--mut);font-size:.82rem;margin:2px 0 0}
+.ts-sort{display:inline-flex;gap:6px}
+.ts-sort button{white-space:nowrap}
+.ts-table{width:100%;border-collapse:collapse;font-size:.93rem}
+.ts-table th{font-size:.7rem}
+.ts-table td{vertical-align:middle;padding:9px 8px}
+.ts-table tbody tr{cursor:pointer;transition:background .12s}
+.ts-table tbody tr:hover{background:rgba(43,123,196,.07)}
+.ts-table tr.ts-top td:first-child{box-shadow:inset 3px 0 0 var(--orange)}
+.ts-ko{display:inline-flex;flex-direction:column;align-items:center;min-width:3.4em;padding:3px 7px;border-radius:10px;
+  background:var(--header);color:var(--header-fg);font-weight:750;font-variant-numeric:tabular-nums;line-height:1.1}
+.ts-ko small{font-size:.6rem;font-weight:600;opacity:.75;text-transform:uppercase;letter-spacing:.04em}
+.today-sum .ts-match a{font-weight:700;color:var(--fg);text-decoration:none!important}
+.ts-table td.c-nums{white-space:nowrap}
+.today-sum .ts-match a:hover{text-decoration:underline}
+.ts-table .badge,.ts-selt{white-space:nowrap}
+.ts-table td.c-sel{white-space:nowrap}
+.ts-lg{display:block;color:var(--mut);font-size:.76rem;margin-top:1px}
+.ts-sec{display:inline-block;font-size:.66rem;font-weight:750;letter-spacing:.03em;text-transform:uppercase;padding:1px 6px;
+  border-radius:6px;margin-right:6px;vertical-align:1px;background:rgba(15,42,74,.06);color:var(--mut)}
+.ts-sec-top{background:rgba(242,140,40,.18);color:#A85A10}
+html[data-theme="dark"] .ts-sec-top{color:#FFC07A}
+.ts-num{font-weight:750;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ts-bar{display:block;height:4px;border-radius:4px;background:var(--line);margin-top:4px;overflow:hidden;min-width:48px}
+.ts-bar i{display:block;height:100%;background:var(--acc)}
+.ts-res{margin-left:4px}
+@media (max-width:640px){
+  .ts-table thead{display:none}
+  .ts-table,.ts-table tbody{display:block}
+  .ts-table tr{display:grid;grid-template-columns:auto 1fr auto;grid-template-areas:"ko match lab" "ko sel nums";
+    gap:4px 10px;align-items:center;padding:10px 6px;border-bottom:1px solid var(--line)}
+  .ts-table td{display:block;padding:0;border:0}
+  .ts-table td.c-ko{grid-area:ko}.ts-table td.c-match{grid-area:match;min-width:0}.ts-table td.c-lab{grid-area:lab;text-align:right}
+  .ts-table td.c-sel{grid-area:sel;font-size:.86rem}.ts-table td.c-nums{grid-area:nums;text-align:right}
+  .ts-table td.c-odds,.ts-table td.c-prob{display:none}
+  .ts-table tr.ts-top td:first-child{box-shadow:none}.ts-table tr.ts-top{box-shadow:inset 3px 0 0 var(--orange)}
+}
+@media (min-width:641px){.ts-table td.c-nums{display:none}.ts-table th.c-nums{display:none}}
 .badge-lab-value{background:#2F9E44;color:#fff;border-color:#2F9E44;font-size:.78rem;padding:4px 11px}
 .badge-lab-small{background:rgba(43,123,196,.16);color:#1A5F9A;border-color:rgba(43,123,196,.45);font-size:.78rem;padding:4px 11px}
 .badge-lab-none_top,.badge-lab-none{background:rgba(107,119,133,.14);color:var(--neu);border-color:rgba(107,119,133,.35);font-size:.78rem;padding:4px 11px}
