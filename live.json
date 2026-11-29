@@ -1,7 +1,7 @@
 {
  "date": "2026-11-29",
- "updated_at": "2026-11-29T19:34:35+02:00",
- "updated_hm": "19:34",
+ "updated_at": "2026-11-29T19:40:27+02:00",
+ "updated_hm": "19:40",
  "picks": {
   "fab872db5093": {
    "st": "ft",
@@ -103,7 +103,7 @@
    "st": "live",
    "ko": "19:00",
    "score": "0-0",
-   "min": "29′",
+   "min": "35′",
    "out": "win",
    "locked": false
   },
@@ -139,7 +139,7 @@
    "st": "live",
    "ko": "18:00",
    "score": "2-0",
-   "min": "70′",
+   "min": "77′",
    "out": "loss",
    "locked": false
   }
