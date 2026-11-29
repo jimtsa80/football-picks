@@ -183,3 +183,29 @@ html[data-theme="dark"] .sort-btn[aria-pressed="true"]{background:var(--acc);bor
   .sort-label{width:100%}
   .sort-btn{flex:1 1 0;min-height:44px;text-align:center}
 }
+
+.badge-lab-value{background:#2F9E44;color:#fff;border-color:#2F9E44;font-size:.78rem;padding:4px 11px}
+.badge-lab-small{background:rgba(43,123,196,.16);color:#1A5F9A;border-color:rgba(43,123,196,.45);font-size:.78rem;padding:4px 11px}
+.badge-lab-none_top,.badge-lab-none{background:rgba(107,119,133,.14);color:var(--neu);border-color:rgba(107,119,133,.35);font-size:.78rem;padding:4px 11px}
+.badge-cat-board_top{background:rgba(242,140,40,.18);color:#A85A10;border-color:rgba(242,140,40,.45)}
+.badge-cat-board_points,.badge-cat-board_goals{background:rgba(15,42,74,.06);color:var(--fg);border-color:var(--line)}
+.badge-own{background:rgba(76,194,90,.12);color:#1F7A2E;border-color:rgba(76,194,90,.35);font-weight:650}
+.badge-est{background:rgba(242,140,40,.12);color:#A85A10;border-color:rgba(242,140,40,.35)}
+html[data-theme="dark"] .badge-lab-small{color:#8EC5F0}
+html[data-theme="dark"] .badge-own{color:#8FE09A}
+html[data-theme="dark"] .badge-cat-board_top,html[data-theme="dark"] .badge-est{color:#FFC07A}
+.sec-board_top .sec-head{border-left-color:var(--orange)}
+.sec-board_goals .sec-head{border-left-color:var(--green)}
+.sec-board_top .card{border-color:rgba(242,140,40,.55);box-shadow:0 6px 22px rgba(242,140,40,.12)}
+.price-row{display:flex;flex-wrap:wrap;gap:6px 14px;margin:2px 0 8px;font-size:.92rem}
+.price-row b{font-variant-numeric:tabular-nums}
+.rank-no{display:inline-flex;align-items:center;justify-content:center;min-width:1.7em;height:1.7em;border-radius:999px;
+  background:var(--navy);color:#F5F9FC;font-size:.8rem;font-weight:800;margin-right:6px;vertical-align:.1em}
+html[data-theme="dark"] .rank-no{background:var(--acc);color:#0B1624}
+.board-intro{border-left:4px solid var(--orange);padding:10px 14px;background:var(--card);border-radius:var(--radius);margin:6px 0 14px}
+details.legacy{margin:22px 0;border:1px dashed var(--line);border-radius:var(--radius);padding:8px 14px;background:var(--card)}
+details.legacy>summary{cursor:pointer;font-weight:750;padding:6px 0;list-style-position:inside}
+details.legacy .card{opacity:.92}
+.sharp-note{font-size:.84rem;color:var(--mut);margin-top:6px}
+.sort-btn{white-space:nowrap}
+@media (max-width:520px){.sort-btn{flex:1 1 auto;padding-left:10px;padding-right:10px;font-size:.86rem}}
