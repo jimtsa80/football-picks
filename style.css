@@ -284,3 +284,38 @@ html[data-theme="dark"] .lv-live .lv-min{color:#FFA94D}
   .today-sum:not(.has-live) .ts-table tr{grid-template-areas:"ko match lab" "ko sel nums"}
   .ts-live .lv-upd{margin-left:0;width:100%}
 }
+
+.rec-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:14px 0 6px}
+.rec-cards>div{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px;box-shadow:var(--card-shadow)}
+.rec-cards span{display:block;color:var(--mut);font-size:.8rem;font-weight:650;margin-bottom:2px}
+.rec-cards b{display:block;font-size:1.7rem;line-height:1.15;color:var(--heading)}
+.rec-cards small{display:block;color:var(--mut);font-size:.8rem;margin-top:2px}
+.rec-cards b.pos,.rec-tab .pos,.rec-list .pos{color:var(--ok)}.rec-cards b.neg,.rec-tab .neg,.rec-list .neg{color:var(--bad)}
+.wl-bar{display:flex;height:12px;border-radius:999px;overflow:hidden;background:var(--line);margin:8px 0 2px}
+.wl-bar i{display:block}.wl-bar .w{background:var(--ok)}.wl-bar .l{background:var(--bad)}
+.rec-help{font-size:.88rem;color:var(--mut);margin:6px 0 14px}
+.rec-chart{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:10px 8px 4px;box-shadow:var(--card-shadow);margin:10px 0}
+.rec-chart svg{display:block;width:100%;height:auto}
+.rec-tab{width:100%;border-collapse:collapse;font-size:.94rem;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.rec-tab th{font-size:.76rem;color:var(--mut);text-align:left;font-weight:650;padding:8px 10px;border-bottom:1px solid var(--line)}
+.rec-tab td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
+.rec-tab tr:last-child td{border-bottom:0}
+.rec-tab td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.ubar{position:relative;height:10px;min-width:70px;background:transparent}
+.ubar:before{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;border-left:1px solid var(--mut);opacity:.5}
+.ubar i{position:absolute;top:0;bottom:0;border-radius:3px}
+.ubar i.pos{left:50%;background:var(--ok)}.ubar i.neg{right:50%;background:var(--bad)}
+.rec-list{list-style:none;padding:0;margin:8px 0;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--card-shadow)}
+.rec-list li{display:flex;flex-wrap:nowrap;align-items:center;gap:10px;padding:9px 12px;border-bottom:1px solid var(--line);font-size:.93rem;line-height:1.4}
+.rec-list li:last-child{border-bottom:0}
+.rec-list .ic{font-size:1.05rem;width:1.4em;text-align:center}
+.rec-list .m{flex:1 1 auto;min-width:0}.rec-list .m a{color:inherit;font-weight:650;text-decoration:none}.rec-list .m a:hover{color:var(--acc)}
+.rec-list .d{color:var(--mut);font-size:.82rem;white-space:nowrap}
+.rec-list .r{display:flex;flex-direction:column;align-items:flex-end;flex:0 0 auto;text-align:right;line-height:1.3}
+.rec-list .s{white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--mut);font-size:.85rem}
+.rec-list .u{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+details.rec-pend{margin:14px 0;border:1px dashed var(--line);border-radius:var(--radius);padding:8px 12px;color:var(--mut)}
+details.rec-pend summary{cursor:pointer;font-weight:650;color:var(--fg)}
+details.rec-pend .rec-list{box-shadow:none;font-size:.88rem}
+.rec-none{color:var(--mut);font-size:.9rem;margin:6px 0}
+@media (max-width:560px){.rec-cards{grid-template-columns:1fr 1fr}.rec-cards b{font-size:1.4rem}.rec-tab .hm{display:none}}
