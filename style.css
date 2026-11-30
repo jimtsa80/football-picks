@@ -294,6 +294,7 @@ html[data-theme="dark"] .lv-trend{background:rgba(0,0,0,.25)}
 .lv-loss{background:rgba(180,35,24,.09);border-color:rgba(180,35,24,.4);color:#9A1C13}
 html[data-theme="dark"] .lv-win{color:#8FE09A}html[data-theme="dark"] .lv-loss{color:#FF9C94}
 .lv-void{color:var(--mut)}
+.lv-win,.lv-loss,.lv-ns{flex-wrap:nowrap;white-space:nowrap}
 .ts-table tr.lv-row-live td.c-ko{box-shadow:inset 3px 0 0 var(--orange)}
 .ts-table tr.lv-row-win td{background:rgba(47,158,68,.05)}
 .ts-table tr.lv-row-loss td{background:rgba(180,35,24,.045)}
