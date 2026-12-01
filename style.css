@@ -318,6 +318,15 @@ html[data-theme="dark"] .lv-win{color:#8FE09A}html[data-theme="dark"] .lv-loss{c
 html[data-theme="dark"] .ts-live{background:rgba(255,255,255,.04)}
 .today-sum:not(.has-live) .c-live{display:none}
 .ts-tz{font-size:.72rem;color:var(--mut);font-weight:600}
+.ts-sec-pat{background:rgba(124,77,255,.13);color:#5B34C9}
+html[data-theme="dark"] .ts-sec-pat{color:#C3AEFF;background:rgba(124,77,255,.22)}
+.ts-pat{display:inline-block;font-size:.76rem;font-weight:650;color:#5B34C9;white-space:nowrap}
+html[data-theme="dark"] .ts-pat{color:#C3AEFF}
+.ts-pat b{font-variant-numeric:tabular-nums}
+.ts-bar-pat i{background:#7C4DFF}
+.ts-form{display:block;font-size:.7rem;color:var(--mut);margin-top:2px;white-space:normal;line-height:1.25}
+.ts-table tr.ts-pattern td.c-ko{box-shadow:inset 3px 0 0 #7C4DFF}
+.ts-table tr.ts-pat-first td{border-top:2px dashed rgba(124,77,255,.35)}
 @media (max-width:640px){
   .ts-scroll{overflow:visible}
   .ts-table tr{grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"ko match lab" "ko sel nums" "ko live live"}
@@ -330,6 +339,8 @@ html[data-theme="dark"] .ts-live{background:rgba(255,255,255,.04)}
   .ts-table tr.lv-row-live td.c-ko{box-shadow:none}.ts-table tr.lv-row-live{box-shadow:inset 3px 0 0 var(--orange)}
   .ts-table tr.ts-grp{display:block;padding:10px 6px 4px;border-bottom:2px solid var(--line)}
   .ts-table tr.ts-grp td{display:block;padding:0;border:0}
+  .ts-table tr.ts-pat-first td{border-top:0}.ts-table tr.ts-pat-first{border-top:2px dashed rgba(124,77,255,.35)}
+  .ts-table tr.ts-pattern td.c-ko{box-shadow:none}.ts-table tr.ts-pattern:not(.lv-row-live){box-shadow:inset 3px 0 0 #7C4DFF}
   .ts-live-k{gap:6px}.ts-live-k>div{padding:6px 8px}.ts-live-k strong{font-size:1.1rem}
   .ts-live-k small{white-space:normal}
   .ts-sort{width:100%;flex-wrap:wrap}.ts-sort .sort-btn{flex:1 1 auto}
