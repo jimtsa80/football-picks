@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T09:26:50+02:00",
+ "updated": "2026-12-06T00:04:55+02:00",
  "results": {
   "88c739e044e9": {
    "status": "won",
@@ -456,6 +456,90 @@
    "ft": "1-0",
    "profit_flat": -1.0,
    "clv": -0.0502
+  },
+  "03acb7a6ae8c": {
+   "status": "lost",
+   "ft": "2-2",
+   "profit_flat": -1.0,
+   "clv": 0.0566
+  },
+  "0d06147b78f7": {
+   "status": "lost",
+   "ft": "1-1",
+   "profit_flat": -1.0,
+   "clv": 0.0383
+  },
+  "2eb4460034c4": {
+   "status": "lost",
+   "ft": "2-0",
+   "profit_flat": -1.0,
+   "clv": 0.0263
+  },
+  "425a8e6e890d": {
+   "status": "won",
+   "ft": "0-1",
+   "profit_flat": 0.65,
+   "clv": 0.0384
+  },
+  "5b26aba9540e": {
+   "status": "won",
+   "ft": "2-1",
+   "profit_flat": 0.87,
+   "clv": -0.0199
+  },
+  "6075944e9f4e": {
+   "status": "won",
+   "ft": "3-1",
+   "profit_flat": 0.62,
+   "clv": -0.0092
+  },
+  "63c4356d473b": {
+   "status": "won",
+   "ft": "4-1",
+   "profit_flat": 0.661,
+   "clv": -0.003
+  },
+  "6a70d588618d": {
+   "status": "won",
+   "ft": "0-4",
+   "profit_flat": 0.44,
+   "clv": 0.039
+  },
+  "7357343ae44c": {
+   "status": "lost",
+   "ft": "1-1",
+   "profit_flat": -1.0,
+   "clv": 0.0125
+  },
+  "7a5fa32395ed": {
+   "status": "won",
+   "ft": "3-3",
+   "profit_flat": 0.6,
+   "clv": 0.0038
+  },
+  "7b4b2add9581": {
+   "status": "won",
+   "ft": "0-0",
+   "profit_flat": 0.7,
+   "clv": 0.0167
+  },
+  "7e0a864651a5": {
+   "status": "lost",
+   "ft": "0-1",
+   "profit_flat": -1.0,
+   "clv": 0.0231
+  },
+  "91c2412d5e2b": {
+   "status": "lost",
+   "ft": "1-0",
+   "profit_flat": -1.0,
+   "clv": -0.0105
+  },
+  "ebe9f8329398": {
+   "status": "lost",
+   "ft": "0-2",
+   "profit_flat": -1.0,
+   "clv": 0.0092
   }
  }
 }
