@@ -1,7 +1,7 @@
 {
  "date": "2026-12-07",
- "updated_at": "2026-12-07T23:22:25+02:00",
- "updated_hm": "23:22",
+ "updated_at": "2026-12-08T00:04:00+02:00",
+ "updated_hm": "00:04",
  "picks": {
   "f4359ef101ea": {
    "st": "ft",
@@ -12,28 +12,28 @@
    "locked": true
   },
   "5259735dd8d6": {
-   "st": "live",
+   "st": "ft",
    "ko": "21:45",
-   "score": "2-1",
-   "min": "73′",
+   "score": "3-1",
+   "min": "",
    "out": "win",
-   "locked": false
+   "locked": true
   },
   "2cc17f117086": {
-   "st": "live",
+   "st": "ft",
    "ko": "22:00",
-   "score": "0-1",
-   "min": "62′",
+   "score": "1-2",
+   "min": "",
    "out": "win",
-   "locked": false
+   "locked": true
   },
   "d8c1b74590ea": {
-   "st": "live",
+   "st": "ft",
    "ko": "22:00",
-   "score": "3-1",
-   "min": "61′",
+   "score": "6-1",
+   "min": "",
    "out": "win",
-   "locked": false
+   "locked": true
   },
   "ede8d7131ee3": {
    "st": "ft",
@@ -44,12 +44,12 @@
    "locked": true
   },
   "b3d90332b19f": {
-   "st": "live",
+   "st": "ft",
    "ko": "21:45",
    "score": "0-1",
-   "min": "78′",
+   "min": "",
    "out": "win",
-   "locked": false
+   "locked": true
   },
   "2699694b2fe5": {
    "st": "na",
@@ -64,49 +64,49 @@
    "locked": true
   },
   "3da542f6b0bd": {
-   "st": "ht",
+   "st": "live",
    "ko": "22:15",
-   "score": "2-0",
-   "min": "Ημίχρ.",
-   "out": "win",
-   "locked": false
+   "score": "4-2",
+   "min": "86′",
+   "out": "loss",
+   "locked": true
   },
   "c3a08e960908": {
-   "st": "live",
+   "st": "ft",
    "ko": "21:45",
-   "score": "2-1",
-   "min": "73′",
-   "out": "win",
-   "locked": false
+   "score": "3-1",
+   "min": "",
+   "out": "loss",
+   "locked": true
   },
   "eaeb97dc8f31": {
-   "st": "live",
+   "st": "ft",
    "ko": "22:00",
-   "score": "0-1",
-   "min": "62′",
+   "score": "1-2",
+   "min": "",
    "out": "win",
-   "locked": false
+   "locked": true
   },
   "9fa2cd785f27": {
-   "st": "live",
+   "st": "ft",
    "ko": "21:45",
    "score": "0-1",
-   "min": "78′",
+   "min": "",
    "out": "win",
-   "locked": false
+   "locked": true
   }
  },
  "summary": {
-  "won": 3,
-  "lost": 0,
-  "running": 8,
+  "won": 9,
+  "lost": 2,
+  "running": 0,
   "not_started": 0,
   "total": 12
  },
  "summary_all": {
-  "won": 3,
-  "lost": 0,
-  "running": 8,
+  "won": 9,
+  "lost": 2,
+  "running": 0,
   "not_started": 0,
   "total": 12
  }
