@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T00:05:54+02:00",
+ "updated": "2026-12-08T09:13:33+02:00",
  "results": {
   "88c739e044e9": {
    "status": "won",
@@ -551,7 +551,7 @@
    "status": "lost",
    "ft": "2-0",
    "profit_flat": -1.0,
-   "clv": -0.0543
+   "clv": -0.0417
   },
   "15d0ad7abb83": {
    "status": "won",
@@ -660,6 +660,12 @@
    "ft": "1-2",
    "profit_flat": 0.62,
    "clv": 0.0068
+  },
+  "3da542f6b0bd": {
+   "status": "lost",
+   "ft": "4-2",
+   "profit_flat": -1.0,
+   "clv": 0.0201
   },
   "5259735dd8d6": {
    "status": "won",
