@@ -1,0 +1,262 @@
+{
+ "date": "2026-12-10",
+ "published_at": "2026-12-10T09:17:27+02:00",
+ "title": "Πέμπτη 10/12: Μόνο Leicester – Sheffield Wednesday, χωρίς value",
+ "lede": "Σήμερα καμία επιλογή δεν πληρώνει πάνω από το δίκαιο, οπότε η πρώτη είναι απλώς η λιγότερο «ακριβή». Στα Σημεία και στα Γκολ δεν βρήκαμε κάτι που να περνά το φίλτρο, άρα εστιάζουμε αποκλειστικά στις δύο ευκαιρίες του Leicester.",
+ "texts": {
+  "384643bd5969": "Το Leicester υποδέχεται την Sheffield Wednesday σε ένα ματς που ιστορικά τείνει να είναι «κλειστό», με τα γκολ να μην ξεπερνούν τα τρία σε 8 από τα τελευταία 10 παιχνίδια τους. Η φόρμα των τελευταίων 5 συμφωνεί απόλυτα με το Under 3.5, καθώς και οι δύο ομάδες το έχουν σερί 4/5. Δεν είναι value, αφού η δίκαιη απόδοση (1,65) είναι ελαφρώς υψηλότερη από την τιμή που μας δίνεται (1,62), οπότε το προτείνουμε μόνο για διασκέδαση με μικρό ποσό.",
+  "902fc14d127b": "Η Leicester ψάχνει το τρίποντο μπροστά στον κόσμο της, όπου μετράει 3 νίκες στα τελευταία 5, ενώ η Sheffield Wednesday έχει δυσκολίες εκτός έδρας με μόλις 1 νίκη. Η φόρμα των τελευταίων 5 είναι ουδέτερη, με τις δύο ομάδες να έχουν παρόμοια αποδόσεις βαθμών. Δεν είναι value, καθώς η δίκαιη απόδοση (1,75) ξεπερνά ελαφρώς την τιμή 1,70, οπότε και εδώ η επιλογή είναι καθαρά για διασκέδαση χωρίς εγγύηση."
+ },
+ "closing": "Στις προτάσεις της προηγούμενης μέρας βγήκαν σωστές 6 από τις 13 που κρίθηκαν (-3,52 μονάδες). Συνολικό ρεκόρ: Σημεία 39/68 σωστά, ROI -5,3%, Γκολ 49/77 σωστά, ROI +1,5%.",
+ "picks": [
+  {
+   "id": "384643bd5969",
+   "category": "board_top",
+   "label": "Ευκαιρία της ημέρας",
+   "date": "2026-12-10",
+   "ko": "22:00",
+   "league": "ENG3",
+   "league_name": "League One",
+   "home": "Leicester",
+   "away": "Sheffield Wednesday",
+   "sel": "Under 3.5 γκολ",
+   "sel_code": "U3.5",
+   "price": 1.62,
+   "p_model": 0.605,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Leicester Under 3.5 σε 4/5, Sheffield Wednesday σε 4/5 — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "top",
+   "rank": 1,
+   "fair_odds": 1.65,
+   "fair_p": 0.6047,
+   "edge": -0.0204,
+   "label_key": "none_top",
+   "label_text": "Καλύτερη της ημέρας – όχι value",
+   "stake_units": 0.25,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Ματς που μάλλον θα παιχτεί «κλειστό»: σε 8 από τα τελευταία 10 παιχνίδια τους τα γκολ δεν ξεπέρασαν τα τρία. Σήμερα καμία τιμή δεν πληρώνει πάνω απ' ό,τι αξίζει· αυτή είναι απλώς η λιγότερο «ακριβή». Δεν είναι value — μόνο για διασκέδαση, με μικρό ποσό. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 60%, δηλαδή δίκαιη απόδοση 1,65. Απουσίες: Sheffield Wednesday: T. Onyango, A. Maynard-Brewer, Ali Al Hamadi, R. James και άλλοι 1 · Leicester: W. Smallbone, C. McFarlane, J. Stolarczyk, B. Nelson. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 3,16 γκολ. Χωρίς εγγύηση: περίπου 40 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 2,
+     "d": 2,
+     "l": 1,
+     "gf": 5,
+     "ga": 6,
+     "cs": 2,
+     "scored_in": 4,
+     "le3": 4,
+     "ge3": 2,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 1,
+     "venue": "home",
+     "vn": 5,
+     "vw": 3,
+     "vd": 1,
+     "vl": 1
+    },
+    "away": {
+     "n": 5,
+     "w": 2,
+     "d": 1,
+     "l": 2,
+     "gf": 7,
+     "ga": 7,
+     "cs": 2,
+     "scored_in": 4,
+     "le3": 4,
+     "ge3": 4,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 3,
+     "venue": "away",
+     "vn": 5,
+     "vw": 1,
+     "vd": 1,
+     "vl": 3
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Under 3.5 γκολ"
+    ],
+    [
+     "Απόδοση",
+     "1,62"
+    ],
+    [
+     "Δίκαιη",
+     "1,65 (60%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Leicester Under 3.5 σε 4/5, Sheffield Wednesday σε 4/5 — συμφωνεί."
+    ],
+    [
+     "Απουσίες",
+     "Leicester: Luke Thomas · Sheffield Wednesday: Di'Shon Bernard"
+    ]
+   ],
+   "slug": "2026-12-10-leicester-sheffield-wednesday-u3-5"
+  },
+  {
+   "id": "902fc14d127b",
+   "category": "board_top",
+   "label": "Ευκαιρία της ημέρας",
+   "date": "2026-12-10",
+   "ko": "22:00",
+   "league": "ENG3",
+   "league_name": "League One",
+   "home": "Leicester",
+   "away": "Sheffield Wednesday",
+   "sel": "Νίκη γηπεδούχου (1)",
+   "sel_code": "1",
+   "price": 1.7,
+   "p_model": 0.573,
+   "form_status": "neutral",
+   "form_line": "Φόρμα (τελ. 5): Leicester 8β. (2-2-1), Sheffield Wednesday 7β. (2-1-2).",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "top",
+   "rank": 2,
+   "fair_odds": 1.75,
+   "fair_p": 0.5729,
+   "edge": -0.026,
+   "label_key": "none_top",
+   "label_text": "Καλύτερη της ημέρας – όχι value",
+   "stake_units": 0.25,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Η Leicester υποδέχεται την Sheffield Wednesday για τη League One και ψάχνει το τρίποντο. Στα πέντε τελευταία ματς, η Leicester έχει δύο νίκες, δύο ισοπαλίες και μία ήττα, ενώ η Sheffield Wednesday έχει δύο νίκες, μία ισοπαλία και δύο ήττες. Μπροστά στον κόσμο της η Leicester μετράει τρεις νίκες στα πέντε τελευταία ματς. Σήμερα καμία τιμή δεν πληρώνει πάνω απ' ό,τι αξίζει· αυτή είναι απλώς η λιγότερο «ακριβή». Δεν είναι value — μόνο για διασκέδαση, με μικρό ποσό. Η φόρμα των τελευταίων 5 δεν δίνει καθαρό σήμα. Η έγκυρη αγορά το τιμά στο 57%, δηλαδή δίκαιη απόδοση 1,75. Απουσίες: Sheffield Wednesday: T. Onyango, A. Maynard-Brewer, Ali Al Hamadi, R. James και άλλοι 1 · Leicester: W. Smallbone, C. McFarlane, J. Stolarczyk, B. Nelson. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 3,16 γκολ. Χωρίς εγγύηση: περίπου 43 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 2,
+     "d": 2,
+     "l": 1,
+     "gf": 5,
+     "ga": 6,
+     "cs": 2,
+     "scored_in": 4,
+     "le3": 4,
+     "ge3": 2,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 1,
+     "venue": "home",
+     "vn": 5,
+     "vw": 3,
+     "vd": 1,
+     "vl": 1
+    },
+    "away": {
+     "n": 5,
+     "w": 2,
+     "d": 1,
+     "l": 2,
+     "gf": 7,
+     "ga": 7,
+     "cs": 2,
+     "scored_in": 4,
+     "le3": 4,
+     "ge3": 4,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 3,
+     "venue": "away",
+     "vn": 5,
+     "vw": 1,
+     "vd": 1,
+     "vl": 3
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Νίκη γηπεδούχου (1)"
+    ],
+    [
+     "Απόδοση",
+     "1,70"
+    ],
+    [
+     "Δίκαιη",
+     "1,75 (57%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "ουδέτερη · Leicester 8β. (2-2-1), Sheffield Wednesday 7β. (2-1-2)."
+    ],
+    [
+     "Απουσίες",
+     "Leicester: Luke Thomas · Sheffield Wednesday: Di'Shon Bernard"
+    ]
+   ],
+   "slug": "2026-12-10-leicester-sheffield-wednesday-1"
+  }
+ ],
+ "generator": "llm",
+ "model": "cloudflare:@cf/qwen/qwen3.8-27b",
+ "board_intro": "Σήμερα καμία επιλογή δεν πληρώνει πάνω από το δίκαιο. Οι κορυφαίες είναι απλώς οι λιγότερο «ακριβές» — μόνο για διασκέδαση, με μικρό ποσό. Ξεχωρίζουν: Leicester – Sheffield Wednesday (Under 3.5 γκολ, Καλύτερη της ημέρας – όχι value) · Leicester – Sheffield Wednesday (Νίκη γηπεδούχου (1), Καλύτερη της ημέρας – όχι value).",
+ "facts": {
+  "384643bd5969": [
+   [
+    "Επιλογή",
+    "Under 3.5 γκολ"
+   ],
+   [
+    "Απόδοση",
+    "1,62"
+   ],
+   [
+    "Δίκαιη",
+    "1,65 (60%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Leicester Under 3.5 σε 4/5, Sheffield Wednesday σε 4/5 — συμφωνεί."
+   ],
+   [
+    "Απουσίες",
+    "Leicester: Luke Thomas · Sheffield Wednesday: Di'Shon Bernard"
+   ]
+  ],
+  "902fc14d127b": [
+   [
+    "Επιλογή",
+    "Νίκη γηπεδούχου (1)"
+   ],
+   [
+    "Απόδοση",
+    "1,70"
+   ],
+   [
+    "Δίκαιη",
+    "1,75 (57%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "ουδέτερη · Leicester 8β. (2-2-1), Sheffield Wednesday 7β. (2-1-2)."
+   ],
+   [
+    "Απουσίες",
+    "Leicester: Luke Thomas · Sheffield Wednesday: Di'Shon Bernard"
+   ]
+  ]
+ }
+}
