@@ -1,0 +1,1701 @@
+{
+ "date": "2026-12-13",
+ "published_at": "2026-12-13T09:24:30+02:00",
+ "title": "Ευκαιρίες της Ημέρας: Κυριακή 13 Δεκεμβρίου 2026",
+ "lede": "Σήμερα ξεχωρίζει η Lask Linz, που μετράει 5 σερί αγώνες χωρίς ήττα και ψάχνει νίκη στο 1.44, μια απόδοση που πληρώνει καθαρά παραπάνω από το δίκαιο. Στα Γκολ, το NG στο Sunderland – Nottingham Forest έχει τη μεγαλύτερη αξία, με τη φόρμα να συμφωνεί απόλυτα με την επιλογή.",
+ "texts": {
+  "13a7ecca2adb": "Το μοτίβο επαληθεύτηκε σε 38 από τα 58 παρόμοια παιχνίδια (66%). Ο μέσος όρος της λίγκας είναι 57%. Στο ιστορικό backtest έδωσε απόδοση +2.1% σε 128 στοιχήματα. Το μοντέλο μας δίνει 51% και συμφωνεί. Δεν είναι value: είναι στατιστική παρατήρηση. Η έγκυρη αγορά εκτιμά την πιθανότητα στο 40%. Αυτό αντιστοιχεί σε δίκαιη απόδοση 2.49 — το όριο ισορροπίας, όπου μακροπρόθεσμα ούτε κερδίζεις ούτε χάνεις. Η απόδοση που μας δίνεται είναι 2.21, χαμηλότερη από αυτό το όριο, γι' αυτό δεν το προτείνουμε.",
+  "77120b983fc1": "Το μοντέλο μας δίνει πιθανότητα 30%, αρκετά πάνω από όσο αποτιμά η αγορά. Η έγκυρη αγορά εκτιμά την πιθανότητα στο 19%. Αυτό αντιστοιχεί σε δίκαιη απόδοση 5.25 — το όριο ισορροπίας, όπου μακροπρόθεσμα ούτε κερδίζεις ούτε χάνεις. Η απόδοση που μας δίνεται είναι 4.34, χαμηλότερη από αυτό το όριο, γι' αυτό δεν το προτείνουμε.",
+  "0d9ae93da3e5": "Το μοτίβο επαληθεύτηκε σε 58 από τα 80 παρόμοια παιχνίδια (72%). Ο μέσος όρος της λίγκας είναι 60%. Στο ιστορικό backtest έδωσε απόδοση +2.8% σε 88 στοιχήματα. Το μοντέλο μας δίνει 64% και συμφωνεί. Δεν είναι value: είναι στατιστική παρατήρηση.",
+  "801339d25529": "Το μοτίβο επαληθεύτηκε σε 55 από τα 80 παρόμοια παιχνίδια (69%). Ο μέσος όρος της λίγκας είναι 55%. Στο ιστορικό backtest έδωσε απόδοση +2.8% σε 88 στοιχήματα. Το μοντέλο μας δίνει 54% και συμφωνεί. Δεν είναι value: είναι στατιστική παρατήρηση.",
+  "a7e03d97d85d": "Το μοτίβο επαληθεύτηκε σε 25 από τα 40 παρόμοια παιχνίδια (62%). Στο ιστορικό backtest έδωσε απόδοση +2.8% σε 88 στοιχήματα. Το μοντέλο μας δίνει 49% και συμφωνεί. Δεν είναι value: είναι στατιστική παρατήρηση.",
+  "9bc3c59d804d": "Το μοτίβο επαληθεύτηκε σε 46 από τα 63 παρόμοια παιχνίδια (73%). Ο μέσος όρος της λίγκας είναι 58%. Στο ιστορικό backtest έδωσε απόδοση +2.8% σε 88 στοιχήματα. Το μοντέλο μας δίνει 49% και δεν συμφωνεί πλήρως. Δεν είναι value: είναι στατιστική παρατήρηση.",
+  "b1746ba56ca8": "Το μοτίβο επαληθεύτηκε σε 25 από τα 40 παρόμοια παιχνίδια (62%). Στο ιστορικό backtest έδωσε απόδοση +2.8% σε 88 στοιχήματα. Το μοντέλο μας δίνει 48% και συμφωνεί. Δεν είναι value: είναι στατιστική παρατήρηση.",
+  "e43457545007": "Το μοντέλο μας δίνει πιθανότητα 40%, αρκετά πάνω από όσο αποτιμά η αγορά.",
+  "be95fcab7a77": "Η Lask Linz υποδέχεται την Austria Vienna με 5 σερί αγώνες χωρίς ήττα (4-1-0), ενώ η φιλοξενούμενη έχει 2 νίκες, 1 ισοπαλία και 2 ήττες. Η απόδοση 1.44 πληρώνει καθαρά παραπάνω από το δίκαιο (1.40), οπότε είναι value. Η φόρμα των τελευταίων 5 συμφωνεί με την επιλογή.",
+  "be76802bf52a": "Η Sudtirol κράτησε ανέπαφη την εστία της σε 2 από τα 5 τελευταία, ενώ η Hellas Verona σε 1. Η δίκαιη τιμή είναι εκτίμηση και η απόδοση 2.05 προσφέρει μικρή αξία, οπότε προτείνεται μισό ποσό. Η φόρμα των τελευταίων 5 είναι ουδέτερη.",
+  "f2e89537b0e0": "Η Brighton ψάχνει νίκη εδώ και 4 αγώνες, ενώ η Everton κάνει το ίδιο. Η απόδοση 1.83 προσφέρει μικρή αξία σε σχέση με το δίκαιο 1.80, οπότε προτείνεται μισό ποσό. Η φόρμα των τελευταίων 5 δεν δίνει καθαρό σήμα.",
+  "50b3b6715734": "Η Kocaelispor έχει 6 σερί αγώνες χωρίς ήττα, ενώ η Gençlerbirliği S.K. έχει 2 νίκες, 1 ισοπαλία και 2 ήττες. Η απόδοση 1.80 πληρώνει λίγο παραπάνω από το δίκαιο 1.78, οπότε είναι μικρή αξία. Η φόρμα των τελευταίων 5 συμφωνεί.",
+  "490d1446ed59": "Η Atletico Madrid έχει 2 νίκες και 3 ήττες στα 5 τελευταία, ενώ η Valencia έχει 3 νίκες, 1 ισοπαλία και 1 ήττα. Η απόδοση 1.42 προσφέρει μικρή αξία, αλλά η φόρμα των τελευταίων 5 δεν συμφωνεί με την επιλογή.",
+  "f2917c990fa7": "Η Arsenal έχει 9 σερί αγώνες χωρίς ήττα, ενώ η Bournemouth έχει 3 νίκες, 1 ισοπαλία και 1 ήττα. Η απόδοση 1.70 προσφέρει μικρή αξία, αλλά η φόρμα των τελευταίων 5 δεν συμφωνεί με την επιλογή.",
+  "9500d1271a36": "Η Union St. Gilloise έρχεται με 5 σερί νίκες, ενώ η KV Mechelen έχει 2 νίκες και 3 ήττες. Η απόδοση 1.45 είναι ίση με το δίκαιο, οπότε δεν είναι value. Η φόρμα των τελευταίων 5 συμφωνεί με την επιλογή.",
+  "efbf63584fbd": "Η Sunderland κράτησε ανέπαφη την εστία της σε 3 από τα 5 τελευταία, ενώ η Nottingham Forest σε 1. Η απόδοση 1.80 προσφέρει μικρή αξία (δίκαιη τιμή εκτίμησης 1.77), οπότε προτείνεται μισό ποσό. Η φόρμα των τελευταίων 5 συμφωνεί.",
+  "5341b5d53850": "Η Moreirense δεν κράτησε ανέπαφη την εστία της στα 5 τελευταία, ενώ η Famalicao σε 2. Η απόδοση 1.88 προσφέρει μικρή αξία (δίκαιη τιμή εκτίμησης 1.85), οπότε προτείνεται μισό ποσό. Η φόρμα των τελευταίων 5 συμφωνεί.",
+  "8b2bf7c23f83": "Η Cremonese δεν κράτησε ανέπαφη την εστία της στα 5 τελευταία, ενώ η Carrarese σε 4. Η απόδοση 1.98 προσφέρει μικρή αξία (δίκαιη τιμή εκτίμησης 1.96), οπότε προτείνεται μισό ποσό. Η φόρμα των τελευταίων 5 συμφωνεί.",
+  "0f4dc53a4261": "Σε 6 από τα τελευταία 10 ματς των δύο ομάδων μπήκαν το πολύ 3 γκολ. Η απόδοση 1.45 προσφέρει μικρή αξία, οπότε προτείνεται μισό ποσό. Η φόρμα των τελευταίων 5 συμφωνεί.",
+  "438f798595b3": "Σε 8 από τα τελευταία 10 παιχνίδια των δύο ομάδων μπήκαν 3 ή περισσότερα γκολ. Η απόδοση 1.78 προσφέρει μικρή αξία, οπότε προτείνεται μισό ποσό. Η φόρμα των τελευταίων 5 συμφωνεί."
+ },
+ "closing": "Στις προτάσεις της προηγούμενης μέρας βγήκαν σωστές 10 από τις 17 που κρίθηκαν (+0,39 μονάδες). Συνολικό ρεκόρ: Σημεία 45/82 σωστά, ROI -8,9%, Γκολ 57/94 σωστά, ROI -2,5%.",
+ "picks": [
+  {
+   "id": "be95fcab7a77",
+   "category": "board_top",
+   "label": "Ευκαιρία της ημέρας",
+   "date": "2026-12-13",
+   "ko": "18:00",
+   "league": "AUT",
+   "league_name": "Bundesliga Αυστρίας",
+   "home": "Lask Linz",
+   "away": "Austria Vienna",
+   "sel": "Νίκη γηπεδούχου (1)",
+   "sel_code": "1",
+   "price": 1.44,
+   "p_model": 0.714,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Lask Linz 13β. (4-1-0), Austria Vienna 7β. (2-1-2) — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "top",
+   "rank": 1,
+   "fair_odds": 1.4,
+   "fair_p": 0.7138,
+   "edge": 0.0279,
+   "label_key": "value",
+   "label_text": "VALUE",
+   "stake_units": 1.0,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Η Lask Linz υποδέχεται την Austria Vienna για τη Bundesliga Αυστρίας και ψάχνει το τρίποντο. Η Lask Linz έχει να χάσει 5 αγώνες, ενώ η Austria Vienna έχει δύο νίκες, μία ισοπαλία και δύο ήττες στα πέντε τελευταία. Μπροστά στον κόσμο της η Lask Linz μετράει τρεις νίκες στα πέντε τελευταία ματς. Και η τιμή βοηθάει: η απόδοση πληρώνει καθαρά παραπάνω απ' ό,τι αξίζει — αυτό είναι value. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 71%, δηλαδή δίκαιη απόδοση 1,40. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,93 γκολ. Χωρίς εγγύηση: περίπου 29 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 4,
+     "d": 1,
+     "l": 0,
+     "gf": 10,
+     "ga": 5,
+     "cs": 1,
+     "scored_in": 5,
+     "le3": 4,
+     "ge3": 3,
+     "win_streak": 1,
+     "unbeaten": 5,
+     "winless": 0,
+     "venue": "home",
+     "vn": 5,
+     "vw": 3,
+     "vd": 0,
+     "vl": 2
+    },
+    "away": {
+     "n": 5,
+     "w": 2,
+     "d": 1,
+     "l": 2,
+     "gf": 6,
+     "ga": 5,
+     "cs": 1,
+     "scored_in": 3,
+     "le3": 4,
+     "ge3": 1,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 1,
+     "venue": "away",
+     "vn": 5,
+     "vw": 0,
+     "vd": 2,
+     "vl": 3
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Νίκη γηπεδούχου (1)"
+    ],
+    [
+     "Απόδοση",
+     "1,44"
+    ],
+    [
+     "Δίκαιη",
+     "1,40 (71%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Lask Linz 13β. (4-1-0), Austria Vienna 7β. (2-1-2) — συμφωνεί."
+    ]
+   ],
+   "slug": "2026-12-13-lask-linz-austria-vienna-1"
+  },
+  {
+   "id": "be76802bf52a",
+   "category": "board_top",
+   "label": "Ευκαιρία της ημέρας",
+   "date": "2026-12-13",
+   "ko": "16:00",
+   "league": "ITA2",
+   "league_name": "Serie B",
+   "home": "Sudtirol",
+   "away": "Hellas Verona",
+   "sel": "Δεν σκοράρουν και οι δύο (NG)",
+   "sel_code": "NG",
+   "price": 2.05,
+   "p_model": 0.5,
+   "form_status": "neutral",
+   "form_line": "Φόρμα (τελ. 5): Sudtirol NG σε 3/5, Hellas Verona σε 2/5.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "top",
+   "rank": 2,
+   "fair_odds": 2.0,
+   "fair_p": 0.5003,
+   "edge": 0.0257,
+   "label_key": "small",
+   "label_text": "Μικρή αξία",
+   "stake_units": 0.5,
+   "estimated": true,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Η Sudtirol κράτησε ανέπαφη την εστία της σε 2 από τα πέντε τελευταία, η Hellas Verona σε 1. Η τιμή είναι ελαφρώς «φουσκωμένη» υπέρ μας (η δίκαιη τιμή εδώ είναι εκτίμηση): μικρή αξία, γι' αυτό μισό ποσό. Η φόρμα των τελευταίων 5 δεν δίνει καθαρό σήμα. Η έγκυρη αγορά το τιμά στο 50%, δηλαδή δίκαιη απόδοση 2,00. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,44 γκολ. Χωρίς εγγύηση: περίπου 50 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 2,
+     "d": 1,
+     "l": 2,
+     "gf": 5,
+     "ga": 7,
+     "cs": 2,
+     "scored_in": 4,
+     "le3": 4,
+     "ge3": 1,
+     "win_streak": 1,
+     "unbeaten": 2,
+     "winless": 0,
+     "venue": "home",
+     "vn": 5,
+     "vw": 1,
+     "vd": 3,
+     "vl": 1
+    },
+    "away": {
+     "n": 5,
+     "w": 1,
+     "d": 2,
+     "l": 2,
+     "gf": 6,
+     "ga": 8,
+     "cs": 1,
+     "scored_in": 4,
+     "le3": 3,
+     "ge3": 3,
+     "win_streak": 1,
+     "unbeaten": 3,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 1,
+     "vd": 2,
+     "vl": 2
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Δεν σκοράρουν και οι δύο (NG)"
+    ],
+    [
+     "Απόδοση",
+     "2,05"
+    ],
+    [
+     "Δίκαιη",
+     "2,00 (50%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "ουδέτερη · Sudtirol NG σε 3/5, Hellas Verona σε 2/5."
+    ]
+   ],
+   "slug": "2026-12-13-sudtirol-hellas-verona-ng"
+  },
+  {
+   "id": "f2e89537b0e0",
+   "category": "board_points",
+   "label": "Σημεία – Top 5",
+   "date": "2026-12-13",
+   "ko": "16:00",
+   "league": "EPL",
+   "league_name": "Premier League",
+   "home": "Brighton",
+   "away": "Everton",
+   "sel": "Νίκη γηπεδούχου (1)",
+   "sel_code": "1",
+   "price": 1.83,
+   "p_model": 0.554,
+   "form_status": "neutral",
+   "form_line": "Φόρμα (τελ. 5): Brighton 5β. (1-2-2), Everton 5β. (1-2-2).",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "points",
+   "rank": 1,
+   "fair_odds": 1.8,
+   "fair_p": 0.5541,
+   "edge": 0.014,
+   "label_key": "small",
+   "label_text": "Μικρή αξία",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Στην έδρα της η Brighton θέλει να επιβάλει τον ρυθμό της απέναντι στην Everton. Η Brighton ψάχνει νίκη εδώ και 4 αγώνες, ενώ η Everton ψάχνει νίκη εδώ και 4 αγώνες. Μπροστά στον κόσμο της η Brighton μετράει τρεις νίκες στα πέντε τελευταία ματς. Η τιμή είναι ελαφρώς «φουσκωμένη» υπέρ μας: μικρή αξία, γι' αυτό μισό ποσό. Η φόρμα των τελευταίων 5 δεν δίνει καθαρό σήμα. Η έγκυρη αγορά το τιμά στο 55%, δηλαδή δίκαιη απόδοση 1,80. Απουσίες: Brighton: C. Andres (τιμωρία), L. Dunk, E. Ferguson, K. Mitoma και άλλοι 3 · Everton: C. Norgaard. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 3,21 γκολ. Χωρίς εγγύηση: περίπου 45 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 1,
+     "d": 2,
+     "l": 2,
+     "gf": 2,
+     "ga": 3,
+     "cs": 3,
+     "scored_in": 1,
+     "le3": 5,
+     "ge3": 0,
+     "win_streak": 0,
+     "unbeaten": 2,
+     "winless": 4,
+     "venue": "home",
+     "vn": 5,
+     "vw": 3,
+     "vd": 1,
+     "vl": 1
+    },
+    "away": {
+     "n": 5,
+     "w": 1,
+     "d": 2,
+     "l": 2,
+     "gf": 7,
+     "ga": 10,
+     "cs": 0,
+     "scored_in": 4,
+     "le3": 2,
+     "ge3": 4,
+     "win_streak": 0,
+     "unbeaten": 1,
+     "winless": 4,
+     "venue": "away",
+     "vn": 5,
+     "vw": 1,
+     "vd": 1,
+     "vl": 3
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Νίκη γηπεδούχου (1)"
+    ],
+    [
+     "Απόδοση",
+     "1,83"
+    ],
+    [
+     "Δίκαιη",
+     "1,80 (55%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "ουδέτερη · Brighton 5β. (1-2-2), Everton 5β. (1-2-2)."
+    ],
+    [
+     "Απουσίες",
+     "Everton: Christian Norgaard"
+    ]
+   ],
+   "slug": "2026-12-13-brighton-everton-1"
+  },
+  {
+   "id": "50b3b6715734",
+   "category": "board_points",
+   "label": "Σημεία – Top 5",
+   "date": "2026-12-13",
+   "ko": "12:30",
+   "league": "TUR",
+   "league_name": "Süper Lig",
+   "home": "Kocaelispor",
+   "away": "Gençlerbirliği S.K.",
+   "sel": "Νίκη γηπεδούχου (1)",
+   "sel_code": "1",
+   "price": 1.8,
+   "p_model": 0.56,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Kocaelispor 9β. (2-3-0), Gençlerbirliği S.K. 7β. (2-1-2) — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "points",
+   "rank": 2,
+   "fair_odds": 1.78,
+   "fair_p": 0.5604,
+   "edge": 0.0087,
+   "label_key": "small",
+   "label_text": "Μικρή αξία",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Η Kocaelispor υποδέχεται την Gençlerbirliği S.K. για τη Süper Lig και ψάχνει το τρίποντο. Η Kocaelispor έχει να χάσει 6 αγώνες, ενώ η Gençlerbirliği S.K. έχει δύο νίκες, μία ισοπαλία και δύο ήττες στα πέντε τελευταία. Η απόδοση πληρώνει λίγο παραπάνω απ' ό,τι αξίζει — μικρή αξία, γι' αυτό με μισό ποσό. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 56%, δηλαδή δίκαιη απόδοση 1,78. Απουσίες: Kocaelispor: T. Bingol (τιμωρία), M. Haidara, A. Jovanovic, Show και άλλοι 1 · Gençlerbirliği S.K.: G. Akkan, D. Goutas, K. Rodrigues. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,48 γκολ. Χωρίς εγγύηση: περίπου 44 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 2,
+     "d": 3,
+     "l": 0,
+     "gf": 7,
+     "ga": 4,
+     "cs": 3,
+     "scored_in": 4,
+     "le3": 3,
+     "ge3": 2,
+     "win_streak": 0,
+     "unbeaten": 6,
+     "winless": 1,
+     "venue": "home",
+     "vn": 5,
+     "vw": 2,
+     "vd": 2,
+     "vl": 1
+    },
+    "away": {
+     "n": 5,
+     "w": 2,
+     "d": 1,
+     "l": 2,
+     "gf": 7,
+     "ga": 6,
+     "cs": 3,
+     "scored_in": 3,
+     "le3": 3,
+     "ge3": 3,
+     "win_streak": 0,
+     "unbeaten": 1,
+     "winless": 2,
+     "venue": "away",
+     "vn": 5,
+     "vw": 0,
+     "vd": 0,
+     "vl": 5
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Νίκη γηπεδούχου (1)"
+    ],
+    [
+     "Απόδοση",
+     "1,80"
+    ],
+    [
+     "Δίκαιη",
+     "1,78 (56%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Kocaelispor 9β. (2-3-0), Gençlerbirliği S.K. 7β. (2-1-2) — συμφωνεί."
+    ],
+    [
+     "Απουσίες",
+     "Kocaelispor: Kocaelispor'da"
+    ]
+   ],
+   "slug": "2026-12-13-kocaelispor-gen-lerbirli-i-s-k-1"
+  },
+  {
+   "id": "490d1446ed59",
+   "category": "board_points",
+   "label": "Σημεία – Top 5",
+   "date": "2026-12-13",
+   "ko": "15:00",
+   "league": "ESP",
+   "league_name": "La Liga",
+   "home": "Atletico Madrid",
+   "away": "Valencia",
+   "sel": "Νίκη γηπεδούχου (1)",
+   "sel_code": "1",
+   "price": 1.42,
+   "p_model": 0.708,
+   "form_status": "contradicts",
+   "form_line": "Φόρμα (τελ. 5): Atletico Madrid 6β. (2-0-3), Valencia 10β. (3-1-1) — αντίθετη.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "points",
+   "rank": 3,
+   "fair_odds": 1.41,
+   "fair_p": 0.7084,
+   "edge": 0.006,
+   "label_key": "small",
+   "label_text": "Μικρή αξία",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Η Atletico Madrid υποδέχεται την Valencia για τη La Liga και ψάχνει το τρίποντο. Στα πέντε τελευταία ματς, η Atletico Madrid έχει δύο νίκες και τρεις ήττες, ενώ η Valencia έχει τρεις νίκες, μία ισοπαλία και μία ήττα. Μπροστά στον κόσμο της η Atletico Madrid μετράει τρεις νίκες στα πέντε τελευταία ματς. Η απόδοση πληρώνει λίγο παραπάνω απ' ό,τι αξίζει — μικρή αξία, γι' αυτό με μισό ποσό. Προσοχή: η φόρμα των τελευταίων 5 δεν συμφωνεί. Η έγκυρη αγορά το τιμά στο 71%, δηλαδή δίκαιη απόδοση 1,41. Απουσίες: Atletico Madrid: J. Alvarez, A. Baena, A. Lookman, A. Sorloth · Valencia: S. Canos, A. Dieng, D. Lopez, J. Vazquez. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,92 γκολ. Χωρίς εγγύηση: περίπου 29 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 2,
+     "d": 0,
+     "l": 3,
+     "gf": 13,
+     "ga": 12,
+     "cs": 1,
+     "scored_in": 5,
+     "le3": 3,
+     "ge3": 5,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 2,
+     "venue": "home",
+     "vn": 5,
+     "vw": 3,
+     "vd": 0,
+     "vl": 2
+    },
+    "away": {
+     "n": 5,
+     "w": 3,
+     "d": 1,
+     "l": 1,
+     "gf": 6,
+     "ga": 4,
+     "cs": 3,
+     "scored_in": 4,
+     "le3": 5,
+     "ge3": 2,
+     "win_streak": 1,
+     "unbeaten": 3,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 4,
+     "vd": 1,
+     "vl": 0
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Νίκη γηπεδούχου (1)"
+    ],
+    [
+     "Απόδοση",
+     "1,42"
+    ],
+    [
+     "Δίκαιη",
+     "1,41 (71%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "δεν συμφωνεί · Atletico Madrid 6β. (2-0-3), Valencia 10β. (3-1-1) — αντίθετη."
+    ],
+    [
+     "Απουσίες",
+     "Atletico Madrid: Sorloth, Midfielder Barrena · Valencia: Alvarez, Julián"
+    ]
+   ],
+   "slug": "2026-12-13-atletico-madrid-valencia-1"
+  },
+  {
+   "id": "f2917c990fa7",
+   "category": "board_points",
+   "label": "Σημεία – Top 5",
+   "date": "2026-12-13",
+   "ko": "16:00",
+   "league": "EPL",
+   "league_name": "Premier League",
+   "home": "Arsenal",
+   "away": "Bournemouth",
+   "sel": "Νίκη γηπεδούχου (1)",
+   "sel_code": "1",
+   "price": 1.7,
+   "p_model": 0.591,
+   "form_status": "contradicts",
+   "form_line": "Φόρμα (τελ. 5): Arsenal 7β. (1-4-0), Bournemouth 10β. (3-1-1) — αντίθετη.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "points",
+   "rank": 4,
+   "fair_odds": 1.69,
+   "fair_p": 0.5911,
+   "edge": 0.0049,
+   "label_key": "small",
+   "label_text": "Μικρή αξία",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Η Arsenal υποδέχεται την Bournemouth για τη Premier League και ψάχνει το τρίποντο. Η Arsenal έχει να χάσει 9 αγώνες, ενώ η Bournemouth έχει τρεις νίκες, μία ισοπαλία και μία ήττα στα πέντε τελευταία. Μπροστά στον κόσμο της η Arsenal δεν έχει χάσει στα πέντε τελευταία ματς. Η απόδοση πληρώνει λίγο παραπάνω απ' ό,τι αξίζει — μικρή αξία, γι' αυτό με μισό ποσό. Προσοχή: η φόρμα των τελευταίων 5 δεν συμφωνεί. Η έγκυρη αγορά το τιμά στο 59%, δηλαδή δίκαιη απόδοση 1,69. Απουσίες: Arsenal: B. Saka · Bournemouth: J. Araujo, J. Sanchez, A. Toth. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 3,15 γκολ. Ο Saliba επέστρεψε στους κανονικούς ρυθμούς και υπολογίζεται για το ματς. Χωρίς εγγύηση: περίπου 41 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 1,
+     "d": 4,
+     "l": 0,
+     "gf": 7,
+     "ga": 6,
+     "cs": 1,
+     "scored_in": 5,
+     "le3": 3,
+     "ge3": 2,
+     "win_streak": 0,
+     "unbeaten": 9,
+     "winless": 4,
+     "venue": "home",
+     "vn": 5,
+     "vw": 4,
+     "vd": 1,
+     "vl": 0
+    },
+    "away": {
+     "n": 5,
+     "w": 3,
+     "d": 1,
+     "l": 1,
+     "gf": 6,
+     "ga": 4,
+     "cs": 2,
+     "scored_in": 3,
+     "le3": 5,
+     "ge3": 2,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 2,
+     "venue": "away",
+     "vn": 5,
+     "vw": 3,
+     "vd": 1,
+     "vl": 1
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Νίκη γηπεδούχου (1)"
+    ],
+    [
+     "Απόδοση",
+     "1,70"
+    ],
+    [
+     "Δίκαιη",
+     "1,69 (59%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "δεν συμφωνεί · Arsenal 7β. (1-4-0), Bournemouth 10β. (3-1-1) — αντίθετη."
+    ],
+    [
+     "Απουσίες",
+     "Arsenal: Saka · Bournemouth: Saka"
+    ]
+   ],
+   "slug": "2026-12-13-arsenal-bournemouth-1"
+  },
+  {
+   "id": "9500d1271a36",
+   "category": "board_points",
+   "label": "Σημεία – Top 5",
+   "date": "2026-12-13",
+   "ko": "19:30",
+   "league": "BEL",
+   "league_name": "Jupiler Pro League",
+   "home": "KV Mechelen",
+   "away": "Union St. Gilloise",
+   "sel": "Νίκη φιλοξενούμενου (2)",
+   "sel_code": "2",
+   "price": 1.45,
+   "p_model": 0.689,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): KV Mechelen 6β. (2-0-3), Union St. Gilloise 15β. (5-0-0) — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "points",
+   "rank": 5,
+   "fair_odds": 1.45,
+   "fair_p": 0.6889,
+   "edge": -0.0011,
+   "label_key": "none",
+   "label_text": "Όχι value",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Η Union St. Gilloise ταξιδεύει στην έδρα της KV Mechelen για τη Jupiler Pro League με τον ρόλο του φαβορί. Η Union St. Gilloise έρχεται με πέντε σερί νίκες, ενώ η KV Mechelen έχει δύο νίκες και τρεις ήττες στα πέντε τελευταία. Εκτός έδρας η Union St. Gilloise δεν έχει χάσει στα πέντε τελευταία ματς. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 69%, δηλαδή δίκαιη απόδοση 1,45. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,41 γκολ. Χωρίς εγγύηση: περίπου 31 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 2,
+     "d": 0,
+     "l": 3,
+     "gf": 6,
+     "ga": 11,
+     "cs": 1,
+     "scored_in": 4,
+     "le3": 2,
+     "ge3": 3,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 3,
+     "venue": "home",
+     "vn": 5,
+     "vw": 2,
+     "vd": 0,
+     "vl": 3
+    },
+    "away": {
+     "n": 5,
+     "w": 5,
+     "d": 0,
+     "l": 0,
+     "gf": 12,
+     "ga": 4,
+     "cs": 2,
+     "scored_in": 5,
+     "le3": 3,
+     "ge3": 3,
+     "win_streak": 5,
+     "unbeaten": 15,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 5,
+     "vd": 0,
+     "vl": 0
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Νίκη φιλοξενούμενου (2)"
+    ],
+    [
+     "Απόδοση",
+     "1,45"
+    ],
+    [
+     "Δίκαιη",
+     "1,45 (69%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "KV Mechelen 6β. (2-0-3), Union St. Gilloise 15β. (5-0-0) — συμφωνεί."
+    ]
+   ],
+   "slug": "2026-12-13-kv-mechelen-union-st-gilloise-2"
+  },
+  {
+   "id": "efbf63584fbd",
+   "category": "board_goals",
+   "label": "Γκολ – Top 5",
+   "date": "2026-12-13",
+   "ko": "16:00",
+   "league": "EPL",
+   "league_name": "Premier League",
+   "home": "Sunderland",
+   "away": "Nottingham Forest",
+   "sel": "Δεν σκοράρουν και οι δύο (NG)",
+   "sel_code": "NG",
+   "price": 1.8,
+   "p_model": 0.567,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Sunderland NG σε 4/5, Nottingham Forest σε 2/5 — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "goals",
+   "rank": 1,
+   "fair_odds": 1.77,
+   "fair_p": 0.5665,
+   "edge": 0.0197,
+   "label_key": "small",
+   "label_text": "Μικρή αξία",
+   "stake_units": null,
+   "estimated": true,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Η Sunderland κράτησε ανέπαφη την εστία της σε 3 από τα πέντε τελευταία, η Nottingham Forest σε 1. Η τιμή είναι ελαφρώς «φουσκωμένη» υπέρ μας (η δίκαιη τιμή εδώ είναι εκτίμηση): μικρή αξία, γι' αυτό μισό ποσό. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 57%, δηλαδή δίκαιη απόδοση 1,77. Απουσίες: Sunderland: D. Ballard, E. Le Fee, T. Meunier (τιμωρία), R. Mundle και άλλοι 3 · Nottingham Forest: N. Dominguez, J. McAtee, N. Savona, Igor Jesus αμφίβολος. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,82 γκολ. Ο Brobbey επέστρεψε στους κανονικούς ρυθμούς και υπολογίζεται για το ματς. Χωρίς εγγύηση: περίπου 43 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 2,
+     "d": 1,
+     "l": 2,
+     "gf": 3,
+     "ga": 4,
+     "cs": 3,
+     "scored_in": 3,
+     "le3": 5,
+     "ge3": 1,
+     "win_streak": 1,
+     "unbeaten": 1,
+     "winless": 0,
+     "venue": "home",
+     "vn": 5,
+     "vw": 1,
+     "vd": 1,
+     "vl": 3
+    },
+    "away": {
+     "n": 5,
+     "w": 2,
+     "d": 2,
+     "l": 1,
+     "gf": 7,
+     "ga": 6,
+     "cs": 1,
+     "scored_in": 3,
+     "le3": 3,
+     "ge3": 2,
+     "win_streak": 0,
+     "unbeaten": 3,
+     "winless": 2,
+     "venue": "away",
+     "vn": 5,
+     "vw": 0,
+     "vd": 2,
+     "vl": 3
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Δεν σκοράρουν και οι δύο (NG)"
+    ],
+    [
+     "Απόδοση",
+     "1,80"
+    ],
+    [
+     "Δίκαιη",
+     "1,77 (57%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Sunderland NG σε 4/5, Nottingham Forest σε 2/5 — συμφωνεί."
+    ],
+    [
+     "Απουσίες",
+     "Sunderland: Meunier"
+    ]
+   ],
+   "slug": "2026-12-13-sunderland-nottingham-forest-ng"
+  },
+  {
+   "id": "5341b5d53850",
+   "category": "board_goals",
+   "label": "Γκολ – Top 5",
+   "date": "2026-12-13",
+   "ko": "17:30",
+   "league": "POR",
+   "league_name": "Primeira Liga",
+   "home": "Moreirense",
+   "away": "Famalicao",
+   "sel": "Δεν σκοράρουν και οι δύο (NG)",
+   "sel_code": "NG",
+   "price": 1.88,
+   "p_model": 0.539,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Moreirense NG σε 2/5, Famalicao σε 4/5 — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "goals",
+   "rank": 2,
+   "fair_odds": 1.85,
+   "fair_p": 0.5395,
+   "edge": 0.0142,
+   "label_key": "small",
+   "label_text": "Μικρή αξία",
+   "stake_units": null,
+   "estimated": true,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Η Moreirense κράτησε ανέπαφη την εστία της σε 0 από τα πέντε τελευταία, η Famalicao σε 2. Η απόδοση πληρώνει λίγο παραπάνω απ' ό,τι αξίζει (η δίκαιη τιμή εδώ είναι εκτίμηση) — μικρή αξία, γι' αυτό με μισό ποσό. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 54%, δηλαδή δίκαιη απόδοση 1,85. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,36 γκολ. Χωρίς εγγύηση: περίπου 46 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 2,
+     "d": 0,
+     "l": 3,
+     "gf": 7,
+     "ga": 9,
+     "cs": 0,
+     "scored_in": 3,
+     "le3": 3,
+     "ge3": 3,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 3,
+     "venue": "home",
+     "vn": 5,
+     "vw": 2,
+     "vd": 0,
+     "vl": 3
+    },
+    "away": {
+     "n": 5,
+     "w": 3,
+     "d": 0,
+     "l": 2,
+     "gf": 8,
+     "ga": 8,
+     "cs": 2,
+     "scored_in": 3,
+     "le3": 2,
+     "ge3": 4,
+     "win_streak": 1,
+     "unbeaten": 1,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 2,
+     "vd": 1,
+     "vl": 2
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Δεν σκοράρουν και οι δύο (NG)"
+    ],
+    [
+     "Απόδοση",
+     "1,88"
+    ],
+    [
+     "Δίκαιη",
+     "1,85 (54%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Moreirense NG σε 2/5, Famalicao σε 4/5 — συμφωνεί."
+    ]
+   ],
+   "slug": "2026-12-13-moreirense-famalicao-ng"
+  },
+  {
+   "id": "8b2bf7c23f83",
+   "category": "board_goals",
+   "label": "Γκολ – Top 5",
+   "date": "2026-12-13",
+   "ko": "16:00",
+   "league": "ITA2",
+   "league_name": "Serie B",
+   "home": "Cremonese",
+   "away": "Carrarese",
+   "sel": "Δεν σκοράρουν και οι δύο (NG)",
+   "sel_code": "NG",
+   "price": 1.98,
+   "p_model": 0.509,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Cremonese NG σε 2/5, Carrarese σε 4/5 — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "goals",
+   "rank": 3,
+   "fair_odds": 1.96,
+   "fair_p": 0.5091,
+   "edge": 0.008,
+   "label_key": "small",
+   "label_text": "Μικρή αξία",
+   "stake_units": null,
+   "estimated": true,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Η Cremonese κράτησε ανέπαφη την εστία της σε 0 από τα πέντε τελευταία, η Carrarese σε 4. Η τιμή είναι ελαφρώς «φουσκωμένη» υπέρ μας (η δίκαιη τιμή εδώ είναι εκτίμηση): μικρή αξία, γι' αυτό μισό ποσό. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 51%, δηλαδή δίκαιη απόδοση 1,96. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,83 γκολ. Απουσίες: Carrarese: Piolanti, Barbieri, Sportgrigiorosso · Cremonese: Barbieri. Χωρίς εγγύηση: περίπου 49 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 1,
+     "d": 2,
+     "l": 2,
+     "gf": 5,
+     "ga": 6,
+     "cs": 0,
+     "scored_in": 3,
+     "le3": 4,
+     "ge3": 2,
+     "win_streak": 0,
+     "unbeaten": 3,
+     "winless": 2,
+     "venue": "home",
+     "vn": 5,
+     "vw": 1,
+     "vd": 2,
+     "vl": 2
+    },
+    "away": {
+     "n": 5,
+     "w": 5,
+     "d": 0,
+     "l": 0,
+     "gf": 9,
+     "ga": 1,
+     "cs": 4,
+     "scored_in": 5,
+     "le3": 4,
+     "ge3": 1,
+     "win_streak": 5,
+     "unbeaten": 5,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 3,
+     "vd": 0,
+     "vl": 2
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Δεν σκοράρουν και οι δύο (NG)"
+    ],
+    [
+     "Απόδοση",
+     "1,98"
+    ],
+    [
+     "Δίκαιη",
+     "1,96 (51%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Cremonese NG σε 2/5, Carrarese σε 4/5 — συμφωνεί."
+    ],
+    [
+     "Απουσίες",
+     "Carrarese: Piolanti, Barbieri, Sportgrigiorosso · Cremonese: Barbieri"
+    ]
+   ],
+   "slug": "2026-12-13-cremonese-carrarese-ng"
+  },
+  {
+   "id": "0f4dc53a4261",
+   "category": "board_goals",
+   "label": "Γκολ – Top 5",
+   "date": "2026-12-13",
+   "ko": "19:00",
+   "league": "ITA",
+   "league_name": "Serie A",
+   "home": "Parma",
+   "away": "Fiorentina",
+   "sel": "Under 3.5 γκολ",
+   "sel_code": "U3.5",
+   "price": 1.45,
+   "p_model": 0.692,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Parma Under 3.5 σε 4/5, Fiorentina σε 2/5 — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "goals",
+   "rank": 4,
+   "fair_odds": 1.45,
+   "fair_p": 0.6915,
+   "edge": 0.0027,
+   "label_key": "small",
+   "label_text": "Μικρή αξία",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Δεν περιμένουμε πυροτεχνήματα: σε 6 από τα τελευταία 10 ματς των δύο ομάδων μπήκαν το πολύ τρία γκολ. Η απόδοση πληρώνει λίγο παραπάνω απ' ό,τι αξίζει — μικρή αξία, γι' αυτό με μισό ποσό. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 69%, δηλαδή δίκαιη απόδοση 1,45. Απουσίες: Parma: Diego Carlos, G. Fabbian (τιμωρία), L. Valenti · Fiorentina: F. Parisi, M. Pongracic, R. Sottil, V. Valdepenas. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 3,37 γκολ. Χωρίς εγγύηση: περίπου 31 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 1,
+     "d": 0,
+     "l": 4,
+     "gf": 5,
+     "ga": 11,
+     "cs": 1,
+     "scored_in": 3,
+     "le3": 4,
+     "ge3": 4,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 4,
+     "venue": "home",
+     "vn": 5,
+     "vw": 1,
+     "vd": 1,
+     "vl": 3
+    },
+    "away": {
+     "n": 5,
+     "w": 2,
+     "d": 1,
+     "l": 2,
+     "gf": 9,
+     "ga": 9,
+     "cs": 0,
+     "scored_in": 3,
+     "le3": 2,
+     "ge3": 4,
+     "win_streak": 1,
+     "unbeaten": 1,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 1,
+     "vd": 0,
+     "vl": 4
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Under 3.5 γκολ"
+    ],
+    [
+     "Απόδοση",
+     "1,45"
+    ],
+    [
+     "Δίκαιη",
+     "1,45 (69%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Parma Under 3.5 σε 4/5, Fiorentina σε 2/5 — συμφωνεί."
+    ],
+    [
+     "Απουσίες",
+     "Fiorentina: Fiorentina's Valdepenas, Víctor Valdepeñas, Faces Weeks, Pobega και άλλοι 1 · Parma: Giovanni Fabbian"
+    ]
+   ],
+   "slug": "2026-12-13-parma-fiorentina-u3-5"
+  },
+  {
+   "id": "438f798595b3",
+   "category": "board_goals",
+   "label": "Γκολ – Top 5",
+   "date": "2026-12-13",
+   "ko": "21:00",
+   "league": "NED",
+   "league_name": "Eredivisie",
+   "home": "Ajax",
+   "away": "Cambuur",
+   "sel": "Over 3.5 γκολ",
+   "sel_code": "O3.5",
+   "price": 1.78,
+   "p_model": 0.562,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Ajax Over 3.5 σε 2/5, Cambuur σε 4/5 — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "goals",
+   "rank": 5,
+   "fair_odds": 1.78,
+   "fair_p": 0.5623,
+   "edge": 0.001,
+   "label_key": "small",
+   "label_text": "Μικρή αξία",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Ματς με άρωμα γκολ: σε 8 από τα τελευταία 10 παιχνίδια των δύο ομάδων μπήκαν τρία ή περισσότερα. Η επίθεση της Cambuur έχει 12 γκολ στα πέντε τελευταία. Η απόδοση πληρώνει λίγο παραπάνω απ' ό,τι αξίζει — μικρή αξία, γι' αυτό με μισό ποσό. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 56%, δηλαδή δίκαιη απόδοση 1,78. Απουσίες: Ajax: S. Berghuis, D. Blind, Caio Henrique, K. Dolberg και άλλοι 4 · Cambuur: J. Amofa, S. Vink. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,62 γκολ. Ο Caio Henrique επέστρεψε στους κανονικούς ρυθμούς και υπολογίζεται για το ματς. Χωρίς εγγύηση: περίπου 44 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 3,
+     "d": 2,
+     "l": 0,
+     "gf": 11,
+     "ga": 3,
+     "cs": 3,
+     "scored_in": 5,
+     "le3": 3,
+     "ge3": 3,
+     "win_streak": 1,
+     "unbeaten": 11,
+     "winless": 0,
+     "venue": "home",
+     "vn": 5,
+     "vw": 3,
+     "vd": 2,
+     "vl": 0
+    },
+    "away": {
+     "n": 5,
+     "w": 2,
+     "d": 1,
+     "l": 2,
+     "gf": 12,
+     "ga": 11,
+     "cs": 1,
+     "scored_in": 5,
+     "le3": 1,
+     "ge3": 5,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 2,
+     "venue": "away",
+     "vn": 5,
+     "vw": 3,
+     "vd": 1,
+     "vl": 1
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Over 3.5 γκολ"
+    ],
+    [
+     "Απόδοση",
+     "1,78"
+    ],
+    [
+     "Δίκαιη",
+     "1,78 (56%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Ajax Over 3.5 σε 2/5, Cambuur σε 4/5 — συμφωνεί."
+    ]
+   ],
+   "slug": "2026-12-13-ajax-cambuur-o3-5"
+  },
+  {
+   "id": "13a7ecca2adb",
+   "category": "fun2",
+   "label": "Fun 2 (στατιστικό μοτίβο)",
+   "date": "2026-12-13",
+   "ko": "17:45",
+   "league": "NED",
+   "league_name": "Eredivisie",
+   "home": "AZ Alkmaar",
+   "away": "NEC Nijmegen",
+   "sel": "Διπλή ευκαιρία X2",
+   "sel_code": "X2",
+   "price": 2.21,
+   "p_model": 0.506,
+   "form_status": "neutral",
+   "form_line": "Φόρμα (τελ. 5): AZ Alkmaar 7β. (2-1-2), NEC Nijmegen 6β. (2-0-3).",
+   "pattern": {
+    "text": "NEC Nijmegen εκτός έδρας, Διπλή ευκαιρία X2 (λίγκα 57%)",
+    "sample": 58,
+    "hits": 38,
+    "hit_rate": 0.6552,
+    "league_rate": 0.5703,
+    "roi": 0.0206,
+    "roi_n": 128
+   },
+   "model_agrees": true,
+   "sharp": "contrarian",
+   "sharp_fair_p": 0.401,
+   "sharp_fair_odds": 2.49,
+   "sharp_explain": "Η έγκυρη αγορά εκτιμά την πιθανότητα στο 40%. Αυτό αντιστοιχεί σε δίκαιη απόδοση 2.49 — το όριο ισορροπίας, όπου μακροπρόθεσμα ούτε κερδίζεις ούτε χάνεις. Η απόδοση που μας δίνεται είναι 2.21, χαμηλότερη από αυτό το όριο, γι' αυτό δεν το προτείνουμε.",
+   "not_recommended": true,
+   "slug": "2026-12-13-az-alkmaar-nec-nijmegen",
+   "section": "points",
+   "legacy": true
+  },
+  {
+   "id": "77120b983fc1",
+   "category": "value",
+   "label": "Value",
+   "date": "2026-12-13",
+   "ko": "17:00",
+   "league": "GR1",
+   "league_name": "Super League Ελλάδας",
+   "home": "Atromitos",
+   "away": "Olympiakos",
+   "sel": "Ισοπαλία (Χ)",
+   "sel_code": "X",
+   "price": 4.34,
+   "p_model": 0.301,
+   "form_status": "contradicts",
+   "form_line": "Φόρμα (τελ. 5): Atromitos 5β. (1-2-2), Olympiakos 13β. (4-1-0) — αντίθετη.",
+   "pattern": null,
+   "model_agrees": null,
+   "sharp": "contrarian",
+   "sharp_fair_p": 0.1903,
+   "sharp_fair_odds": 5.25,
+   "sharp_explain": "Η έγκυρη αγορά εκτιμά την πιθανότητα στο 19%. Αυτό αντιστοιχεί σε δίκαιη απόδοση 5.25 — το όριο ισορροπίας, όπου μακροπρόθεσμα ούτε κερδίζεις ούτε χάνεις. Η απόδοση που μας δίνεται είναι 4.34, χαμηλότερη από αυτό το όριο, γι' αυτό δεν το προτείνουμε.",
+   "not_recommended": true,
+   "slug": "2026-12-13-atromitos-olympiakos",
+   "section": "points",
+   "legacy": true
+  },
+  {
+   "id": "0d9ae93da3e5",
+   "category": "fun2",
+   "label": "Fun 2 (στατιστικό μοτίβο)",
+   "date": "2026-12-13",
+   "ko": "13:15",
+   "league": "NED",
+   "league_name": "Eredivisie",
+   "home": "PSV Eindhoven",
+   "away": "SC Telstar",
+   "sel": "Και οι δύο σκοράρουν (GG)",
+   "sel_code": "GG",
+   "price": 1.69,
+   "p_model": 0.645,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): PSV Eindhoven GG σε 3/5, SC Telstar σε 4/5 — συμφωνεί.",
+   "pattern": {
+    "text": "PSV Eindhoven (εντός+εκτός), GG (λίγκα 60%)",
+    "sample": 80,
+    "hits": 58,
+    "hit_rate": 0.725,
+    "league_rate": 0.597,
+    "roi": 0.0284,
+    "roi_n": 88
+   },
+   "model_agrees": true,
+   "sharp": "n/a",
+   "slug": "2026-12-13-psv-eindhoven-sc-telstar",
+   "section": "goals",
+   "legacy": true
+  },
+  {
+   "id": "801339d25529",
+   "category": "fun2",
+   "label": "Fun 2 (στατιστικό μοτίβο)",
+   "date": "2026-12-13",
+   "ko": "20:30",
+   "league": "ITA2",
+   "league_name": "Serie B",
+   "home": "Modena",
+   "away": "Catanzaro",
+   "sel": "Και οι δύο σκοράρουν (GG)",
+   "sel_code": "GG",
+   "price": 1.8,
+   "p_model": 0.54,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Modena GG σε 1/5, Catanzaro σε 5/5 — συμφωνεί.",
+   "pattern": {
+    "text": "Catanzaro (εντός+εκτός), GG (λίγκα 55%)",
+    "sample": 80,
+    "hits": 55,
+    "hit_rate": 0.6875,
+    "league_rate": 0.5531,
+    "roi": 0.0284,
+    "roi_n": 88
+   },
+   "model_agrees": true,
+   "sharp": "n/a",
+   "slug": "2026-12-13-modena-catanzaro",
+   "section": "goals",
+   "legacy": true
+  },
+  {
+   "id": "a7e03d97d85d",
+   "category": "fun2",
+   "label": "Fun 2 (στατιστικό μοτίβο)",
+   "date": "2026-12-13",
+   "ko": "15:00",
+   "league": "ESP",
+   "league_name": "La Liga",
+   "home": "Atlético Madrid",
+   "away": "Valencia",
+   "sel": "Και οι δύο σκοράρουν (GG)",
+   "sel_code": "GG",
+   "price": 2.02,
+   "p_model": 0.493,
+   "form_status": "neutral",
+   "form_line": "Φόρμα (τελ. 5): Atlético Madrid GG σε 4/5, Valencia σε 1/5.",
+   "pattern": {
+    "text": "στη La Liga, GG στα τελευταία 40 ματς της λίγκας",
+    "sample": 40,
+    "hits": 25,
+    "hit_rate": 0.625,
+    "league_rate": null,
+    "roi": 0.0284,
+    "roi_n": 88
+   },
+   "model_agrees": true,
+   "sharp": "n/a",
+   "slug": "2026-12-13-atl-tico-madrid-valencia",
+   "section": "goals",
+   "legacy": true
+  },
+  {
+   "id": "9bc3c59d804d",
+   "category": "fun2",
+   "label": "Fun 2 (στατιστικό μοτίβο)",
+   "date": "2026-12-13",
+   "ko": "16:00",
+   "league": "EPL",
+   "league_name": "Premier League",
+   "home": "Arsenal",
+   "away": "Bournemouth",
+   "sel": "Και οι δύο σκοράρουν (GG)",
+   "sel_code": "GG",
+   "price": 1.78,
+   "p_model": 0.487,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Arsenal GG σε 4/5, Bournemouth σε 2/5 — συμφωνεί.",
+   "pattern": {
+    "text": "Bournemouth εκτός έδρας, GG (λίγκα 58%)",
+    "sample": 63,
+    "hits": 46,
+    "hit_rate": 0.7302,
+    "league_rate": 0.5758,
+    "roi": 0.0284,
+    "roi_n": 88
+   },
+   "model_agrees": false,
+   "sharp": "n/a",
+   "slug": "2026-12-13-arsenal-bournemouth",
+   "section": "goals",
+   "legacy": true
+  },
+  {
+   "id": "b1746ba56ca8",
+   "category": "fun2",
+   "label": "Fun 2 (στατιστικό μοτίβο)",
+   "date": "2026-12-13",
+   "ko": "22:00",
+   "league": "ESP",
+   "league_name": "La Liga",
+   "home": "Real Madrid",
+   "away": "Osasuna",
+   "sel": "Και οι δύο σκοράρουν (GG)",
+   "sel_code": "GG",
+   "price": 2.0,
+   "p_model": 0.485,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Real Madrid GG σε 3/5, Osasuna σε 3/5 — συμφωνεί.",
+   "pattern": {
+    "text": "στη La Liga, GG στα τελευταία 40 ματς της λίγκας",
+    "sample": 40,
+    "hits": 25,
+    "hit_rate": 0.625,
+    "league_rate": null,
+    "roi": 0.0284,
+    "roi_n": 88
+   },
+   "model_agrees": true,
+   "sharp": "n/a",
+   "slug": "2026-12-13-real-madrid-osasuna",
+   "section": "goals",
+   "legacy": true
+  },
+  {
+   "id": "e43457545007",
+   "category": "value",
+   "label": "Value",
+   "date": "2026-12-13",
+   "ko": "19:00",
+   "league": "GR1",
+   "league_name": "Super League Ελλάδας",
+   "home": "AEK",
+   "away": "Volos NFC",
+   "sel": "Under 2.5 γκολ",
+   "sel_code": "U2.5",
+   "price": 2.89,
+   "p_model": 0.405,
+   "form_status": "neutral",
+   "form_line": "Φόρμα (τελ. 5): AEK Under 2.5 σε 2/5 (μ.ό. 3.2 γκολ), Volos NFC σε 3/5 (μ.ό. 2.0 γκολ).",
+   "pattern": null,
+   "model_agrees": null,
+   "sharp": "n/a",
+   "slug": "2026-12-13-aek-volos-nfc",
+   "section": "goals",
+   "also_fun": true,
+   "legacy": true
+  }
+ ],
+ "generator": "llm",
+ "model": "cloudflare:@cf/qwen/qwen3.8-27b",
+ "board_intro": "Η μέρα έχει μία ευκαιρία με πραγματική αξία: απόδοση που πληρώνει καθαρά παραπάνω απ' ό,τι αξίζει. Ξεχωρίζουν: Lask Linz – Austria Vienna (Νίκη γηπεδούχου (1), VALUE) · Sudtirol – Hellas Verona (Δεν σκοράρουν και οι δύο (NG), Μικρή αξία).",
+ "facts": {
+  "be95fcab7a77": [
+   [
+    "Επιλογή",
+    "Νίκη γηπεδούχου (1)"
+   ],
+   [
+    "Απόδοση",
+    "1,44"
+   ],
+   [
+    "Δίκαιη",
+    "1,40 (71%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Lask Linz 13β. (4-1-0), Austria Vienna 7β. (2-1-2) — συμφωνεί."
+   ]
+  ],
+  "be76802bf52a": [
+   [
+    "Επιλογή",
+    "Δεν σκοράρουν και οι δύο (NG)"
+   ],
+   [
+    "Απόδοση",
+    "2,05"
+   ],
+   [
+    "Δίκαιη",
+    "2,00 (50%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "ουδέτερη · Sudtirol NG σε 3/5, Hellas Verona σε 2/5."
+   ]
+  ],
+  "f2e89537b0e0": [
+   [
+    "Επιλογή",
+    "Νίκη γηπεδούχου (1)"
+   ],
+   [
+    "Απόδοση",
+    "1,83"
+   ],
+   [
+    "Δίκαιη",
+    "1,80 (55%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "ουδέτερη · Brighton 5β. (1-2-2), Everton 5β. (1-2-2)."
+   ],
+   [
+    "Απουσίες",
+    "Everton: Christian Norgaard"
+   ]
+  ],
+  "50b3b6715734": [
+   [
+    "Επιλογή",
+    "Νίκη γηπεδούχου (1)"
+   ],
+   [
+    "Απόδοση",
+    "1,80"
+   ],
+   [
+    "Δίκαιη",
+    "1,78 (56%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Kocaelispor 9β. (2-3-0), Gençlerbirliği S.K. 7β. (2-1-2) — συμφωνεί."
+   ],
+   [
+    "Απουσίες",
+    "Kocaelispor: Kocaelispor'da"
+   ]
+  ],
+  "490d1446ed59": [
+   [
+    "Επιλογή",
+    "Νίκη γηπεδούχου (1)"
+   ],
+   [
+    "Απόδοση",
+    "1,42"
+   ],
+   [
+    "Δίκαιη",
+    "1,41 (71%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "δεν συμφωνεί · Atletico Madrid 6β. (2-0-3), Valencia 10β. (3-1-1) — αντίθετη."
+   ],
+   [
+    "Απουσίες",
+    "Atletico Madrid: Sorloth, Midfielder Barrena · Valencia: Alvarez, Julián"
+   ]
+  ],
+  "f2917c990fa7": [
+   [
+    "Επιλογή",
+    "Νίκη γηπεδούχου (1)"
+   ],
+   [
+    "Απόδοση",
+    "1,70"
+   ],
+   [
+    "Δίκαιη",
+    "1,69 (59%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "δεν συμφωνεί · Arsenal 7β. (1-4-0), Bournemouth 10β. (3-1-1) — αντίθετη."
+   ],
+   [
+    "Απουσίες",
+    "Arsenal: Saka · Bournemouth: Saka"
+   ]
+  ],
+  "9500d1271a36": [
+   [
+    "Επιλογή",
+    "Νίκη φιλοξενούμενου (2)"
+   ],
+   [
+    "Απόδοση",
+    "1,45"
+   ],
+   [
+    "Δίκαιη",
+    "1,45 (69%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "KV Mechelen 6β. (2-0-3), Union St. Gilloise 15β. (5-0-0) — συμφωνεί."
+   ]
+  ],
+  "efbf63584fbd": [
+   [
+    "Επιλογή",
+    "Δεν σκοράρουν και οι δύο (NG)"
+   ],
+   [
+    "Απόδοση",
+    "1,80"
+   ],
+   [
+    "Δίκαιη",
+    "1,77 (57%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Sunderland NG σε 4/5, Nottingham Forest σε 2/5 — συμφωνεί."
+   ],
+   [
+    "Απουσίες",
+    "Sunderland: Meunier"
+   ]
+  ],
+  "5341b5d53850": [
+   [
+    "Επιλογή",
+    "Δεν σκοράρουν και οι δύο (NG)"
+   ],
+   [
+    "Απόδοση",
+    "1,88"
+   ],
+   [
+    "Δίκαιη",
+    "1,85 (54%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Moreirense NG σε 2/5, Famalicao σε 4/5 — συμφωνεί."
+   ]
+  ],
+  "8b2bf7c23f83": [
+   [
+    "Επιλογή",
+    "Δεν σκοράρουν και οι δύο (NG)"
+   ],
+   [
+    "Απόδοση",
+    "1,98"
+   ],
+   [
+    "Δίκαιη",
+    "1,96 (51%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Cremonese NG σε 2/5, Carrarese σε 4/5 — συμφωνεί."
+   ],
+   [
+    "Απουσίες",
+    "Carrarese: Piolanti, Barbieri, Sportgrigiorosso · Cremonese: Barbieri"
+   ]
+  ],
+  "0f4dc53a4261": [
+   [
+    "Επιλογή",
+    "Under 3.5 γκολ"
+   ],
+   [
+    "Απόδοση",
+    "1,45"
+   ],
+   [
+    "Δίκαιη",
+    "1,45 (69%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Parma Under 3.5 σε 4/5, Fiorentina σε 2/5 — συμφωνεί."
+   ],
+   [
+    "Απουσίες",
+    "Fiorentina: Fiorentina's Valdepenas, Víctor Valdepeñas, Faces Weeks, Pobega και άλλοι 1 · Parma: Giovanni Fabbian"
+   ]
+  ],
+  "438f798595b3": [
+   [
+    "Επιλογή",
+    "Over 3.5 γκολ"
+   ],
+   [
+    "Απόδοση",
+    "1,78"
+   ],
+   [
+    "Δίκαιη",
+    "1,78 (56%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Ajax Over 3.5 σε 2/5, Cambuur σε 4/5 — συμφωνεί."
+   ]
+  ]
+ }
+}
