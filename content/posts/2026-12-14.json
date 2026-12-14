@@ -1,0 +1,1529 @@
+{
+ "date": "2026-12-14",
+ "published_at": "2026-12-14T09:34:50+02:00",
+ "title": "Η Benfica σε φλόγα και η Beşiktaş χωρίς ήττα: Οι ευκαιρίες της Δευτέρας",
+ "lede": "Η μέρα ανοίγει με την Benfica να κυνηγάει το 7ο σερί νίκη, ενώ η Beşiktaş δοκιμάζεται εκτός έδρας χωρίς να έχει χάσει εδώ και 6 αγώνες. Στα Σημεία βλέπουμε καθαρά προγνωστικά, ενώ στα Γκολ κυριαρχούν οι Under, με την εξαίρεση του Over 2.5 στο Benfica-Braga.",
+ "texts": {
+  "3451ea95ef20": "Το μοτίβο επαληθεύτηκε σε 55 από τα 80 παρόμοια παιχνίδια (69%). Ο μέσος όρος της λίγκας είναι 57%. Στο ιστορικό backtest έδωσε απόδοση +2.1% σε 128 στοιχήματα. Το μοντέλο μας δίνει 54% και συμφωνεί. Δεν είναι value: είναι στατιστική παρατήρηση. Η έγκυρη αγορά εκτιμά την πιθανότητα στο 52%. Αυτό αντιστοιχεί σε δίκαιη απόδοση 1.92 — το όριο ισορροπίας, όπου μακροπρόθεσμα ούτε κερδίζεις ούτε χάνεις. Η απόδοση που μας δίνεται είναι 1.73, χαμηλότερη από αυτό το όριο, γι' αυτό δεν το προτείνουμε.",
+  "e7c7ebb5c6b8": "Το μοντέλο μας δίνει πιθανότητα 53%, αρκετά πάνω από όσο αποτιμά η αγορά.",
+  "10f3e7cdee2c": "Η Benfica έρχεται με 6 σερί νίκες και 14 γκολ στα τελευταία 5, ενώ η SC Braga έχει τρεις νίκες, μία ισοπαλία και μία ήττα. Η απόδοση πληρώνει καθαρά παραπάνω απ' ό,τι αξίζει, οπότε είναι value. Η φόρμα των τελευταίων 5 συμφωνεί με την επιλογή.",
+  "cb393a379954": "Σε 6 από τα τελευταία 10 ματς των δύο ομάδων είδαμε τουλάχιστον 3 γκολ, με την επίθεση της Benfica να έχει 14 γκολ στα τελευταία 5. Είναι μικρή αξία, οπότε προτείνεται με μισό ποσό. Η φόρμα των τελευταίων 5 συμφωνεί.",
+  "5d335cb59a37": "Η Beşiktaş έχει να χάσει 6 αγώνες, ενώ η Gaziantep FK ψάχνει νίκη εδώ και 10. Η τιμή είναι ελαφρώς «φουσκωμένη» υπέρ μας, οπότε είναι μικρή αξία με μισό ποσό. Η φόρμα των τελευταίων 5 συμφωνεί.",
+  "d97b7ecfb160": "Η Sochaux ψάχνει νίκη εδώ και 8 αγώνες, ενώ η Montpellier έχει δύο νίκες, μία ισοπαλία και δύο ήττες στα τελευταία 5. Είναι μικρή αξία, γι' αυτό με μισό ποσό. Η φόρμα των τελευταίων 5 συμφωνεί.",
+  "8fa477a967bb": "Η Juventus μετράει 4 νίκες στα τελευταία 5 στην έδρα της, ενώ η Monza έχει δύο νίκες και τρεις ήττες. Η απόδοση πληρώνει λίγο παραπάνω απ' ό,τι αξίζει, οπότε είναι μικρή αξία με μισό ποσό. Η φόρμα των τελευταίων 5 συμφωνεί.",
+  "d26acdac4818": "Η Tottenham έχει δύο νίκες, δύο ισοπαλίες και μία ήττα, ενώ η Hull City έχει τρεις νίκες, μία ισοπαλία και μία ήττα. Είναι μικρή αξία, οπότε με μισό ποσό. Η φόρμα των τελευταίων 5 δεν δίνει καθαρό σήμα.",
+  "90652d99d2ae": "Η Espanyol έχει να χάσει 5 αγώνες, ενώ η Celta Vigo ψάχνει νίκη εδώ και 6. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Η φόρμα των τελευταίων 5 συμφωνεί.",
+  "70c87eb69603": "Η Eldense έχει 13 γκολ στα τελευταία 5, η FC Andorra 14, με την Eldense να κρατάει Under 2.5 σε 4 από τα 5. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Η φόρμα των τελευταίων 5 συμφωνεί.",
+  "7feccddba620": "Σε 6 από τα τελευταία 10 παιχνίδια των δύο ομάδων τα γκολ δεν ξεπέρασαν τα 3. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Η φόρμα των τελευταίων 5 συμφωνεί.",
+  "a6d214bb09b5": "Σε 7 από τα τελευταία 10 παιχνίδια των δύο ομάδων τα γκολ δεν ξεπέρασαν τα 3. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Η φόρμα των τελευταίων 5 συμφωνεί.",
+  "2e7bd34a42ca": "Σε 6 από τα τελευταία 10 ματς των δύο ομάδων μπήκαν το πολύ 3 γκολ. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Η φόρμα των τελευταίων 5 συμφωνεί.",
+  "dbb04b2821a9": "Η Espanyol έχει 6 γκολ στα τελευταία 5, η Celta Vigo 14, με την άμυνα της Espanyol να κρατάει μόλις 2 γκολ παθητικό. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Η φόρμα των τελευταίων 5 δεν δίνει καθαρό σήμα."
+ },
+ "closing": "Στις προτάσεις της προηγούμενης μέρας βγήκαν σωστές 11 από τις 20 που κρίθηκαν (-0,62 μονάδες). Συνολικό ρεκόρ: Σημεία 51/90 σωστά, ROI -5,4%, Γκολ 62/106 σωστά, ROI -5,1%.",
+ "picks": [
+  {
+   "id": "10f3e7cdee2c",
+   "category": "board_top",
+   "label": "Ευκαιρία της ημέρας",
+   "date": "2026-12-14",
+   "ko": "22:15",
+   "league": "POR",
+   "league_name": "Primeira Liga",
+   "home": "Benfica",
+   "away": "SC Braga",
+   "sel": "Νίκη γηπεδούχου (1)",
+   "sel_code": "1",
+   "price": 1.47,
+   "p_model": 0.697,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Benfica 15β. (5-0-0), SC Braga 10β. (3-1-1) — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "top",
+   "rank": 1,
+   "fair_odds": 1.43,
+   "fair_p": 0.6969,
+   "edge": 0.0244,
+   "label_key": "value",
+   "label_text": "VALUE",
+   "stake_units": 1.0,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Η Benfica υποδέχεται την SC Braga για τη Primeira Liga και ψάχνει το τρίποντο. Η Benfica έρχεται με 6 σερί νίκες, ενώ η SC Braga έχει τρεις νίκες, μία ισοπαλία και μία ήττα στα πέντε τελευταία. Μπροστά στον κόσμο της η Benfica δεν έχει χάσει στα πέντε τελευταία ματς. Και η τιμή βοηθάει: η απόδοση πληρώνει καθαρά παραπάνω απ' ό,τι αξίζει — αυτό είναι value. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 70%, δηλαδή δίκαιη απόδοση 1,43. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,70 γκολ. Απουσίες: Benfica: Jhon Durán, Benfica-SC Braga · SC Braga: Durán. Χωρίς εγγύηση: περίπου 30 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 5,
+     "d": 0,
+     "l": 0,
+     "gf": 14,
+     "ga": 3,
+     "cs": 3,
+     "scored_in": 5,
+     "le3": 2,
+     "ge3": 4,
+     "win_streak": 6,
+     "unbeaten": 6,
+     "winless": 0,
+     "venue": "home",
+     "vn": 5,
+     "vw": 5,
+     "vd": 0,
+     "vl": 0
+    },
+    "away": {
+     "n": 5,
+     "w": 3,
+     "d": 1,
+     "l": 1,
+     "gf": 8,
+     "ga": 4,
+     "cs": 2,
+     "scored_in": 4,
+     "le3": 4,
+     "ge3": 2,
+     "win_streak": 1,
+     "unbeaten": 4,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 1,
+     "vd": 2,
+     "vl": 2
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Νίκη γηπεδούχου (1)"
+    ],
+    [
+     "Απόδοση",
+     "1,47"
+    ],
+    [
+     "Δίκαιη",
+     "1,43 (70%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Benfica 15β. (5-0-0), SC Braga 10β. (3-1-1) — συμφωνεί."
+    ],
+    [
+     "Απουσίες",
+     "Benfica: Jhon Durán, Benfica-SC Braga · SC Braga: Durán"
+    ]
+   ],
+   "slug": "2026-12-14-benfica-sc-braga-1"
+  },
+  {
+   "id": "cb393a379954",
+   "category": "board_top",
+   "label": "Ευκαιρία της ημέρας",
+   "date": "2026-12-14",
+   "ko": "22:15",
+   "league": "POR",
+   "league_name": "Primeira Liga",
+   "home": "Benfica",
+   "away": "SC Braga",
+   "sel": "Over 2.5 γκολ",
+   "sel_code": "O2.5",
+   "price": 1.53,
+   "p_model": 0.666,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Benfica Over 2.5 σε 4/5 (μ.ό. 3.4 γκολ), SC Braga σε 2/5 (μ.ό. 2.4 γκολ) — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "top",
+   "rank": 2,
+   "fair_odds": 1.5,
+   "fair_p": 0.6662,
+   "edge": 0.0193,
+   "label_key": "small",
+   "label_text": "Μικρή αξία",
+   "stake_units": 0.5,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Οι δύο ομάδες ανοίγουν τα ματς τους: σε 6 από τα τελευταία 10 είδαμε τουλάχιστον τρία γκολ. Η επίθεση της Benfica έχει 14 γκολ στα πέντε τελευταία. Η τιμή είναι ελαφρώς «φουσκωμένη» υπέρ μας: μικρή αξία, γι' αυτό μισό ποσό. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 67%, δηλαδή δίκαιη απόδοση 1,50. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,70 γκολ. Απουσίες: Benfica: Jhon Durán, Benfica-SC Braga · SC Braga: Durán. Χωρίς εγγύηση: περίπου 33 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 5,
+     "d": 0,
+     "l": 0,
+     "gf": 14,
+     "ga": 3,
+     "cs": 3,
+     "scored_in": 5,
+     "le3": 2,
+     "ge3": 4,
+     "win_streak": 6,
+     "unbeaten": 6,
+     "winless": 0,
+     "venue": "home",
+     "vn": 5,
+     "vw": 5,
+     "vd": 0,
+     "vl": 0
+    },
+    "away": {
+     "n": 5,
+     "w": 3,
+     "d": 1,
+     "l": 1,
+     "gf": 8,
+     "ga": 4,
+     "cs": 2,
+     "scored_in": 4,
+     "le3": 4,
+     "ge3": 2,
+     "win_streak": 1,
+     "unbeaten": 4,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 1,
+     "vd": 2,
+     "vl": 2
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Over 2.5 γκολ"
+    ],
+    [
+     "Απόδοση",
+     "1,53"
+    ],
+    [
+     "Δίκαιη",
+     "1,50 (67%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Benfica Over 2.5 σε 4/5 (μ.ό. 3.4 γκολ), SC Braga σε 2/5 (μ.ό. 2.4 γκολ) — συμφωνεί."
+    ],
+    [
+     "Απουσίες",
+     "Benfica: Jhon Durán, Benfica-SC Braga · SC Braga: Durán"
+    ]
+   ],
+   "slug": "2026-12-14-benfica-sc-braga-o2-5"
+  },
+  {
+   "id": "5d335cb59a37",
+   "category": "board_points",
+   "label": "Σημεία – Top 5",
+   "date": "2026-12-14",
+   "ko": "19:00",
+   "league": "TUR",
+   "league_name": "Süper Lig",
+   "home": "Gaziantep FK",
+   "away": "Beşiktaş",
+   "sel": "Νίκη φιλοξενούμενου (2)",
+   "sel_code": "2",
+   "price": 1.6,
+   "p_model": 0.628,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Gaziantep FK 0β. (0-0-5), Beşiktaş 11β. (3-2-0) — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "points",
+   "rank": 1,
+   "fair_odds": 1.59,
+   "fair_p": 0.6279,
+   "edge": 0.0046,
+   "label_key": "small",
+   "label_text": "Μικρή αξία",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Δύσκολη έξοδος για την Beşiktaş στην έδρα της Gaziantep FK, αλλά τα προγνωστικά είναι με το μέρος της. Η Beşiktaş έχει να χάσει 6 αγώνες, ενώ η Gaziantep FK ψάχνει νίκη εδώ και 10 αγώνες. Η τιμή είναι ελαφρώς «φουσκωμένη» υπέρ μας: μικρή αξία, γι' αυτό μισό ποσό. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 63%, δηλαδή δίκαιη απόδοση 1,59. Απουσίες: Gaziantep FK: F. Bavuk, T. Stewart αμφίβολος, A. Sylla αμφίβολος · Beşiktaş: E. Agbadou, M. Murillo, L. Trossard (τιμωρία), D. Vlahovic και άλλοι 1. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,78 γκολ. Χωρίς εγγύηση: περίπου 37 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 0,
+     "d": 0,
+     "l": 5,
+     "gf": 1,
+     "ga": 9,
+     "cs": 0,
+     "scored_in": 1,
+     "le3": 5,
+     "ge3": 1,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 10,
+     "venue": "home",
+     "vn": 5,
+     "vw": 0,
+     "vd": 1,
+     "vl": 4
+    },
+    "away": {
+     "n": 5,
+     "w": 3,
+     "d": 2,
+     "l": 0,
+     "gf": 16,
+     "ga": 7,
+     "cs": 1,
+     "scored_in": 5,
+     "le3": 2,
+     "ge3": 4,
+     "win_streak": 1,
+     "unbeaten": 6,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 2,
+     "vd": 1,
+     "vl": 2
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Νίκη φιλοξενούμενου (2)"
+    ],
+    [
+     "Απόδοση",
+     "1,60"
+    ],
+    [
+     "Δίκαιη",
+     "1,59 (63%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Gaziantep FK 0β. (0-0-5), Beşiktaş 11β. (3-2-0) — συμφωνεί."
+    ],
+    [
+     "Απουσίες",
+     "Beşiktaş: Agbadou'dan, Confirm Ndidi, Dusan Alimpijevic'ten, Trossard · Gaziantep FK: Trossard"
+    ]
+   ],
+   "slug": "2026-12-14-gaziantep-fk-be-ikta-2"
+  },
+  {
+   "id": "d97b7ecfb160",
+   "category": "board_points",
+   "label": "Σημεία – Top 5",
+   "date": "2026-12-14",
+   "ko": "21:45",
+   "league": "FRA2",
+   "league_name": "Ligue 2",
+   "home": "Sochaux",
+   "away": "Montpellier",
+   "sel": "Νίκη φιλοξενούμενου (2)",
+   "sel_code": "2",
+   "price": 2.05,
+   "p_model": 0.488,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Sochaux 1β. (0-1-4), Montpellier 7β. (2-1-2) — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "points",
+   "rank": 2,
+   "fair_odds": 2.05,
+   "fair_p": 0.4885,
+   "edge": 0.0015,
+   "label_key": "small",
+   "label_text": "Μικρή αξία",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Δύσκολη έξοδος για την Montpellier στην έδρα της Sochaux, αλλά τα προγνωστικά είναι με το μέρος της. Στα πέντε τελευταία ματς, η Montpellier έχει δύο νίκες, μία ισοπαλία και δύο ήττες, ενώ η Sochaux ψάχνει νίκη εδώ και 8 αγώνες. Η τιμή είναι ελαφρώς «φουσκωμένη» υπέρ μας: μικρή αξία, γι' αυτό μισό ποσό. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 49%, δηλαδή δίκαιη απόδοση 2,05. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,52 γκολ. Απουσίες: Sochaux: Nicolas Pays · Montpellier: Nicolas Pays. Χωρίς εγγύηση: περίπου 51 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 0,
+     "d": 1,
+     "l": 4,
+     "gf": 3,
+     "ga": 9,
+     "cs": 1,
+     "scored_in": 2,
+     "le3": 3,
+     "ge3": 2,
+     "win_streak": 0,
+     "unbeaten": 1,
+     "winless": 8,
+     "venue": "home",
+     "vn": 5,
+     "vw": 2,
+     "vd": 1,
+     "vl": 2
+    },
+    "away": {
+     "n": 5,
+     "w": 2,
+     "d": 1,
+     "l": 2,
+     "gf": 8,
+     "ga": 6,
+     "cs": 1,
+     "scored_in": 4,
+     "le3": 4,
+     "ge3": 3,
+     "win_streak": 0,
+     "unbeaten": 1,
+     "winless": 3,
+     "venue": "away",
+     "vn": 5,
+     "vw": 2,
+     "vd": 1,
+     "vl": 2
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Νίκη φιλοξενούμενου (2)"
+    ],
+    [
+     "Απόδοση",
+     "2,05"
+    ],
+    [
+     "Δίκαιη",
+     "2,05 (49%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Sochaux 1β. (0-1-4), Montpellier 7β. (2-1-2) — συμφωνεί."
+    ],
+    [
+     "Απουσίες",
+     "Sochaux: Nicolas Pays · Montpellier: Nicolas Pays"
+    ]
+   ],
+   "slug": "2026-12-14-sochaux-montpellier-2"
+  },
+  {
+   "id": "8fa477a967bb",
+   "category": "board_points",
+   "label": "Σημεία – Top 5",
+   "date": "2026-12-14",
+   "ko": "21:45",
+   "league": "ITA",
+   "league_name": "Serie A",
+   "home": "Juventus",
+   "away": "Monza",
+   "sel": "Νίκη γηπεδούχου (1)",
+   "sel_code": "1",
+   "price": 1.4,
+   "p_model": 0.715,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Juventus 10β. (3-1-1), Monza 6β. (2-0-3) — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "points",
+   "rank": 3,
+   "fair_odds": 1.4,
+   "fair_p": 0.7147,
+   "edge": 0.0006,
+   "label_key": "small",
+   "label_text": "Μικρή αξία",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Η Juventus υποδέχεται την Monza για τη Serie A και ψάχνει το τρίποντο. Στα πέντε τελευταία ματς, η Juventus έχει τρεις νίκες, μία ισοπαλία και μία ήττα, ενώ η Monza έχει δύο νίκες και τρεις ήττες. Μπροστά στον κόσμο της η Juventus μετράει τέσσερις νίκες στα πέντε τελευταία ματς. Η απόδοση πληρώνει λίγο παραπάνω απ' ό,τι αξίζει — μικρή αξία, γι' αυτό με μισό ποσό. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 71%, δηλαδή δίκαιη απόδοση 1,40. Απουσίες: Juventus: J. Cabal, K. Grabara, R. Kolo Muani (τιμωρία), M. Locatelli και άλλοι 3 · Monza: E. Akinsanmiro, S. Birindelli, C. Ngonge, P. Ciurria αμφίβολος και άλλοι 1. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,90 γκολ. Χωρίς εγγύηση: περίπου 29 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 3,
+     "d": 1,
+     "l": 1,
+     "gf": 12,
+     "ga": 5,
+     "cs": 3,
+     "scored_in": 4,
+     "le3": 2,
+     "ge3": 4,
+     "win_streak": 1,
+     "unbeaten": 1,
+     "winless": 0,
+     "venue": "home",
+     "vn": 5,
+     "vw": 4,
+     "vd": 0,
+     "vl": 1
+    },
+    "away": {
+     "n": 5,
+     "w": 2,
+     "d": 0,
+     "l": 3,
+     "gf": 6,
+     "ga": 7,
+     "cs": 2,
+     "scored_in": 3,
+     "le3": 4,
+     "ge3": 3,
+     "win_streak": 1,
+     "unbeaten": 1,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 0,
+     "vd": 0,
+     "vl": 5
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Νίκη γηπεδούχου (1)"
+    ],
+    [
+     "Απόδοση",
+     "1,40"
+    ],
+    [
+     "Δίκαιη",
+     "1,40 (71%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Juventus 10β. (3-1-1), Monza 6β. (2-0-3) — συμφωνεί."
+    ],
+    [
+     "Απουσίες",
+     "Juventus: Birindelli, Mancini, Kolo Muani, Thuram και άλλοι 3 · Monza: Birindelli, Varela"
+    ]
+   ],
+   "slug": "2026-12-14-juventus-monza-1"
+  },
+  {
+   "id": "d26acdac4818",
+   "category": "board_points",
+   "label": "Σημεία – Top 5",
+   "date": "2026-12-14",
+   "ko": "22:00",
+   "league": "EPL",
+   "league_name": "Premier League",
+   "home": "Hull City",
+   "away": "Tottenham",
+   "sel": "Νίκη φιλοξενούμενου (2)",
+   "sel_code": "2",
+   "price": 1.93,
+   "p_model": 0.521,
+   "form_status": "neutral",
+   "form_line": "Φόρμα (τελ. 5): Hull City 10β. (3-1-1), Tottenham 8β. (2-2-1).",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "points",
+   "rank": 4,
+   "fair_odds": 1.92,
+   "fair_p": 0.5207,
+   "edge": 0.0049,
+   "label_key": "small",
+   "label_text": "Μικρή αξία",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Δύσκολη έξοδος για την Tottenham στην έδρα της Hull City, αλλά τα προγνωστικά είναι με το μέρος της. Στα πέντε τελευταία ματς, η Tottenham έχει δύο νίκες, δύο ισοπαλίες και μία ήττα, ενώ η Hull City έχει τρεις νίκες, μία ισοπαλία και μία ήττα. Η τιμή είναι ελαφρώς «φουσκωμένη» υπέρ μας: μικρή αξία, γι' αυτό μισό ποσό. Η φόρμα των τελευταίων 5 δεν δίνει καθαρό σήμα. Η έγκυρη αγορά το τιμά στο 52%, δηλαδή δίκαιη απόδοση 1,92. Απουσίες: Hull City: J. Gelhardt, T. Iroegbunam, E. Matazo, H. Morita και άλλοι 3 · Tottenham: M. Mudryk, W. Odobert, Savio, X. Simons. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,46 γκολ. Χωρίς εγγύηση: περίπου 48 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 3,
+     "d": 1,
+     "l": 1,
+     "gf": 8,
+     "ga": 4,
+     "cs": 2,
+     "scored_in": 4,
+     "le3": 4,
+     "ge3": 1,
+     "win_streak": 1,
+     "unbeaten": 4,
+     "winless": 0,
+     "venue": "home",
+     "vn": 5,
+     "vw": 1,
+     "vd": 4,
+     "vl": 0
+    },
+    "away": {
+     "n": 5,
+     "w": 2,
+     "d": 2,
+     "l": 1,
+     "gf": 6,
+     "ga": 3,
+     "cs": 2,
+     "scored_in": 4,
+     "le3": 5,
+     "ge3": 0,
+     "win_streak": 0,
+     "unbeaten": 4,
+     "winless": 2,
+     "venue": "away",
+     "vn": 5,
+     "vw": 2,
+     "vd": 2,
+     "vl": 1
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Νίκη φιλοξενούμενου (2)"
+    ],
+    [
+     "Απόδοση",
+     "1,93"
+    ],
+    [
+     "Δίκαιη",
+     "1,92 (52%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "ουδέτερη · Hull City 10β. (3-1-1), Tottenham 8β. (2-2-1)."
+    ]
+   ],
+   "slug": "2026-12-14-hull-city-tottenham-2"
+  },
+  {
+   "id": "90652d99d2ae",
+   "category": "board_points",
+   "label": "Σημεία – Top 5",
+   "date": "2026-12-14",
+   "ko": "22:00",
+   "league": "ESP",
+   "league_name": "La Liga",
+   "home": "Espanyol",
+   "away": "Celta Vigo",
+   "sel": "Διπλή ευκαιρία 1Χ",
+   "sel_code": "1X",
+   "price": 1.45,
+   "p_model": 0.675,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Espanyol 9β. (2-3-0), Celta Vigo 1β. (0-1-4) — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "points",
+   "rank": 5,
+   "fair_odds": 1.48,
+   "fair_p": 0.6755,
+   "edge": -0.0206,
+   "label_key": "none",
+   "label_text": "Όχι value",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Η Espanyol υποδέχεται την Celta Vigo για τη La Liga και ψάχνει το τρίποντο. Η Espanyol έχει να χάσει 5 αγώνες, ενώ η Celta Vigo ψάχνει νίκη εδώ και 6 αγώνες. Μπροστά στον κόσμο της η Espanyol δεν έχει νίκη στα πέντε τελευταία ματς. Με τη διπλή ευκαιρία έχεις και την ισοπαλία με το μέρος σου. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 68%, δηλαδή δίκαιη απόδοση 1,48. Απουσίες: Espanyol: A. Calatrava, O. El Hilali (τιμωρία), K. Garcia, U. Gonzalez και άλλοι 2 · Celta Vigo: I. Aspas, S. Caceres, A. Nunez. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,70 γκολ. Χωρίς εγγύηση: περίπου 32 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 2,
+     "d": 3,
+     "l": 0,
+     "gf": 4,
+     "ga": 2,
+     "cs": 4,
+     "scored_in": 3,
+     "le3": 4,
+     "ge3": 1,
+     "win_streak": 0,
+     "unbeaten": 5,
+     "winless": 2,
+     "venue": "home",
+     "vn": 5,
+     "vw": 0,
+     "vd": 3,
+     "vl": 2
+    },
+    "away": {
+     "n": 5,
+     "w": 0,
+     "d": 1,
+     "l": 4,
+     "gf": 3,
+     "ga": 11,
+     "cs": 1,
+     "scored_in": 3,
+     "le3": 4,
+     "ge3": 4,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 6,
+     "venue": "away",
+     "vn": 5,
+     "vw": 0,
+     "vd": 2,
+     "vl": 3
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Διπλή ευκαιρία 1Χ"
+    ],
+    [
+     "Απόδοση",
+     "1,45"
+    ],
+    [
+     "Δίκαιη",
+     "1,48 (68%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Espanyol 9β. (2-3-0), Celta Vigo 1β. (0-1-4) — συμφωνεί."
+    ],
+    [
+     "Απουσίες",
+     "Espanyol: Espanyol's Monchi, Sebastián Cáceres"
+    ]
+   ],
+   "slug": "2026-12-14-espanyol-celta-vigo-1x"
+  },
+  {
+   "id": "70c87eb69603",
+   "category": "board_goals",
+   "label": "Γκολ – Top 5",
+   "date": "2026-12-14",
+   "ko": "21:30",
+   "league": "ESP2",
+   "league_name": "Segunda División",
+   "home": "Eldense",
+   "away": "FC Andorra",
+   "sel": "Under 2.5 γκολ",
+   "sel_code": "U2.5",
+   "price": 1.9,
+   "p_model": 0.523,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Eldense Under 2.5 σε 4/5 (μ.ό. 2.6 γκολ), FC Andorra σε 2/5 (μ.ό. 2.8 γκολ) — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "goals",
+   "rank": 1,
+   "fair_odds": 1.91,
+   "fair_p": 0.5231,
+   "edge": -0.0061,
+   "label_key": "none",
+   "label_text": "Όχι value",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Οι δύο ομάδες δεν βγάζουν πολλά γκολ: η Eldense έχει 13 γκολ στα πέντε τελευταία της, η FC Andorra 14. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 52%, δηλαδή δίκαιη απόδοση 1,91. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,12 γκολ. Χωρίς εγγύηση: περίπου 48 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 2,
+     "d": 1,
+     "l": 2,
+     "gf": 6,
+     "ga": 7,
+     "cs": 1,
+     "scored_in": 3,
+     "le3": 4,
+     "ge3": 1,
+     "win_streak": 0,
+     "unbeaten": 2,
+     "winless": 1,
+     "venue": "home",
+     "vn": 5,
+     "vw": 4,
+     "vd": 0,
+     "vl": 1
+    },
+    "away": {
+     "n": 5,
+     "w": 2,
+     "d": 0,
+     "l": 3,
+     "gf": 5,
+     "ga": 9,
+     "cs": 2,
+     "scored_in": 5,
+     "le3": 3,
+     "ge3": 3,
+     "win_streak": 2,
+     "unbeaten": 2,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 0,
+     "vd": 2,
+     "vl": 3
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Under 2.5 γκολ"
+    ],
+    [
+     "Απόδοση",
+     "1,90"
+    ],
+    [
+     "Δίκαιη",
+     "1,91 (52%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Eldense Under 2.5 σε 4/5 (μ.ό. 2.6 γκολ), FC Andorra σε 2/5 (μ.ό. 2.8 γκολ) — συμφωνεί."
+    ]
+   ],
+   "slug": "2026-12-14-eldense-fc-andorra-u2-5"
+  },
+  {
+   "id": "7feccddba620",
+   "category": "board_goals",
+   "label": "Γκολ – Top 5",
+   "date": "2026-12-14",
+   "ko": "21:45",
+   "league": "ITA",
+   "league_name": "Serie A",
+   "home": "Juventus",
+   "away": "Monza",
+   "sel": "Under 3.5 γκολ",
+   "sel_code": "U3.5",
+   "price": 1.47,
+   "p_model": 0.672,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Juventus Under 3.5 σε 2/5, Monza σε 4/5 — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "goals",
+   "rank": 2,
+   "fair_odds": 1.49,
+   "fair_p": 0.6717,
+   "edge": -0.0125,
+   "label_key": "none",
+   "label_text": "Όχι value",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Ματς που μάλλον θα παιχτεί «κλειστό»: σε 6 από τα τελευταία 10 παιχνίδια τους τα γκολ δεν ξεπέρασαν τα τρία. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 67%, δηλαδή δίκαιη απόδοση 1,49. Απουσίες: Juventus: J. Cabal, K. Grabara, R. Kolo Muani (τιμωρία), M. Locatelli και άλλοι 3 · Monza: E. Akinsanmiro, S. Birindelli, C. Ngonge, P. Ciurria αμφίβολος και άλλοι 1. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,90 γκολ. Χωρίς εγγύηση: περίπου 33 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 3,
+     "d": 1,
+     "l": 1,
+     "gf": 12,
+     "ga": 5,
+     "cs": 3,
+     "scored_in": 4,
+     "le3": 2,
+     "ge3": 4,
+     "win_streak": 1,
+     "unbeaten": 1,
+     "winless": 0,
+     "venue": "home",
+     "vn": 5,
+     "vw": 4,
+     "vd": 0,
+     "vl": 1
+    },
+    "away": {
+     "n": 5,
+     "w": 2,
+     "d": 0,
+     "l": 3,
+     "gf": 6,
+     "ga": 7,
+     "cs": 2,
+     "scored_in": 3,
+     "le3": 4,
+     "ge3": 3,
+     "win_streak": 1,
+     "unbeaten": 1,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 0,
+     "vd": 0,
+     "vl": 5
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Under 3.5 γκολ"
+    ],
+    [
+     "Απόδοση",
+     "1,47"
+    ],
+    [
+     "Δίκαιη",
+     "1,49 (67%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Juventus Under 3.5 σε 2/5, Monza σε 4/5 — συμφωνεί."
+    ],
+    [
+     "Απουσίες",
+     "Juventus: Birindelli, Mancini, Kolo Muani, Thuram και άλλοι 3 · Monza: Birindelli, Varela"
+    ]
+   ],
+   "slug": "2026-12-14-juventus-monza-u3-5"
+  },
+  {
+   "id": "a6d214bb09b5",
+   "category": "board_goals",
+   "label": "Γκολ – Top 5",
+   "date": "2026-12-14",
+   "ko": "19:00",
+   "league": "TUR",
+   "league_name": "Süper Lig",
+   "home": "Gaziantep FK",
+   "away": "Beşiktaş",
+   "sel": "Under 3.5 γκολ",
+   "sel_code": "U3.5",
+   "price": 1.67,
+   "p_model": 0.591,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Gaziantep FK Under 3.5 σε 5/5, Beşiktaş σε 2/5 — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "goals",
+   "rank": 3,
+   "fair_odds": 1.69,
+   "fair_p": 0.5911,
+   "edge": -0.0128,
+   "label_key": "none",
+   "label_text": "Όχι value",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Ματς που μάλλον θα παιχτεί «κλειστό»: σε 7 από τα τελευταία 10 παιχνίδια τους τα γκολ δεν ξεπέρασαν τα τρία. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 59%, δηλαδή δίκαιη απόδοση 1,69. Απουσίες: Gaziantep FK: F. Bavuk, T. Stewart αμφίβολος, A. Sylla αμφίβολος · Beşiktaş: E. Agbadou, M. Murillo, L. Trossard (τιμωρία), D. Vlahovic και άλλοι 1. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,78 γκολ. Χωρίς εγγύηση: περίπου 41 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 0,
+     "d": 0,
+     "l": 5,
+     "gf": 1,
+     "ga": 9,
+     "cs": 0,
+     "scored_in": 1,
+     "le3": 5,
+     "ge3": 1,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 10,
+     "venue": "home",
+     "vn": 5,
+     "vw": 0,
+     "vd": 1,
+     "vl": 4
+    },
+    "away": {
+     "n": 5,
+     "w": 3,
+     "d": 2,
+     "l": 0,
+     "gf": 16,
+     "ga": 7,
+     "cs": 1,
+     "scored_in": 5,
+     "le3": 2,
+     "ge3": 4,
+     "win_streak": 1,
+     "unbeaten": 6,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 2,
+     "vd": 1,
+     "vl": 2
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Under 3.5 γκολ"
+    ],
+    [
+     "Απόδοση",
+     "1,67"
+    ],
+    [
+     "Δίκαιη",
+     "1,69 (59%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Gaziantep FK Under 3.5 σε 5/5, Beşiktaş σε 2/5 — συμφωνεί."
+    ],
+    [
+     "Απουσίες",
+     "Beşiktaş: Agbadou'dan, Confirm Ndidi, Dusan Alimpijevic'ten, Trossard · Gaziantep FK: Trossard"
+    ]
+   ],
+   "slug": "2026-12-14-gaziantep-fk-be-ikta-u3-5"
+  },
+  {
+   "id": "2e7bd34a42ca",
+   "category": "board_goals",
+   "label": "Γκολ – Top 5",
+   "date": "2026-12-14",
+   "ko": "19:30",
+   "league": "ITA",
+   "league_name": "Serie A",
+   "home": "Atalanta",
+   "away": "Genoa",
+   "sel": "Under 3.5 γκολ",
+   "sel_code": "U3.5",
+   "price": 1.47,
+   "p_model": 0.663,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Atalanta Under 3.5 σε 3/5, Genoa σε 3/5 — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "goals",
+   "rank": 4,
+   "fair_odds": 1.51,
+   "fair_p": 0.6634,
+   "edge": -0.0248,
+   "label_key": "none",
+   "label_text": "Όχι value",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Δεν περιμένουμε πυροτεχνήματα: σε 6 από τα τελευταία 10 ματς των δύο ομάδων μπήκαν το πολύ τρία γκολ. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 66%, δηλαδή δίκαιη απόδοση 1,51. Απουσίες: Atalanta: M. Carnesecchi, I. Hien, G. Raspadori · Genoa: L. Colombo, J. Nuredini, L. Ostigard. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 3,21 γκολ. Χωρίς εγγύηση: περίπου 34 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 2,
+     "d": 2,
+     "l": 1,
+     "gf": 9,
+     "ga": 10,
+     "cs": 1,
+     "scored_in": 4,
+     "le3": 3,
+     "ge3": 4,
+     "win_streak": 0,
+     "unbeaten": 4,
+     "winless": 1,
+     "venue": "home",
+     "vn": 5,
+     "vw": 1,
+     "vd": 2,
+     "vl": 2
+    },
+    "away": {
+     "n": 5,
+     "w": 2,
+     "d": 1,
+     "l": 2,
+     "gf": 7,
+     "ga": 9,
+     "cs": 1,
+     "scored_in": 4,
+     "le3": 3,
+     "ge3": 4,
+     "win_streak": 0,
+     "unbeaten": 1,
+     "winless": 2,
+     "venue": "away",
+     "vn": 5,
+     "vw": 2,
+     "vd": 0,
+     "vl": 3
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Under 3.5 γκολ"
+    ],
+    [
+     "Απόδοση",
+     "1,47"
+    ],
+    [
+     "Δίκαιη",
+     "1,51 (66%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Atalanta Under 3.5 σε 3/5, Genoa σε 3/5 — συμφωνεί."
+    ]
+   ],
+   "slug": "2026-12-14-atalanta-genoa-u3-5"
+  },
+  {
+   "id": "dbb04b2821a9",
+   "category": "board_goals",
+   "label": "Γκολ – Top 5",
+   "date": "2026-12-14",
+   "ko": "22:00",
+   "league": "ESP",
+   "league_name": "La Liga",
+   "home": "Espanyol",
+   "away": "Celta Vigo",
+   "sel": "Under 2.5 γκολ",
+   "sel_code": "U2.5",
+   "price": 1.75,
+   "p_model": 0.56,
+   "form_status": "neutral",
+   "form_line": "Φόρμα (τελ. 5): Espanyol Under 2.5 σε 4/5 (μ.ό. 1.2 γκολ), Celta Vigo σε 1/5 (μ.ό. 2.8 γκολ).",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "goals",
+   "rank": 5,
+   "fair_odds": 1.79,
+   "fair_p": 0.5599,
+   "edge": -0.0201,
+   "label_key": "none",
+   "label_text": "Όχι value",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Οι δύο ομάδες δεν βγάζουν πολλά γκολ: η Espanyol έχει 6 γκολ στα πέντε τελευταία της, η Celta Vigo 14. Η άμυνα της Espanyol κρατάει: μόλις 2 γκολ παθητικό στα τελευταία πέντε. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Η φόρμα των τελευταίων 5 δεν δίνει καθαρό σήμα. Η έγκυρη αγορά το τιμά στο 56%, δηλαδή δίκαιη απόδοση 1,79. Απουσίες: Espanyol: A. Calatrava, O. El Hilali (τιμωρία), K. Garcia, U. Gonzalez και άλλοι 2 · Celta Vigo: I. Aspas, S. Caceres, A. Nunez. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,70 γκολ. Χωρίς εγγύηση: περίπου 44 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 2,
+     "d": 3,
+     "l": 0,
+     "gf": 4,
+     "ga": 2,
+     "cs": 4,
+     "scored_in": 3,
+     "le3": 4,
+     "ge3": 1,
+     "win_streak": 0,
+     "unbeaten": 5,
+     "winless": 2,
+     "venue": "home",
+     "vn": 5,
+     "vw": 0,
+     "vd": 3,
+     "vl": 2
+    },
+    "away": {
+     "n": 5,
+     "w": 0,
+     "d": 1,
+     "l": 4,
+     "gf": 3,
+     "ga": 11,
+     "cs": 1,
+     "scored_in": 3,
+     "le3": 4,
+     "ge3": 4,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 6,
+     "venue": "away",
+     "vn": 5,
+     "vw": 0,
+     "vd": 2,
+     "vl": 3
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Under 2.5 γκολ"
+    ],
+    [
+     "Απόδοση",
+     "1,75"
+    ],
+    [
+     "Δίκαιη",
+     "1,79 (56%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "ουδέτερη · Espanyol Under 2.5 σε 4/5 (μ.ό. 1.2 γκολ), Celta Vigo σε 1/5 (μ.ό. 2.8 γκολ)."
+    ],
+    [
+     "Απουσίες",
+     "Espanyol: Espanyol's Monchi, Sebastián Cáceres"
+    ]
+   ],
+   "slug": "2026-12-14-espanyol-celta-vigo-u2-5"
+  },
+  {
+   "id": "3451ea95ef20",
+   "category": "fun2",
+   "label": "Fun 2 (στατιστικό μοτίβο)",
+   "date": "2026-12-14",
+   "ko": "19:00",
+   "league": "GR1",
+   "league_name": "Greek Super League",
+   "home": "AE Kifisia",
+   "away": "OFI Crete",
+   "sel": "Διπλή ευκαιρία X2",
+   "sel_code": "X2",
+   "price": 1.73,
+   "p_model": 0.541,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): AE Kifisia 7β. (2-1-2), OFI Crete 10β. (3-1-1) — συμφωνεί.",
+   "pattern": {
+    "text": "AE Kifisia (εντός+εκτός), Διπλή ευκαιρία X2 (λίγκα 57%)",
+    "sample": 80,
+    "hits": 55,
+    "hit_rate": 0.6875,
+    "league_rate": 0.5702,
+    "roi": 0.0206,
+    "roi_n": 128
+   },
+   "model_agrees": true,
+   "sharp": "contrarian",
+   "sharp_fair_p": 0.5196,
+   "sharp_fair_odds": 1.92,
+   "sharp_explain": "Η έγκυρη αγορά εκτιμά την πιθανότητα στο 52%. Αυτό αντιστοιχεί σε δίκαιη απόδοση 1.92 — το όριο ισορροπίας, όπου μακροπρόθεσμα ούτε κερδίζεις ούτε χάνεις. Η απόδοση που μας δίνεται είναι 1.73, χαμηλότερη από αυτό το όριο, γι' αυτό δεν το προτείνουμε.",
+   "not_recommended": true,
+   "slug": "2026-12-14-ae-kifisia-ofi-crete",
+   "section": "points",
+   "legacy": true
+  },
+  {
+   "id": "e7c7ebb5c6b8",
+   "category": "value",
+   "label": "Value",
+   "date": "2026-12-14",
+   "ko": "19:00",
+   "league": "GR1",
+   "league_name": "Super League Ελλάδας",
+   "home": "Kifisia",
+   "away": "OFI Crete",
+   "sel": "Over 2.5 γκολ",
+   "sel_code": "O2.5",
+   "price": 1.99,
+   "p_model": 0.532,
+   "form_status": "neutral",
+   "form_line": "Φόρμα (τελ. 5): Kifisia Over 2.5 σε 5/5 (μ.ό. 4.4 γκολ), OFI Crete σε 0/5 (μ.ό. 1.2 γκολ).",
+   "pattern": null,
+   "model_agrees": null,
+   "sharp": "n/a",
+   "slug": "2026-12-14-kifisia-ofi-crete",
+   "section": "goals",
+   "also_fun": true,
+   "legacy": true
+  }
+ ],
+ "generator": "llm",
+ "model": "cloudflare:@cf/qwen/qwen3.8-27b",
+ "board_intro": "Η μέρα έχει μία ευκαιρία με πραγματική αξία: απόδοση που πληρώνει καθαρά παραπάνω απ' ό,τι αξίζει. Ξεχωρίζουν: Benfica – SC Braga (Νίκη γηπεδούχου (1), VALUE) · Benfica – SC Braga (Over 2.5 γκολ, Μικρή αξία).",
+ "facts": {
+  "10f3e7cdee2c": [
+   [
+    "Επιλογή",
+    "Νίκη γηπεδούχου (1)"
+   ],
+   [
+    "Απόδοση",
+    "1,47"
+   ],
+   [
+    "Δίκαιη",
+    "1,43 (70%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Benfica 15β. (5-0-0), SC Braga 10β. (3-1-1) — συμφωνεί."
+   ],
+   [
+    "Απουσίες",
+    "Benfica: Jhon Durán, Benfica-SC Braga · SC Braga: Durán"
+   ]
+  ],
+  "cb393a379954": [
+   [
+    "Επιλογή",
+    "Over 2.5 γκολ"
+   ],
+   [
+    "Απόδοση",
+    "1,53"
+   ],
+   [
+    "Δίκαιη",
+    "1,50 (67%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Benfica Over 2.5 σε 4/5 (μ.ό. 3.4 γκολ), SC Braga σε 2/5 (μ.ό. 2.4 γκολ) — συμφωνεί."
+   ],
+   [
+    "Απουσίες",
+    "Benfica: Jhon Durán, Benfica-SC Braga · SC Braga: Durán"
+   ]
+  ],
+  "5d335cb59a37": [
+   [
+    "Επιλογή",
+    "Νίκη φιλοξενούμενου (2)"
+   ],
+   [
+    "Απόδοση",
+    "1,60"
+   ],
+   [
+    "Δίκαιη",
+    "1,59 (63%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Gaziantep FK 0β. (0-0-5), Beşiktaş 11β. (3-2-0) — συμφωνεί."
+   ],
+   [
+    "Απουσίες",
+    "Beşiktaş: Agbadou'dan, Confirm Ndidi, Dusan Alimpijevic'ten, Trossard · Gaziantep FK: Trossard"
+   ]
+  ],
+  "d97b7ecfb160": [
+   [
+    "Επιλογή",
+    "Νίκη φιλοξενούμενου (2)"
+   ],
+   [
+    "Απόδοση",
+    "2,05"
+   ],
+   [
+    "Δίκαιη",
+    "2,05 (49%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Sochaux 1β. (0-1-4), Montpellier 7β. (2-1-2) — συμφωνεί."
+   ],
+   [
+    "Απουσίες",
+    "Sochaux: Nicolas Pays · Montpellier: Nicolas Pays"
+   ]
+  ],
+  "8fa477a967bb": [
+   [
+    "Επιλογή",
+    "Νίκη γηπεδούχου (1)"
+   ],
+   [
+    "Απόδοση",
+    "1,40"
+   ],
+   [
+    "Δίκαιη",
+    "1,40 (71%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Juventus 10β. (3-1-1), Monza 6β. (2-0-3) — συμφωνεί."
+   ],
+   [
+    "Απουσίες",
+    "Juventus: Birindelli, Mancini, Kolo Muani, Thuram και άλλοι 3 · Monza: Birindelli, Varela"
+   ]
+  ],
+  "d26acdac4818": [
+   [
+    "Επιλογή",
+    "Νίκη φιλοξενούμενου (2)"
+   ],
+   [
+    "Απόδοση",
+    "1,93"
+   ],
+   [
+    "Δίκαιη",
+    "1,92 (52%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "ουδέτερη · Hull City 10β. (3-1-1), Tottenham 8β. (2-2-1)."
+   ]
+  ],
+  "90652d99d2ae": [
+   [
+    "Επιλογή",
+    "Διπλή ευκαιρία 1Χ"
+   ],
+   [
+    "Απόδοση",
+    "1,45"
+   ],
+   [
+    "Δίκαιη",
+    "1,48 (68%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Espanyol 9β. (2-3-0), Celta Vigo 1β. (0-1-4) — συμφωνεί."
+   ],
+   [
+    "Απουσίες",
+    "Espanyol: Espanyol's Monchi, Sebastián Cáceres"
+   ]
+  ],
+  "70c87eb69603": [
+   [
+    "Επιλογή",
+    "Under 2.5 γκολ"
+   ],
+   [
+    "Απόδοση",
+    "1,90"
+   ],
+   [
+    "Δίκαιη",
+    "1,91 (52%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Eldense Under 2.5 σε 4/5 (μ.ό. 2.6 γκολ), FC Andorra σε 2/5 (μ.ό. 2.8 γκολ) — συμφωνεί."
+   ]
+  ],
+  "7feccddba620": [
+   [
+    "Επιλογή",
+    "Under 3.5 γκολ"
+   ],
+   [
+    "Απόδοση",
+    "1,47"
+   ],
+   [
+    "Δίκαιη",
+    "1,49 (67%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Juventus Under 3.5 σε 2/5, Monza σε 4/5 — συμφωνεί."
+   ],
+   [
+    "Απουσίες",
+    "Juventus: Birindelli, Mancini, Kolo Muani, Thuram και άλλοι 3 · Monza: Birindelli, Varela"
+   ]
+  ],
+  "a6d214bb09b5": [
+   [
+    "Επιλογή",
+    "Under 3.5 γκολ"
+   ],
+   [
+    "Απόδοση",
+    "1,67"
+   ],
+   [
+    "Δίκαιη",
+    "1,69 (59%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Gaziantep FK Under 3.5 σε 5/5, Beşiktaş σε 2/5 — συμφωνεί."
+   ],
+   [
+    "Απουσίες",
+    "Beşiktaş: Agbadou'dan, Confirm Ndidi, Dusan Alimpijevic'ten, Trossard · Gaziantep FK: Trossard"
+   ]
+  ],
+  "2e7bd34a42ca": [
+   [
+    "Επιλογή",
+    "Under 3.5 γκολ"
+   ],
+   [
+    "Απόδοση",
+    "1,47"
+   ],
+   [
+    "Δίκαιη",
+    "1,51 (66%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Atalanta Under 3.5 σε 3/5, Genoa σε 3/5 — συμφωνεί."
+   ]
+  ],
+  "dbb04b2821a9": [
+   [
+    "Επιλογή",
+    "Under 2.5 γκολ"
+   ],
+   [
+    "Απόδοση",
+    "1,75"
+   ],
+   [
+    "Δίκαιη",
+    "1,79 (56%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "ουδέτερη · Espanyol Under 2.5 σε 4/5 (μ.ό. 1.2 γκολ), Celta Vigo σε 1/5 (μ.ό. 2.8 γκολ)."
+   ],
+   [
+    "Απουσίες",
+    "Espanyol: Espanyol's Monchi, Sebastián Cáceres"
+   ]
+  ]
+ }
+}
