@@ -1,0 +1,821 @@
+{
+ "date": "2026-12-15",
+ "published_at": "2026-12-15T09:09:37+02:00",
+ "title": "Ευκαιρίες της ημέρας: Κλειστά ματς και διπλές ευκαιρίες στη League One",
+ "lede": "Η σημερινή μέρα στη League One και τη League Two εστιάζει σε δύο άξονες: τα «κλειστά» παιχνίδια με λίγα γκολ και τις διπλές ευκαιρίες που καλύπτουν την ισοπαλία. Στα Σημεία ξεχωρίζει η άμυνα της Oxford United, ενώ στα Γκολ η τάση για Under 2.5 σε ομάδες με χαμηλή παραγωγικότητα.",
+ "texts": {
+  "ee839e123e14": "Οι Doncaster και Oxford United προέρχονται από ματς που σπάνια ξεπερνούν τα τρία γκολ, με την έδρα να παίζει ρόλο στατιστικά. Η απόδοση 1,52 για το Under 3.5 προσφέρει μικρή αξία, καθώς η δίκαιη τιμή είναι 1,51. Η φόρμα των τελευταίων 5 είναι ουδέτερη, με και τις δύο ομάδες να έχουν Under 3.5 σε 2 από τα 5 παιχνίδια τους.",
+  "f8c73e9ef00c": "Η Notts County ταξιδεύει με ρόλο φαβορί, έχοντας να χάσει 15 αγώνες, ενώ η Peterborough ψάχνει νίκη εδώ και 4 ματς. Η διπλή ευκαιρία X2 στο 1,65 δεν είναι value, καθώς η δίκαιη απόδοση είναι 1,67, αλλά η φόρμα των τελευταίων 5 συμφωνεί με την επιλογή. Είναι η λιγότερο «ακριβή» επιλογή της ημέρας, χωρίς εγγύηση.",
+  "48286245d50b": "Η Oxford United δεν έχει χάσει εκτός έδρας στα 5 τελευταία, ενώ η Doncaster έχει μόλις μία νίκη στα 5. Η διπλή ευκαιρία X2 στο 1,44 δεν είναι value, με δίκαιη απόδοση 1,47, αλλά η φόρμα των τελευταίων 5 συμφωνεί απόλυτα με το σενάριο. Είναι μια επιλογή με υψηλή πιθανότητα, αλλά χαμηλή απόδοση.",
+  "8755af220e46": "Η Colchester θέλει να επιβάλει ρυθμό, αλλά η Port Vale έρχεται με 3 σερί νίκες. Η διπλή ευκαιρία 1Χ στο 1,75 δεν είναι value (δίκαιη 1,78) και η φόρμα των τελευταίων 5 δεν συμφωνεί, καθώς η Colchester έχει 2-0-3 και η Port Vale 3-1-1. Προσοχή στο ρίσκο λόγω της αντίθεσης στη φόρμα.",
+  "28e937a20f49": "Η Barnsley ψάχνει νίκη εδώ και 14 αγώνες, ενώ η Milton Keynes Dons δεν έχει χάσει σε 8 ματς. Η διπλή ευκαιρία 1Χ στο 1,80 δεν είναι value (δίκαιη 1,87) και η φόρμα των τελευταίων 5 δεν συμφωνεί, με την Barnsley να έχει 0-2-3 και την MK Dons 2-3-0. Η έδρα δεν βοηθάει, καθώς η Barnsley δεν έχει νίκη στα 5 τελευταία.",
+  "613794c5622f": "Οι Peterborough και Notts County δεν βγάζουν πολλά γκολ, με μέσο όρο 2,0 και 1,2 αντίστοιχα στα 5 τελευταία. Το Under 2.5 στο 1,93 δεν είναι value (δίκαιη 2,00), αλλά η φόρμα των τελευταίων 5 συμφωνεί, με την Notts County να έχει Under 2.5 σε 5/5. Η άμυνα της Notts County κρατάει, με μόλις 2 γκολ παθητικό.",
+  "d59a81df6bcd": "Η Colchester και η Port Vale έχουν συνολικά 30 γκολ στα 10 τελευταία τους, αλλά η Port Vale έχει μέσο όρο 3,6 γκολ. Το Under 2.5 στο 1,80 δεν είναι value (δίκαιη 1,89) και η φόρμα των τελευταίων 5 δεν συμφωνεί, καθώς η Port Vale έχει Under 2.5 σε 1/5. Η απόδοση είναι χαμηλή για το ρίσκο που ενέχει."
+ },
+ "closing": "Στις προτάσεις της προηγούμενης μέρας βγήκαν σωστές 9 από τις 14 που κρίθηκαν (+0,46 μονάδες). Συνολικό ρεκόρ: Σημεία 55/97 σωστά, ROI -5,8%, Γκολ 67/113 σωστά, ROI -3,7%.",
+ "picks": [
+  {
+   "id": "ee839e123e14",
+   "category": "board_top",
+   "label": "Ευκαιρία της ημέρας",
+   "date": "2026-12-15",
+   "ko": "21:45",
+   "league": "ENG3",
+   "league_name": "League One",
+   "home": "Doncaster",
+   "away": "Oxford United",
+   "sel": "Under 3.5 γκολ",
+   "sel_code": "U3.5",
+   "price": 1.52,
+   "p_model": 0.663,
+   "form_status": "neutral",
+   "form_line": "Φόρμα (τελ. 5): Doncaster Under 3.5 σε 2/5, Oxford United σε 2/5.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "top",
+   "rank": 1,
+   "fair_odds": 1.51,
+   "fair_p": 0.6634,
+   "edge": 0.0084,
+   "label_key": "small",
+   "label_text": "Μικρή αξία",
+   "stake_units": 0.5,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Ματς που μάλλον θα παιχτεί «κλειστό»: σε 4 από τα τελευταία 10 παιχνίδια τους τα γκολ δεν ξεπέρασαν τα τρία. Η τιμή είναι ελαφρώς «φουσκωμένη» υπέρ μας: μικρή αξία, γι' αυτό μισό ποσό. Η φόρμα των τελευταίων 5 δεν δίνει καθαρό σήμα. Η έγκυρη αγορά το τιμά στο 66%, δηλαδή δίκαιη απόδοση 1,51. Απουσίες: Oxford United: Jamie Carson McDonnell, S. Dembélé, M. Helik · Doncaster: H. Clifton, W. Keane. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,79 γκολ. Χωρίς εγγύηση: περίπου 34 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 1,
+     "d": 2,
+     "l": 2,
+     "gf": 8,
+     "ga": 13,
+     "cs": 0,
+     "scored_in": 5,
+     "le3": 2,
+     "ge3": 4,
+     "win_streak": 0,
+     "unbeaten": 2,
+     "winless": 1,
+     "venue": "home",
+     "vn": 5,
+     "vw": 2,
+     "vd": 1,
+     "vl": 2
+    },
+    "away": {
+     "n": 5,
+     "w": 3,
+     "d": 2,
+     "l": 0,
+     "gf": 12,
+     "ga": 8,
+     "cs": 0,
+     "scored_in": 5,
+     "le3": 2,
+     "ge3": 4,
+     "win_streak": 1,
+     "unbeaten": 15,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 1,
+     "vd": 4,
+     "vl": 0
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Under 3.5 γκολ"
+    ],
+    [
+     "Απόδοση",
+     "1,52"
+    ],
+    [
+     "Δίκαιη",
+     "1,51 (66%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "ουδέτερη · Doncaster Under 3.5 σε 2/5, Oxford United σε 2/5."
+    ]
+   ],
+   "slug": "2026-12-15-doncaster-oxford-united-u3-5"
+  },
+  {
+   "id": "f8c73e9ef00c",
+   "category": "board_top",
+   "label": "Ευκαιρία της ημέρας",
+   "date": "2026-12-15",
+   "ko": "21:45",
+   "league": "ENG3",
+   "league_name": "League One",
+   "home": "Peterborough",
+   "away": "Notts County",
+   "sel": "Διπλή ευκαιρία Χ2",
+   "sel_code": "X2",
+   "price": 1.65,
+   "p_model": 0.597,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Peterborough 5β. (1-2-2), Notts County 8β. (2-2-1) — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "top",
+   "rank": 2,
+   "fair_odds": 1.67,
+   "fair_p": 0.5971,
+   "edge": -0.0148,
+   "label_key": "none_top",
+   "label_text": "Καλύτερη της ημέρας – όχι value",
+   "stake_units": 0.25,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Η Notts County ταξιδεύει στην έδρα της Peterborough για τη League One με τον ρόλο του φαβορί. Στα πέντε τελευταία ματς, η Notts County έχει δύο νίκες, δύο ισοπαλίες και μία ήττα, ενώ η Peterborough ψάχνει νίκη εδώ και 4 αγώνες. Με τη διπλή ευκαιρία έχεις και την ισοπαλία με το μέρος σου. Σήμερα καμία τιμή δεν πληρώνει πάνω απ' ό,τι αξίζει· αυτή είναι απλώς η λιγότερο «ακριβή». Δεν είναι value — μόνο για διασκέδαση, με μικρό ποσό. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 60%, δηλαδή δίκαιη απόδοση 1,67. Απουσίες: Notts County: L. Macari, E. Acquah, O. Cooper, R. Longelo-Mbule και άλλοι 2 · Peterborough: M. Garbett, T. O&apos;Connor, D. Ormerod, R. Adebisi. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,34 γκολ. Χωρίς εγγύηση: περίπου 40 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 1,
+     "d": 2,
+     "l": 2,
+     "gf": 5,
+     "ga": 5,
+     "cs": 2,
+     "scored_in": 4,
+     "le3": 5,
+     "ge3": 2,
+     "win_streak": 0,
+     "unbeaten": 2,
+     "winless": 4,
+     "venue": "home",
+     "vn": 5,
+     "vw": 0,
+     "vd": 3,
+     "vl": 2
+    },
+    "away": {
+     "n": 5,
+     "w": 2,
+     "d": 2,
+     "l": 1,
+     "gf": 4,
+     "ga": 2,
+     "cs": 3,
+     "scored_in": 3,
+     "le3": 5,
+     "ge3": 0,
+     "win_streak": 1,
+     "unbeaten": 3,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 1,
+     "vd": 2,
+     "vl": 2
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Διπλή ευκαιρία Χ2"
+    ],
+    [
+     "Απόδοση",
+     "1,65"
+    ],
+    [
+     "Δίκαιη",
+     "1,67 (60%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Peterborough 5β. (1-2-2), Notts County 8β. (2-2-1) — συμφωνεί."
+    ]
+   ],
+   "slug": "2026-12-15-peterborough-notts-county-x2"
+  },
+  {
+   "id": "48286245d50b",
+   "category": "board_points",
+   "label": "Σημεία – Top 5",
+   "date": "2026-12-15",
+   "ko": "21:45",
+   "league": "ENG3",
+   "league_name": "League One",
+   "home": "Doncaster",
+   "away": "Oxford United",
+   "sel": "Διπλή ευκαιρία Χ2",
+   "sel_code": "X2",
+   "price": 1.44,
+   "p_model": 0.678,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Doncaster 5β. (1-2-2), Oxford United 11β. (3-2-0) — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "points",
+   "rank": 1,
+   "fair_odds": 1.47,
+   "fair_p": 0.6783,
+   "edge": -0.0232,
+   "label_key": "none",
+   "label_text": "Όχι value",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Η Oxford United ταξιδεύει στην έδρα της Doncaster για τη League One με τον ρόλο του φαβορί. Η Oxford United έχει να χάσει 15 αγώνες, ενώ η Doncaster έχει μία νίκη, δύο ισοπαλίες και δύο ήττες στα πέντε τελευταία. Εκτός έδρας η Oxford United δεν έχει χάσει στα πέντε τελευταία ματς. Με τη διπλή ευκαιρία έχεις και την ισοπαλία με το μέρος σου. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 68%, δηλαδή δίκαιη απόδοση 1,47. Απουσίες: Oxford United: Jamie Carson McDonnell, S. Dembélé, M. Helik · Doncaster: H. Clifton, W. Keane. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,79 γκολ. Χωρίς εγγύηση: περίπου 32 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 1,
+     "d": 2,
+     "l": 2,
+     "gf": 8,
+     "ga": 13,
+     "cs": 0,
+     "scored_in": 5,
+     "le3": 2,
+     "ge3": 4,
+     "win_streak": 0,
+     "unbeaten": 2,
+     "winless": 1,
+     "venue": "home",
+     "vn": 5,
+     "vw": 2,
+     "vd": 1,
+     "vl": 2
+    },
+    "away": {
+     "n": 5,
+     "w": 3,
+     "d": 2,
+     "l": 0,
+     "gf": 12,
+     "ga": 8,
+     "cs": 0,
+     "scored_in": 5,
+     "le3": 2,
+     "ge3": 4,
+     "win_streak": 1,
+     "unbeaten": 15,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 1,
+     "vd": 4,
+     "vl": 0
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Διπλή ευκαιρία Χ2"
+    ],
+    [
+     "Απόδοση",
+     "1,44"
+    ],
+    [
+     "Δίκαιη",
+     "1,47 (68%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Doncaster 5β. (1-2-2), Oxford United 11β. (3-2-0) — συμφωνεί."
+    ]
+   ],
+   "slug": "2026-12-15-doncaster-oxford-united-x2"
+  },
+  {
+   "id": "8755af220e46",
+   "category": "board_points",
+   "label": "Σημεία – Top 5",
+   "date": "2026-12-15",
+   "ko": "21:45",
+   "league": "ENG4",
+   "league_name": "League Two",
+   "home": "Colchester",
+   "away": "Port Vale",
+   "sel": "Διπλή ευκαιρία 1Χ",
+   "sel_code": "1X",
+   "price": 1.75,
+   "p_model": 0.56,
+   "form_status": "contradicts",
+   "form_line": "Φόρμα (τελ. 5): Colchester 6β. (2-0-3), Port Vale 10β. (3-1-1) — αντίθετη.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "points",
+   "rank": 2,
+   "fair_odds": 1.78,
+   "fair_p": 0.5604,
+   "edge": -0.0192,
+   "label_key": "none",
+   "label_text": "Όχι value",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Στην έδρα της η Colchester θέλει να επιβάλει τον ρυθμό της απέναντι στην Port Vale. Στα πέντε τελευταία ματς, η Colchester έχει δύο νίκες και τρεις ήττες, ενώ η Port Vale έρχεται με τρεις σερί νίκες. Με τη διπλή ευκαιρία έχεις και την ισοπαλία με το μέρος σου. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Προσοχή: η φόρμα των τελευταίων 5 δεν συμφωνεί. Η έγκυρη αγορά το τιμά στο 56%, δηλαδή δίκαιη απόδοση 1,78. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,58 γκολ. Χωρίς εγγύηση: περίπου 44 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 2,
+     "d": 0,
+     "l": 3,
+     "gf": 6,
+     "ga": 6,
+     "cs": 1,
+     "scored_in": 4,
+     "le3": 5,
+     "ge3": 3,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 2,
+     "venue": "home",
+     "vn": 5,
+     "vw": 2,
+     "vd": 2,
+     "vl": 1
+    },
+    "away": {
+     "n": 5,
+     "w": 3,
+     "d": 1,
+     "l": 1,
+     "gf": 11,
+     "ga": 7,
+     "cs": 1,
+     "scored_in": 5,
+     "le3": 3,
+     "ge3": 4,
+     "win_streak": 3,
+     "unbeaten": 4,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 2,
+     "vd": 1,
+     "vl": 2
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Διπλή ευκαιρία 1Χ"
+    ],
+    [
+     "Απόδοση",
+     "1,75"
+    ],
+    [
+     "Δίκαιη",
+     "1,78 (56%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "δεν συμφωνεί · Colchester 6β. (2-0-3), Port Vale 10β. (3-1-1) — αντίθετη."
+    ]
+   ],
+   "slug": "2026-12-15-colchester-port-vale-1x"
+  },
+  {
+   "id": "28e937a20f49",
+   "category": "board_points",
+   "label": "Σημεία – Top 5",
+   "date": "2026-12-15",
+   "ko": "21:45",
+   "league": "ENG3",
+   "league_name": "League One",
+   "home": "Barnsley",
+   "away": "Milton Keynes Dons",
+   "sel": "Διπλή ευκαιρία 1Χ",
+   "sel_code": "1X",
+   "price": 1.8,
+   "p_model": 0.536,
+   "form_status": "contradicts",
+   "form_line": "Φόρμα (τελ. 5): Barnsley 2β. (0-2-3), Milton Keynes Dons 9β. (2-3-0) — αντίθετη.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "points",
+   "rank": 3,
+   "fair_odds": 1.87,
+   "fair_p": 0.5362,
+   "edge": -0.0349,
+   "label_key": "none",
+   "label_text": "Όχι value",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Στην έδρα της η Barnsley θέλει να επιβάλει τον ρυθμό της απέναντι στην Milton Keynes Dons. Η Barnsley ψάχνει νίκη εδώ και 14 αγώνες, ενώ η Milton Keynes Dons έχει να χάσει 8 αγώνες. Μπροστά στον κόσμο της η Barnsley δεν έχει νίκη στα πέντε τελευταία ματς. Με τη διπλή ευκαιρία έχεις και την ισοπαλία με το μέρος σου. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Προσοχή: η φόρμα των τελευταίων 5 δεν συμφωνεί. Η έγκυρη αγορά το τιμά στο 54%, δηλαδή δίκαιη απόδοση 1,87. Απουσίες: Milton Keynes Dons: R. Barnett, C. Paterson, S. Nombe, R. Hepburn-Murphy και άλλοι 2 · Barnsley: K. Łopata, Amani Richards, Fábio Jaló, Z. Larkeche και άλλοι 3. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,40 γκολ. Χωρίς εγγύηση: περίπου 46 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 0,
+     "d": 2,
+     "l": 3,
+     "gf": 3,
+     "ga": 9,
+     "cs": 1,
+     "scored_in": 2,
+     "le3": 4,
+     "ge3": 3,
+     "win_streak": 0,
+     "unbeaten": 2,
+     "winless": 14,
+     "venue": "home",
+     "vn": 5,
+     "vw": 0,
+     "vd": 3,
+     "vl": 2
+    },
+    "away": {
+     "n": 5,
+     "w": 2,
+     "d": 3,
+     "l": 0,
+     "gf": 12,
+     "ga": 5,
+     "cs": 1,
+     "scored_in": 4,
+     "le3": 3,
+     "ge3": 2,
+     "win_streak": 1,
+     "unbeaten": 8,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 1,
+     "vd": 3,
+     "vl": 1
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Διπλή ευκαιρία 1Χ"
+    ],
+    [
+     "Απόδοση",
+     "1,80"
+    ],
+    [
+     "Δίκαιη",
+     "1,87 (54%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "δεν συμφωνεί · Barnsley 2β. (0-2-3), Milton Keynes Dons 9β. (2-3-0) — αντίθετη."
+    ]
+   ],
+   "slug": "2026-12-15-barnsley-milton-keynes-dons-1x"
+  },
+  {
+   "id": "613794c5622f",
+   "category": "board_goals",
+   "label": "Γκολ – Top 5",
+   "date": "2026-12-15",
+   "ko": "21:45",
+   "league": "ENG3",
+   "league_name": "League One",
+   "home": "Peterborough",
+   "away": "Notts County",
+   "sel": "Under 2.5 γκολ",
+   "sel_code": "U2.5",
+   "price": 1.93,
+   "p_model": 0.5,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Peterborough Under 2.5 σε 3/5 (μ.ό. 2.0 γκολ), Notts County σε 5/5 (μ.ό. 1.2 γκολ) — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "goals",
+   "rank": 1,
+   "fair_odds": 2.0,
+   "fair_p": 0.5,
+   "edge": -0.035,
+   "label_key": "none",
+   "label_text": "Όχι value",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Οι δύο ομάδες δεν βγάζουν πολλά γκολ: η Peterborough έχει 10 γκολ στα πέντε τελευταία της, η Notts County 6. Η άμυνα της Notts County κρατάει: μόλις 2 γκολ παθητικό στα τελευταία πέντε. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 50%, δηλαδή δίκαιη απόδοση 2,00. Απουσίες: Notts County: L. Macari, E. Acquah, O. Cooper, R. Longelo-Mbule και άλλοι 2 · Peterborough: M. Garbett, T. O&apos;Connor, D. Ormerod, R. Adebisi. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,34 γκολ. Χωρίς εγγύηση: περίπου 50 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 1,
+     "d": 2,
+     "l": 2,
+     "gf": 5,
+     "ga": 5,
+     "cs": 2,
+     "scored_in": 4,
+     "le3": 5,
+     "ge3": 2,
+     "win_streak": 0,
+     "unbeaten": 2,
+     "winless": 4,
+     "venue": "home",
+     "vn": 5,
+     "vw": 0,
+     "vd": 3,
+     "vl": 2
+    },
+    "away": {
+     "n": 5,
+     "w": 2,
+     "d": 2,
+     "l": 1,
+     "gf": 4,
+     "ga": 2,
+     "cs": 3,
+     "scored_in": 3,
+     "le3": 5,
+     "ge3": 0,
+     "win_streak": 1,
+     "unbeaten": 3,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 1,
+     "vd": 2,
+     "vl": 2
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Under 2.5 γκολ"
+    ],
+    [
+     "Απόδοση",
+     "1,93"
+    ],
+    [
+     "Δίκαιη",
+     "2,00 (50%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Peterborough Under 2.5 σε 3/5 (μ.ό. 2.0 γκολ), Notts County σε 5/5 (μ.ό. 1.2 γκολ) — συμφωνεί."
+    ]
+   ],
+   "slug": "2026-12-15-peterborough-notts-county-u2-5"
+  },
+  {
+   "id": "d59a81df6bcd",
+   "category": "board_goals",
+   "label": "Γκολ – Top 5",
+   "date": "2026-12-15",
+   "ko": "21:45",
+   "league": "ENG4",
+   "league_name": "League Two",
+   "home": "Colchester",
+   "away": "Port Vale",
+   "sel": "Under 2.5 γκολ",
+   "sel_code": "U2.5",
+   "price": 1.8,
+   "p_model": 0.529,
+   "form_status": "contradicts",
+   "form_line": "Φόρμα (τελ. 5): Colchester Under 2.5 σε 2/5 (μ.ό. 2.4 γκολ), Port Vale σε 1/5 (μ.ό. 3.6 γκολ) — αντίθετη.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "goals",
+   "rank": 2,
+   "fair_odds": 1.89,
+   "fair_p": 0.5294,
+   "edge": -0.0471,
+   "label_key": "none",
+   "label_text": "Όχι value",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Οι δύο ομάδες δεν βγάζουν πολλά γκολ: η Colchester έχει 12 γκολ στα πέντε τελευταία της, η Port Vale 18. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Προσοχή: η φόρμα των τελευταίων 5 δεν συμφωνεί. Η έγκυρη αγορά το τιμά στο 53%, δηλαδή δίκαιη απόδοση 1,89. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,58 γκολ. Χωρίς εγγύηση: περίπου 47 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 2,
+     "d": 0,
+     "l": 3,
+     "gf": 6,
+     "ga": 6,
+     "cs": 1,
+     "scored_in": 4,
+     "le3": 5,
+     "ge3": 3,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 2,
+     "venue": "home",
+     "vn": 5,
+     "vw": 2,
+     "vd": 2,
+     "vl": 1
+    },
+    "away": {
+     "n": 5,
+     "w": 3,
+     "d": 1,
+     "l": 1,
+     "gf": 11,
+     "ga": 7,
+     "cs": 1,
+     "scored_in": 5,
+     "le3": 3,
+     "ge3": 4,
+     "win_streak": 3,
+     "unbeaten": 4,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 2,
+     "vd": 1,
+     "vl": 2
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Under 2.5 γκολ"
+    ],
+    [
+     "Απόδοση",
+     "1,80"
+    ],
+    [
+     "Δίκαιη",
+     "1,89 (53%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "δεν συμφωνεί · Colchester Under 2.5 σε 2/5 (μ.ό. 2.4 γκολ), Port Vale σε 1/5 (μ.ό. 3.6 γκολ) — αντίθετη."
+    ]
+   ],
+   "slug": "2026-12-15-colchester-port-vale-u2-5"
+  }
+ ],
+ "generator": "llm",
+ "model": "cloudflare:@cf/qwen/qwen3.8-27b",
+ "board_intro": "Δεν υπάρχει σήμερα καθαρό value· οι κορυφαίες επιλογές πληρώνουν μόνο λίγο παραπάνω απ' ό,τι αξίζουν. Ξεχωρίζουν: Doncaster – Oxford United (Under 3.5 γκολ, Μικρή αξία) · Peterborough – Notts County (Διπλή ευκαιρία Χ2, Καλύτερη της ημέρας – όχι value).",
+ "facts": {
+  "ee839e123e14": [
+   [
+    "Επιλογή",
+    "Under 3.5 γκολ"
+   ],
+   [
+    "Απόδοση",
+    "1,52"
+   ],
+   [
+    "Δίκαιη",
+    "1,51 (66%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "ουδέτερη · Doncaster Under 3.5 σε 2/5, Oxford United σε 2/5."
+   ]
+  ],
+  "f8c73e9ef00c": [
+   [
+    "Επιλογή",
+    "Διπλή ευκαιρία Χ2"
+   ],
+   [
+    "Απόδοση",
+    "1,65"
+   ],
+   [
+    "Δίκαιη",
+    "1,67 (60%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Peterborough 5β. (1-2-2), Notts County 8β. (2-2-1) — συμφωνεί."
+   ]
+  ],
+  "48286245d50b": [
+   [
+    "Επιλογή",
+    "Διπλή ευκαιρία Χ2"
+   ],
+   [
+    "Απόδοση",
+    "1,44"
+   ],
+   [
+    "Δίκαιη",
+    "1,47 (68%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Doncaster 5β. (1-2-2), Oxford United 11β. (3-2-0) — συμφωνεί."
+   ]
+  ],
+  "8755af220e46": [
+   [
+    "Επιλογή",
+    "Διπλή ευκαιρία 1Χ"
+   ],
+   [
+    "Απόδοση",
+    "1,75"
+   ],
+   [
+    "Δίκαιη",
+    "1,78 (56%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "δεν συμφωνεί · Colchester 6β. (2-0-3), Port Vale 10β. (3-1-1) — αντίθετη."
+   ]
+  ],
+  "28e937a20f49": [
+   [
+    "Επιλογή",
+    "Διπλή ευκαιρία 1Χ"
+   ],
+   [
+    "Απόδοση",
+    "1,80"
+   ],
+   [
+    "Δίκαιη",
+    "1,87 (54%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "δεν συμφωνεί · Barnsley 2β. (0-2-3), Milton Keynes Dons 9β. (2-3-0) — αντίθετη."
+   ]
+  ],
+  "613794c5622f": [
+   [
+    "Επιλογή",
+    "Under 2.5 γκολ"
+   ],
+   [
+    "Απόδοση",
+    "1,93"
+   ],
+   [
+    "Δίκαιη",
+    "2,00 (50%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Peterborough Under 2.5 σε 3/5 (μ.ό. 2.0 γκολ), Notts County σε 5/5 (μ.ό. 1.2 γκολ) — συμφωνεί."
+   ]
+  ],
+  "d59a81df6bcd": [
+   [
+    "Επιλογή",
+    "Under 2.5 γκολ"
+   ],
+   [
+    "Απόδοση",
+    "1,80"
+   ],
+   [
+    "Δίκαιη",
+    "1,89 (53%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "δεν συμφωνεί · Colchester Under 2.5 σε 2/5 (μ.ό. 2.4 γκολ), Port Vale σε 1/5 (μ.ό. 3.6 γκολ) — αντίθετη."
+   ]
+  ]
+ }
+}
