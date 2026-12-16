@@ -1,60 +1,68 @@
 {
- "date": "2026-12-15",
- "updated_at": "2026-12-16T00:06:39+02:00",
- "updated_hm": "00:06",
+ "date": "2026-12-16",
+ "updated_at": "2026-12-17T00:05:12+02:00",
+ "updated_hm": "00:05",
  "picks": {
-  "ee839e123e14": {
+  "0bf05cb50a49": {
    "st": "ft",
-   "ko": "21:45",
+   "ko": "19:00",
+   "score": "0-3",
+   "min": "",
+   "out": "win",
+   "locked": true
+  },
+  "13ee8de7168c": {
+   "st": "ft",
+   "ko": "19:00",
+   "score": "0-3",
+   "min": "",
+   "out": "win",
+   "locked": true
+  },
+  "a37562bebcfc": {
+   "st": "ft",
+   "ko": "21:00",
    "score": "1-0",
    "min": "",
    "out": "win",
    "locked": true
   },
-  "f8c73e9ef00c": {
+  "6b36eace0d2b": {
    "st": "ft",
-   "ko": "21:45",
-   "score": "1-4",
-   "min": "",
-   "out": "win",
-   "locked": true
-  },
-  "48286245d50b": {
-   "st": "ft",
-   "ko": "21:45",
+   "ko": "12:00",
    "score": "1-0",
    "min": "",
    "out": "loss",
    "locked": true
   },
-  "8755af220e46": {
+  "29f724234914": {
    "st": "ft",
-   "ko": "21:45",
-   "score": "2-1",
-   "min": "",
-   "out": "win",
-   "locked": true
-  },
-  "28e937a20f49": {
-   "st": "ft",
-   "ko": "21:45",
-   "score": "1-1",
-   "min": "",
-   "out": "win",
-   "locked": true
-  },
-  "613794c5622f": {
-   "st": "ft",
-   "ko": "21:45",
-   "score": "1-4",
+   "ko": "12:00",
+   "score": "1-0",
    "min": "",
    "out": "loss",
    "locked": true
   },
-  "d59a81df6bcd": {
+  "ffb02a6e81af": {
    "st": "ft",
-   "ko": "21:45",
-   "score": "2-1",
+   "ko": "21:00",
+   "score": "1-0",
+   "min": "",
+   "out": "win",
+   "locked": true
+  },
+  "fadc93fbbd31": {
+   "st": "ft",
+   "ko": "12:00",
+   "score": "1-0",
+   "min": "",
+   "out": "loss",
+   "locked": true
+  },
+  "45c96fc0904b": {
+   "st": "ft",
+   "ko": "12:00",
+   "score": "1-0",
    "min": "",
    "out": "loss",
    "locked": true
@@ -62,16 +70,16 @@
  },
  "summary": {
   "won": 4,
-  "lost": 3,
+  "lost": 4,
   "running": 0,
   "not_started": 0,
-  "total": 7
+  "total": 8
  },
  "summary_all": {
   "won": 4,
-  "lost": 3,
+  "lost": 4,
   "running": 0,
   "not_started": 0,
-  "total": 7
+  "total": 8
  }
 }
