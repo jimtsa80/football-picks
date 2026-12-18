@@ -1,37 +1,113 @@
 {
- "date": "2026-12-17",
- "updated_at": "2026-12-18T00:11:17+02:00",
- "updated_hm": "00:11",
+ "date": "2026-12-18",
+ "updated_at": "2026-12-19T00:10:51+02:00",
+ "updated_hm": "00:10",
  "picks": {
-  "2232c1423f66": {
+  "b1b799a3c028": {
    "st": "ft",
-   "ko": "22:00",
-   "score": "1-1",
+   "ko": "21:45",
+   "score": "1-5",
    "min": "",
    "out": "loss",
    "locked": true
   },
-  "c2f1a7d9a770": {
+  "d64f68fd24fb": {
    "st": "ft",
-   "ko": "19:00",
-   "score": "1-1",
+   "ko": "19:30",
+   "score": "2-6",
    "min": "",
    "out": "win",
+   "locked": true
+  },
+  "8d821c6fe004": {
+   "st": "ft",
+   "ko": "19:30",
+   "score": "1-0",
+   "min": "",
+   "out": "loss",
+   "locked": true
+  },
+  "409be4bc9250": {
+   "st": "ft",
+   "ko": "19:00",
+   "score": "0-0",
+   "min": "",
+   "out": "loss",
+   "locked": true
+  },
+  "2fdc67250b21": {
+   "st": "ft",
+   "ko": "21:45",
+   "score": "1-0",
+   "min": "",
+   "out": "win",
+   "locked": true
+  },
+  "d4b3c425c4ef": {
+   "st": "na",
+   "ko": "17:00"
+  },
+  "9d289cdefc25": {
+   "st": "ft",
+   "ko": "21:00",
+   "score": "2-0",
+   "min": "",
+   "out": "win",
+   "locked": true
+  },
+  "11bb8ac6109e": {
+   "st": "ft",
+   "ko": "19:30",
+   "score": "1-0",
+   "min": "",
+   "out": "win",
+   "locked": true
+  },
+  "acc0b5b86332": {
+   "st": "ft",
+   "ko": "21:30",
+   "score": "2-2",
+   "min": "",
+   "out": "loss",
+   "locked": true
+  },
+  "863ccf3f640b": {
+   "st": "ft",
+   "ko": "19:00",
+   "score": "3-0",
+   "min": "",
+   "out": "win",
+   "locked": true
+  },
+  "132cda5f833f": {
+   "st": "ft",
+   "ko": "21:30",
+   "score": "2-0",
+   "min": "",
+   "out": "loss",
+   "locked": true
+  },
+  "215618570841": {
+   "st": "ft",
+   "ko": "21:45",
+   "score": "1-0",
+   "min": "",
+   "out": "loss",
    "locked": true
   }
  },
  "summary": {
-  "won": 1,
-  "lost": 1,
+  "won": 5,
+  "lost": 5,
   "running": 0,
   "not_started": 0,
-  "total": 2
+  "total": 11
  },
  "summary_all": {
-  "won": 1,
-  "lost": 1,
+  "won": 5,
+  "lost": 6,
   "running": 0,
   "not_started": 0,
-  "total": 2
+  "total": 12
  }
 }
