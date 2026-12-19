@@ -1,0 +1,1579 @@
+{
+ "date": "2026-12-19",
+ "published_at": "2026-12-19T09:33:04+02:00",
+ "title": "Χωρίς value: Οι λιγότερο ακριβές επιλογές της ημέρας",
+ "lede": "Σήμερα καμία επιλογή δεν πληρώνει πάνω από το δίκαιο, οπότε η πρώτη είναι απλώς η λιγότερο «ακριβή». Στα Σημεία ξεχωρίζει η νίκη της Bayer Leverkusen, ενώ στα Γκολ η πρώτη θέση ανήκει στο NG του Vicenza – Sudtirol.",
+ "texts": {
+  "986041a4f7e9": "Το μοτίβο επαληθεύτηκε σε 43 από τα 57 παρόμοια παιχνίδια (75%). Ο μέσος όρος της λίγκας είναι 57%. Στο ιστορικό backtest έδωσε απόδοση +2.1% σε 128 στοιχήματα. Το μοντέλο μας δίνει 58% και συμφωνεί. Δεν είναι value: είναι στατιστική παρατήρηση. Η έγκυρη αγορά εκτιμά την πιθανότητα στο 44%. Αυτό αντιστοιχεί σε δίκαιη απόδοση 2.27 — το όριο ισορροπίας, όπου μακροπρόθεσμα ούτε κερδίζεις ούτε χάνεις. Η απόδοση που μας δίνεται είναι 1.95, χαμηλότερη από αυτό το όριο, γι' αυτό δεν το προτείνουμε.",
+  "2944d1595990": "Το μοντέλο μας δίνει πιθανότητα 55%, αρκετά πάνω από όσο αποτιμά η αγορά.",
+  "688f4dc4cb66": "Το μοτίβο επαληθεύτηκε σε 39 από τα 56 παρόμοια παιχνίδια (70%). Ο μέσος όρος της λίγκας είναι 50%. Στο ιστορικό backtest έδωσε απόδοση +2.8% σε 88 στοιχήματα. Το μοντέλο μας δίνει 51% και συμφωνεί. Δεν είναι value: είναι στατιστική παρατήρηση.",
+  "a307b0b6660c": "Το μοτίβο επαληθεύτηκε σε 24 από τα 33 παρόμοια παιχνίδια (73%). Ο μέσος όρος της λίγκας είναι 54%. Στο ιστορικό backtest έδωσε απόδοση +2.8% σε 88 στοιχήματα. Το μοντέλο μας δίνει 51% και συμφωνεί. Δεν είναι value: είναι στατιστική παρατήρηση.",
+  "aff361005555": "Το μοτίβο επαληθεύτηκε σε 27 από τα 40 παρόμοια παιχνίδια (68%). Στο ιστορικό backtest έδωσε απόδοση +2.8% σε 88 στοιχήματα. Το μοντέλο μας δίνει 45% και δεν συμφωνεί πλήρως. Δεν είναι value: είναι στατιστική παρατήρηση.",
+  "32cf85f71913": "Η Manchester City κράτησε ανέπαφη την εστία της μόλις μία φορά στα πέντε τελευταία, ενώ η Hull City σε τρεις. Η δίκαιη τιμή εδώ είναι εκτίμηση και η απόδοση πληρώνει ακριβώς όσο αξίζει, οπότε δεν είναι value. Η φόρμα των τελευταίων 5 δεν δίνει καθαρό σήμα, άρα παίζουμε μόνο ό,τι αντέχουμε χωρίς εγγύηση.",
+  "8d0d24e2090d": "Η RB Leipzig ψάχνει το τρίποντο απέναντι σε μια Borussia Dortmund που έρχεται με δύο σερί νίκες. Η απόδοση είναι λίγο κάτω από το δίκαιο, άρα δεν είναι value. Προσοχή: η φόρμα των τελευταίων 5 δεν συμφωνεί με την επιλογή, καθώς η γηπεδούχος έχει δύο ήττες στα πέντε τελευταία.",
+  "c39b74567446": "Δύσκολη έξοδος για την 1. FC Köln στην έδρα της FSV Mainz 05, που μετράει δύο νίκες και τρεις ήττες στα πέντε τελευταία. Η διπλή ευκαιρία X2 έχει απόδοση λίγο κάτω από το δίκαιο, οπότε δεν είναι value, αλλά το ίδιο σημείο βγάζουν και τα δικά μας φίλτρα. Η φόρμα των τελευταίων 5 συμφωνεί με την επιλογή.",
+  "6f16bd25f477": "Η Sevilla θέλει να επιβάλει τον ρυθμό της απέναντι στην Racing Santander, έχοντας να χάσει πέντε αγώνες. Η απόδοση είναι λίγο κάτω από το δίκαιο, άρα δεν είναι value. Η φόρμα των τελευταίων 5 δεν δίνει καθαρό σήμα, οπότε κρίνεις μόνος σου αν αξίζει το ρίσκο.",
+  "4e366f8cb973": "Η Villarreal ταξιδεύει στην έδρα της Osasuna με τρεις σερί νίκες, έναν ρόλο φαβορί που η αγορά τιμά στο 44%. Η απόδοση είναι λίγο κάτω από το δίκαιο, οπότε δεν είναι value. Η φόρμα των τελευταίων 5 συμφωνεί με την επιλογή, καθώς η φιλοξενούμενη είναι σε εξαιρετική κατάσταση.",
+  "57ee2f501bce": "Η FC Augsburg θέλει να επιβάλει τον ρυθμό της απέναντι στην SC Paderborn 07, που έχει μία νίκη, μία ισοπαλία και τρεις ήττες στα πέντε τελευταία. Η απόδοση είναι λίγο κάτω από το δίκαιο, άρα δεν είναι value. Η φόρμα των τελευταίων 5 συμφωνεί με την επιλογή για τη νίκη του γηπεδούχου.",
+  "ff453e0c8c1f": "Η Bayer Leverkusen έρχεται με πέντε σερί νίκες απέναντι σε μια Eintracht Frankfurt που δεν έχει χάσει έξι αγώνες. Η απόδοση είναι λίγο κάτω από το δίκαιο, οπότε δεν είναι value. Η φόρμα των τελευταίων 5 συμφωνεί απόλυτα με την επιλογή, καθώς η γηπεδούχος είναι σε κορυφαία κατάσταση.",
+  "2fdc103b78ac": "Η Vicenza Virtus κράτησε ανέπαφη την εστία της σε 0 από τα πέντε τελευταία, η Sudtirol σε 2. Η δίκαιη τιμή είναι εκτίμηση και η απόδοση πληρώνει ακριβώς όσο αξίζει, οπότε δεν είναι value. Η φόρμα των τελευταίων 5 δεν δίνει καθαρό σήμα, άρα παίζουμε μόνο ό,τι αντέχουμε.",
+  "3b862435f8d7": "Η Burgos κράτησε ανέπαφη την εστία της σε 1 από τα πέντε τελευταία, η Girona σε 2. Η δίκαιη τιμή είναι εκτίμηση και η απόδοση πληρώνει ακριβώς όσο αξίζει, οπότε δεν είναι value. Η φόρμα των τελευταίων 5 δεν δίνει καθαρό σήμα, οπότε κρίνεις μόνος σου.",
+  "f219deb9c1df": "Οι δύο ομάδες ανοίγουν τα ματς τους: σε 6 από τα τελευταία 10 είδαμε τουλάχιστον τρία γκολ. Η απόδοση είναι λίγο κάτω από το δίκαιο, οπότε δεν είναι value. Η φόρμα των τελευταίων 5 συμφωνεί με την επιλογή, καθώς και οι δύο έχουν υψηλό μέσο όρο γκολ.",
+  "d2f63327dcd9": "Η Liverpool κράτησε ανέπαφη την εστία της σε 2 από τα πέντε τελευταία, η Tottenham σε 2. Η δίκαιη τιμή είναι εκτίμηση και η απόδοση πληρώνει λίγο κάτω από το δίκαιο, οπότε δεν είναι value. Η φόρμα των τελευταίων 5 συμφωνεί με την επιλογή, καθώς και οι δύο έχουν κλειστές άμυνες.",
+  "22844f00912c": "Η AD Ceuta FC κράτησε ανέπαφη την εστία της σε 1 από τα πέντε τελευταία, η Eibar σε 3. Η δίκαιη τιμή είναι εκτίμηση και η απόδοση πληρώνει λίγο κάτω από το δίκαιο, οπότε δεν είναι value. Η φόρμα των τελευταίων 5 συμφωνεί με την επιλογή, καθώς η Eibar έχει πολύ κλειστή άμυνα."
+ },
+ "closing": "Στις προτάσεις της προηγούμενης μέρας βγήκαν σωστές 6 από τις 12 που κρίθηκαν (-0,50 μονάδες). Συνολικό ρεκόρ: Σημεία 63/111 σωστά, ROI -4,3%, Γκολ 73/125 σωστά, ROI -5,0%.",
+ "picks": [
+  {
+   "id": "32cf85f71913",
+   "category": "board_top",
+   "label": "Ευκαιρία της ημέρας",
+   "date": "2026-12-19",
+   "ko": "17:00",
+   "league": "EPL",
+   "league_name": "Premier League",
+   "home": "Manchester City",
+   "away": "Hull City",
+   "sel": "Δεν σκοράρουν και οι δύο (NG)",
+   "sel_code": "NG",
+   "price": 1.89,
+   "p_model": 0.529,
+   "form_status": "neutral",
+   "form_line": "Φόρμα (τελ. 5): Manchester City NG σε 1/5, Hull City σε 3/5.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "top",
+   "rank": 1,
+   "fair_odds": 1.89,
+   "fair_p": 0.5291,
+   "edge": 0.0,
+   "label_key": "none_top",
+   "label_text": "Καλύτερη της ημέρας – όχι value",
+   "stake_units": 0.25,
+   "estimated": true,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": true,
+   "badges": [],
+   "why": "Η Manchester City κράτησε ανέπαφη την εστία της σε 1 από τα πέντε τελευταία, η Hull City σε 3. Σήμερα καμία τιμή δεν πληρώνει πάνω απ' ό,τι αξίζει (η δίκαιη τιμή εδώ είναι εκτίμηση)· αυτή είναι απλώς η λιγότερο «ακριβή». Δεν είναι value — μόνο για διασκέδαση, με μικρό ποσό. Η φόρμα των τελευταίων 5 δεν δίνει καθαρό σήμα. Η έγκυρη αγορά το τιμά στο 53%, δηλαδή δίκαιη απόδοση 1,89. Απουσίες: Manchester City: M. Kovacic · Hull City: R. Giles, T. Iroegbunam, E. Matazo, O. McBurnie και άλλοι 4. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 3,06 γκολ. Χωρίς εγγύηση: περίπου 47 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 1,
+     "d": 4,
+     "l": 0,
+     "gf": 9,
+     "ga": 7,
+     "cs": 1,
+     "scored_in": 5,
+     "le3": 3,
+     "ge3": 2,
+     "win_streak": 0,
+     "unbeaten": 5,
+     "winless": 2,
+     "venue": "home",
+     "vn": 5,
+     "vw": 2,
+     "vd": 2,
+     "vl": 1
+    },
+    "away": {
+     "n": 5,
+     "w": 4,
+     "d": 1,
+     "l": 0,
+     "gf": 10,
+     "ga": 3,
+     "cs": 3,
+     "scored_in": 5,
+     "le3": 4,
+     "ge3": 1,
+     "win_streak": 2,
+     "unbeaten": 5,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 2,
+     "vd": 0,
+     "vl": 3
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Δεν σκοράρουν και οι δύο (NG)"
+    ],
+    [
+     "Απόδοση",
+     "1,89"
+    ],
+    [
+     "Δίκαιη",
+     "1,89 (53%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "ουδέτερη · Manchester City NG σε 1/5, Hull City σε 3/5."
+    ],
+    [
+     "Απουσίες",
+     "Hull City: McBurnie"
+    ]
+   ],
+   "slug": "2026-12-19-manchester-city-hull-city-ng"
+  },
+  {
+   "id": "8d0d24e2090d",
+   "category": "board_top",
+   "label": "Ευκαιρία της ημέρας",
+   "date": "2026-12-19",
+   "ko": "19:30",
+   "league": "GER",
+   "league_name": "Bundesliga",
+   "home": "RB Leipzig",
+   "away": "Borussia Dortmund",
+   "sel": "Νίκη γηπεδούχου (1)",
+   "sel_code": "1",
+   "price": 1.75,
+   "p_model": 0.564,
+   "form_status": "contradicts",
+   "form_line": "Φόρμα (τελ. 5): RB Leipzig 7β. (2-1-2), Borussia Dortmund 12β. (4-0-1) — αντίθετη.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "top",
+   "rank": 2,
+   "fair_odds": 1.77,
+   "fair_p": 0.5641,
+   "edge": -0.0129,
+   "label_key": "none_top",
+   "label_text": "Καλύτερη της ημέρας – όχι value",
+   "stake_units": 0.25,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": true,
+   "badges": [],
+   "why": "Η RB Leipzig υποδέχεται την Borussia Dortmund για τη Bundesliga και ψάχνει το τρίποντο. Στα πέντε τελευταία ματς, η RB Leipzig έχει δύο νίκες, μία ισοπαλία και δύο ήττες, ενώ η Borussia Dortmund έχει τέσσερις νίκες και μία ήττα. Μπροστά στον κόσμο της η RB Leipzig μετράει τέσσερις νίκες στα πέντε τελευταία ματς. Σήμερα καμία τιμή δεν πληρώνει πάνω απ' ό,τι αξίζει· αυτή είναι απλώς η λιγότερο «ακριβή». Δεν είναι value — μόνο για διασκέδαση, με μικρό ποσό. Προσοχή: η φόρμα των τελευταίων 5 δεν συμφωνεί. Η έγκυρη αγορά το τιμά στο 56%, δηλαδή δίκαιη απόδοση 1,77. Απουσίες: RB Leipzig: M. Guiu, A. Ouedraogo, N. Seiwald · Borussia Dortmund: E. Can, S. Inacio, G. Kobel, G. Konstantelias και άλλοι 4. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 4,02 γκολ. Ο Heavyweights επέστρεψε στους κανονικούς ρυθμούς και υπολογίζεται για το ματς. Χωρίς εγγύηση: περίπου 44 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 2,
+     "d": 1,
+     "l": 2,
+     "gf": 14,
+     "ga": 12,
+     "cs": 0,
+     "scored_in": 5,
+     "le3": 0,
+     "ge3": 5,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 3,
+     "venue": "home",
+     "vn": 5,
+     "vw": 4,
+     "vd": 0,
+     "vl": 1
+    },
+    "away": {
+     "n": 5,
+     "w": 4,
+     "d": 0,
+     "l": 1,
+     "gf": 9,
+     "ga": 5,
+     "cs": 2,
+     "scored_in": 5,
+     "le3": 4,
+     "ge3": 3,
+     "win_streak": 2,
+     "unbeaten": 2,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 3,
+     "vd": 2,
+     "vl": 0
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Νίκη γηπεδούχου (1)"
+    ],
+    [
+     "Απόδοση",
+     "1,75"
+    ],
+    [
+     "Δίκαιη",
+     "1,77 (56%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "δεν συμφωνεί · RB Leipzig 7β. (2-1-2), Borussia Dortmund 12β. (4-0-1) — αντίθετη."
+    ],
+    [
+     "Απουσίες",
+     "RB Leipzig: Nmecha, January"
+    ]
+   ],
+   "slug": "2026-12-19-rb-leipzig-borussia-dortmund-1"
+  },
+  {
+   "id": "c39b74567446",
+   "category": "board_points",
+   "label": "Σημεία – Top 5",
+   "date": "2026-12-19",
+   "ko": "16:30",
+   "league": "GER",
+   "league_name": "Bundesliga",
+   "home": "FSV Mainz 05",
+   "away": "1. FC Köln",
+   "sel": "Διπλή ευκαιρία Χ2",
+   "sel_code": "X2",
+   "price": 1.85,
+   "p_model": 0.528,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): FSV Mainz 05 6β. (2-0-3), 1. FC Köln 7β. (2-1-2) — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "points",
+   "rank": 1,
+   "fair_odds": 1.9,
+   "fair_p": 0.5277,
+   "edge": -0.0238,
+   "label_key": "none",
+   "label_text": "Όχι value",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": true,
+   "badges": [
+    "Fun 2 μοτίβο: 1. FSV Mainz 05 εντός έδρας, Διπλή ευκαιρία X2 (λίγκα 57%)"
+   ],
+   "why": "Δύσκολη έξοδος για την 1. FC Köln στην έδρα της FSV Mainz 05, αλλά τα προγνωστικά είναι με το μέρος της. Στα πέντε τελευταία ματς, η 1. FC Köln έχει δύο νίκες, μία ισοπαλία και δύο ήττες, ενώ η FSV Mainz 05 έχει δύο νίκες και τρεις ήττες. Εκτός έδρας η 1. FC Köln δεν έχει νίκη στα πέντε τελευταία ματς. Με τη διπλή ευκαιρία έχεις και την ισοπαλία με το μέρος σου. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Η φόρμα των τελευταίων 5 συμφωνεί. Στο ίδιο σημείο καταλήγουν και τα δικά μας φίλτρα. Η έγκυρη αγορά το τιμά στο 53%, δηλαδή δίκαιη απόδοση 1,90. Απουσίες: FSV Mainz 05: D. Kohr, K. Potulski, K. Sano · 1. FC Köln: A. Castro-Montes, T. Dallinga, T. Hubers, I. Rondic και άλλοι 4. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 3,70 γκολ. Χωρίς εγγύηση: περίπου 47 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 2,
+     "d": 0,
+     "l": 3,
+     "gf": 8,
+     "ga": 11,
+     "cs": 0,
+     "scored_in": 5,
+     "le3": 2,
+     "ge3": 5,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 1,
+     "venue": "home",
+     "vn": 5,
+     "vw": 1,
+     "vd": 0,
+     "vl": 4
+    },
+    "away": {
+     "n": 5,
+     "w": 2,
+     "d": 1,
+     "l": 2,
+     "gf": 11,
+     "ga": 6,
+     "cs": 1,
+     "scored_in": 4,
+     "le3": 3,
+     "ge3": 3,
+     "win_streak": 1,
+     "unbeaten": 1,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 0,
+     "vd": 2,
+     "vl": 3
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Διπλή ευκαιρία Χ2"
+    ],
+    [
+     "Απόδοση",
+     "1,85"
+    ],
+    [
+     "Δίκαιη",
+     "1,90 (53%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "FSV Mainz 05 6β. (2-0-3), 1. FC Köln 7β. (2-1-2) — συμφωνεί."
+    ]
+   ],
+   "slug": "2026-12-19-fsv-mainz-05-1-fc-k-ln-x2"
+  },
+  {
+   "id": "6f16bd25f477",
+   "category": "board_points",
+   "label": "Σημεία – Top 5",
+   "date": "2026-12-19",
+   "ko": "15:00",
+   "league": "ESP",
+   "league_name": "La Liga",
+   "home": "Sevilla",
+   "away": "Racing Santander",
+   "sel": "Νίκη γηπεδούχου (1)",
+   "sel_code": "1",
+   "price": 1.5,
+   "p_model": 0.656,
+   "form_status": "neutral",
+   "form_line": "Φόρμα (τελ. 5): Sevilla 9β. (2-3-0), Racing Santander 10β. (3-1-1).",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "points",
+   "rank": 2,
+   "fair_odds": 1.52,
+   "fair_p": 0.656,
+   "edge": -0.016,
+   "label_key": "none",
+   "label_text": "Όχι value",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": true,
+   "badges": [],
+   "why": "Στην έδρα της η Sevilla θέλει να επιβάλει τον ρυθμό της απέναντι στην Racing Santander. Η Sevilla έχει να χάσει 5 αγώνες, ενώ η Racing Santander έχει τρεις νίκες, μία ισοπαλία και μία ήττα στα πέντε τελευταία. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Η φόρμα των τελευταίων 5 δεν δίνει καθαρό σήμα. Η έγκυρη αγορά το τιμά στο 66%, δηλαδή δίκαιη απόδοση 1,52. Απουσίες: Sevilla: F. Cardoso, J. Carmona, P. Fernandez, A. Gonzalez και άλλοι 3 · Racing Santander: P. Garcia, M. Gueye, A. Mantilla, A. Martin και άλλοι 1. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 3,25 γκολ. Ο Marcão επέστρεψε στους κανονικούς ρυθμούς και υπολογίζεται για το ματς. Χωρίς εγγύηση: περίπου 34 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 2,
+     "d": 3,
+     "l": 0,
+     "gf": 11,
+     "ga": 4,
+     "cs": 2,
+     "scored_in": 3,
+     "le3": 3,
+     "ge3": 2,
+     "win_streak": 0,
+     "unbeaten": 5,
+     "winless": 1,
+     "venue": "home",
+     "vn": 5,
+     "vw": 2,
+     "vd": 2,
+     "vl": 1
+    },
+    "away": {
+     "n": 5,
+     "w": 3,
+     "d": 1,
+     "l": 1,
+     "gf": 10,
+     "ga": 7,
+     "cs": 0,
+     "scored_in": 5,
+     "le3": 3,
+     "ge3": 4,
+     "win_streak": 0,
+     "unbeaten": 1,
+     "winless": 2,
+     "venue": "away",
+     "vn": 5,
+     "vw": 2,
+     "vd": 1,
+     "vl": 2
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Νίκη γηπεδούχου (1)"
+    ],
+    [
+     "Απόδοση",
+     "1,50"
+    ],
+    [
+     "Δίκαιη",
+     "1,52 (66%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "ουδέτερη · Sevilla 9β. (2-3-0), Racing Santander 10β. (3-1-1)."
+    ]
+   ],
+   "slug": "2026-12-19-sevilla-racing-santander-1"
+  },
+  {
+   "id": "4e366f8cb973",
+   "category": "board_points",
+   "label": "Σημεία – Top 5",
+   "date": "2026-12-19",
+   "ko": "19:30",
+   "league": "ESP",
+   "league_name": "La Liga",
+   "home": "Osasuna",
+   "away": "Villarreal",
+   "sel": "Νίκη φιλοξενούμενου (2)",
+   "sel_code": "2",
+   "price": 2.2,
+   "p_model": 0.444,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Osasuna 8β. (2-2-1), Villarreal 12β. (4-0-1) — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "points",
+   "rank": 3,
+   "fair_odds": 2.25,
+   "fair_p": 0.4441,
+   "edge": -0.0231,
+   "label_key": "none",
+   "label_text": "Όχι value",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": true,
+   "badges": [],
+   "why": "Η Villarreal ταξιδεύει στην έδρα της Osasuna για τη La Liga με τον ρόλο του φαβορί. Η Villarreal έρχεται με τρεις σερί νίκες, ενώ η Osasuna έχει δύο νίκες, δύο ισοπαλίες και μία ήττα στα πέντε τελευταία. Εκτός έδρας η Villarreal μετράει τρεις νίκες στα πέντε τελευταία ματς. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 44%, δηλαδή δίκαιη απόδοση 2,25. Απουσίες: Osasuna: A. Fernandez · Villarreal: T. Buchanan, A. Diatta, N. Saliba, R. Veiga. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,88 γκολ. Χωρίς εγγύηση: περίπου 56 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 2,
+     "d": 2,
+     "l": 1,
+     "gf": 5,
+     "ga": 7,
+     "cs": 2,
+     "scored_in": 4,
+     "le3": 4,
+     "ge3": 1,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 1,
+     "venue": "home",
+     "vn": 5,
+     "vw": 3,
+     "vd": 2,
+     "vl": 0
+    },
+    "away": {
+     "n": 5,
+     "w": 4,
+     "d": 0,
+     "l": 1,
+     "gf": 11,
+     "ga": 5,
+     "cs": 2,
+     "scored_in": 5,
+     "le3": 3,
+     "ge3": 3,
+     "win_streak": 3,
+     "unbeaten": 3,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 3,
+     "vd": 0,
+     "vl": 2
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Νίκη φιλοξενούμενου (2)"
+    ],
+    [
+     "Απόδοση",
+     "2,20"
+    ],
+    [
+     "Δίκαιη",
+     "2,25 (44%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Osasuna 8β. (2-2-1), Villarreal 12β. (4-0-1) — συμφωνεί."
+    ]
+   ],
+   "slug": "2026-12-19-osasuna-villarreal-2"
+  },
+  {
+   "id": "57ee2f501bce",
+   "category": "board_points",
+   "label": "Σημεία – Top 5",
+   "date": "2026-12-19",
+   "ko": "16:30",
+   "league": "GER",
+   "league_name": "Bundesliga",
+   "home": "FC Augsburg",
+   "away": "SC Paderborn 07",
+   "sel": "Νίκη γηπεδούχου (1)",
+   "sel_code": "1",
+   "price": 1.56,
+   "p_model": 0.626,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): FC Augsburg 9β. (3-0-2), SC Paderborn 07 4β. (1-1-3) — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "points",
+   "rank": 4,
+   "fair_odds": 1.6,
+   "fair_p": 0.6258,
+   "edge": -0.0237,
+   "label_key": "none",
+   "label_text": "Όχι value",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": true,
+   "badges": [],
+   "why": "Στην έδρα της η FC Augsburg θέλει να επιβάλει τον ρυθμό της απέναντι στην SC Paderborn 07. Στα πέντε τελευταία ματς, η FC Augsburg έχει τρεις νίκες και δύο ήττες, ενώ η SC Paderborn 07 έχει μία νίκη, μία ισοπαλία και τρεις ήττες. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 63%, δηλαδή δίκαιη απόδοση 1,60. Απουσίες: FC Augsburg: C. Matsima, S. Mounie · SC Paderborn 07: L. Curda, M. Hansen. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 4,11 γκολ. Χωρίς εγγύηση: περίπου 37 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 3,
+     "d": 0,
+     "l": 2,
+     "gf": 13,
+     "ga": 10,
+     "cs": 2,
+     "scored_in": 5,
+     "le3": 1,
+     "ge3": 4,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 1,
+     "venue": "home",
+     "vn": 5,
+     "vw": 2,
+     "vd": 2,
+     "vl": 1
+    },
+    "away": {
+     "n": 5,
+     "w": 1,
+     "d": 1,
+     "l": 3,
+     "gf": 11,
+     "ga": 12,
+     "cs": 0,
+     "scored_in": 3,
+     "le3": 1,
+     "ge3": 4,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 2,
+     "venue": "away",
+     "vn": 5,
+     "vw": 0,
+     "vd": 2,
+     "vl": 3
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Νίκη γηπεδούχου (1)"
+    ],
+    [
+     "Απόδοση",
+     "1,56"
+    ],
+    [
+     "Δίκαιη",
+     "1,60 (63%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "FC Augsburg 9β. (3-0-2), SC Paderborn 07 4β. (1-1-3) — συμφωνεί."
+    ]
+   ],
+   "slug": "2026-12-19-fc-augsburg-sc-paderborn-07-1"
+  },
+  {
+   "id": "ff453e0c8c1f",
+   "category": "board_points",
+   "label": "Σημεία – Top 5",
+   "date": "2026-12-19",
+   "ko": "16:30",
+   "league": "GER",
+   "league_name": "Bundesliga",
+   "home": "Bayer Leverkusen",
+   "away": "Eintracht Frankfurt",
+   "sel": "Νίκη γηπεδούχου (1)",
+   "sel_code": "1",
+   "price": 1.42,
+   "p_model": 0.684,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Bayer Leverkusen 15β. (5-0-0), Eintracht Frankfurt 9β. (2-3-0) — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "points",
+   "rank": 5,
+   "fair_odds": 1.46,
+   "fair_p": 0.6843,
+   "edge": -0.0283,
+   "label_key": "none",
+   "label_text": "Όχι value",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": true,
+   "badges": [],
+   "why": "Η Bayer Leverkusen υποδέχεται την Eintracht Frankfurt για τη Bundesliga και ψάχνει το τρίποντο. Η Bayer Leverkusen έρχεται με πέντε σερί νίκες, ενώ η Eintracht Frankfurt έχει να χάσει 6 αγώνες. Μπροστά στον κόσμο της η Bayer Leverkusen μετράει τέσσερις νίκες στα πέντε τελευταία ματς. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 68%, δηλαδή δίκαιη απόδοση 1,46. Απουσίες: Bayer Leverkusen: R. Andrich, K. Eichhorn · Eintracht Frankfurt: R. Koch. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 3,89 γκολ. Χωρίς εγγύηση: περίπου 32 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 5,
+     "d": 0,
+     "l": 0,
+     "gf": 14,
+     "ga": 3,
+     "cs": 2,
+     "scored_in": 5,
+     "le3": 3,
+     "ge3": 5,
+     "win_streak": 5,
+     "unbeaten": 5,
+     "winless": 0,
+     "venue": "home",
+     "vn": 5,
+     "vw": 4,
+     "vd": 0,
+     "vl": 1
+    },
+    "away": {
+     "n": 5,
+     "w": 2,
+     "d": 3,
+     "l": 0,
+     "gf": 9,
+     "ga": 7,
+     "cs": 1,
+     "scored_in": 5,
+     "le3": 2,
+     "ge3": 4,
+     "win_streak": 0,
+     "unbeaten": 6,
+     "winless": 1,
+     "venue": "away",
+     "vn": 5,
+     "vw": 0,
+     "vd": 3,
+     "vl": 2
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Νίκη γηπεδούχου (1)"
+    ],
+    [
+     "Απόδοση",
+     "1,42"
+    ],
+    [
+     "Δίκαιη",
+     "1,46 (68%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Bayer Leverkusen 15β. (5-0-0), Eintracht Frankfurt 9β. (2-3-0) — συμφωνεί."
+    ]
+   ],
+   "slug": "2026-12-19-bayer-leverkusen-eintracht-frankfurt-1"
+  },
+  {
+   "id": "2fdc103b78ac",
+   "category": "board_goals",
+   "label": "Γκολ – Top 5",
+   "date": "2026-12-19",
+   "ko": "16:00",
+   "league": "ITA2",
+   "league_name": "Serie B",
+   "home": "Vicenza Virtus",
+   "away": "Sudtirol",
+   "sel": "Δεν σκοράρουν και οι δύο (NG)",
+   "sel_code": "NG",
+   "price": 1.94,
+   "p_model": 0.514,
+   "form_status": "neutral",
+   "form_line": "Φόρμα (τελ. 5): Vicenza Virtus NG σε 1/5, Sudtirol σε 3/5.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "goals",
+   "rank": 1,
+   "fair_odds": 1.94,
+   "fair_p": 0.5145,
+   "edge": -0.0019,
+   "label_key": "none",
+   "label_text": "Όχι value",
+   "stake_units": null,
+   "estimated": true,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": true,
+   "badges": [],
+   "why": "Η Vicenza Virtus κράτησε ανέπαφη την εστία της σε 0 από τα πέντε τελευταία, η Sudtirol σε 2. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει (η δίκαιη τιμή εδώ είναι εκτίμηση), οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Η φόρμα των τελευταίων 5 δεν δίνει καθαρό σήμα. Η έγκυρη αγορά το τιμά στο 51%, δηλαδή δίκαιη απόδοση 1,94. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,79 γκολ. Χωρίς εγγύηση: περίπου 49 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 0,
+     "d": 2,
+     "l": 3,
+     "gf": 4,
+     "ga": 9,
+     "cs": 0,
+     "scored_in": 4,
+     "le3": 4,
+     "ge3": 2,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 9,
+     "venue": "home",
+     "vn": 5,
+     "vw": 0,
+     "vd": 1,
+     "vl": 4
+    },
+    "away": {
+     "n": 5,
+     "w": 2,
+     "d": 1,
+     "l": 2,
+     "gf": 5,
+     "ga": 7,
+     "cs": 2,
+     "scored_in": 4,
+     "le3": 4,
+     "ge3": 1,
+     "win_streak": 2,
+     "unbeaten": 3,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 1,
+     "vd": 2,
+     "vl": 2
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Δεν σκοράρουν και οι δύο (NG)"
+    ],
+    [
+     "Απόδοση",
+     "1,94"
+    ],
+    [
+     "Δίκαιη",
+     "1,94 (51%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "ουδέτερη · Vicenza Virtus NG σε 1/5, Sudtirol σε 3/5."
+    ]
+   ],
+   "slug": "2026-12-19-vicenza-virtus-sudtirol-ng"
+  },
+  {
+   "id": "3b862435f8d7",
+   "category": "board_goals",
+   "label": "Γκολ – Top 5",
+   "date": "2026-12-19",
+   "ko": "19:30",
+   "league": "ESP2",
+   "league_name": "Segunda División",
+   "home": "Burgos",
+   "away": "Girona",
+   "sel": "Δεν σκοράρουν και οι δύο (NG)",
+   "sel_code": "NG",
+   "price": 1.98,
+   "p_model": 0.504,
+   "form_status": "neutral",
+   "form_line": "Φόρμα (τελ. 5): Burgos NG σε 3/5, Girona σε 2/5.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "goals",
+   "rank": 2,
+   "fair_odds": 1.98,
+   "fair_p": 0.5038,
+   "edge": -0.0024,
+   "label_key": "none",
+   "label_text": "Όχι value",
+   "stake_units": null,
+   "estimated": true,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": true,
+   "badges": [],
+   "why": "Η Burgos κράτησε ανέπαφη την εστία της σε 1 από τα πέντε τελευταία, η Girona σε 2. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει (η δίκαιη τιμή εδώ είναι εκτίμηση), οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Η φόρμα των τελευταίων 5 δεν δίνει καθαρό σήμα. Η έγκυρη αγορά το τιμά στο 50%, δηλαδή δίκαιη απόδοση 1,98. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 3,02 γκολ. Χωρίς εγγύηση: περίπου 50 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 2,
+     "d": 0,
+     "l": 3,
+     "gf": 6,
+     "ga": 10,
+     "cs": 1,
+     "scored_in": 3,
+     "le3": 3,
+     "ge3": 3,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 1,
+     "venue": "home",
+     "vn": 5,
+     "vw": 4,
+     "vd": 1,
+     "vl": 0
+    },
+    "away": {
+     "n": 5,
+     "w": 3,
+     "d": 1,
+     "l": 1,
+     "gf": 8,
+     "ga": 5,
+     "cs": 2,
+     "scored_in": 4,
+     "le3": 4,
+     "ge3": 3,
+     "win_streak": 0,
+     "unbeaten": 2,
+     "winless": 1,
+     "venue": "away",
+     "vn": 5,
+     "vw": 1,
+     "vd": 2,
+     "vl": 2
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Δεν σκοράρουν και οι δύο (NG)"
+    ],
+    [
+     "Απόδοση",
+     "1,98"
+    ],
+    [
+     "Δίκαιη",
+     "1,98 (50%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "ουδέτερη · Burgos NG σε 3/5, Girona σε 2/5."
+    ]
+   ],
+   "slug": "2026-12-19-burgos-girona-ng"
+  },
+  {
+   "id": "f219deb9c1df",
+   "category": "board_goals",
+   "label": "Γκολ – Top 5",
+   "date": "2026-12-19",
+   "ko": "15:00",
+   "league": "ESP",
+   "league_name": "La Liga",
+   "home": "Sevilla",
+   "away": "Racing Santander",
+   "sel": "Over 2.5 γκολ",
+   "sel_code": "O2.5",
+   "price": 1.42,
+   "p_model": 0.697,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Sevilla Over 2.5 σε 2/5 (μ.ό. 3.0 γκολ), Racing Santander σε 4/5 (μ.ό. 3.4 γκολ) — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "goals",
+   "rank": 3,
+   "fair_odds": 1.43,
+   "fair_p": 0.6973,
+   "edge": -0.0099,
+   "label_key": "none",
+   "label_text": "Όχι value",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": true,
+   "badges": [],
+   "why": "Οι δύο ομάδες ανοίγουν τα ματς τους: σε 6 από τα τελευταία 10 είδαμε τουλάχιστον τρία γκολ. Η επίθεση της Sevilla έχει 11 γκολ στα πέντε τελευταία. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 70%, δηλαδή δίκαιη απόδοση 1,43. Απουσίες: Sevilla: F. Cardoso, J. Carmona, P. Fernandez, A. Gonzalez και άλλοι 3 · Racing Santander: P. Garcia, M. Gueye, A. Mantilla, A. Martin και άλλοι 1. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 3,25 γκολ. Ο Marcão επέστρεψε στους κανονικούς ρυθμούς και υπολογίζεται για το ματς. Χωρίς εγγύηση: περίπου 30 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 2,
+     "d": 3,
+     "l": 0,
+     "gf": 11,
+     "ga": 4,
+     "cs": 2,
+     "scored_in": 3,
+     "le3": 3,
+     "ge3": 2,
+     "win_streak": 0,
+     "unbeaten": 5,
+     "winless": 1,
+     "venue": "home",
+     "vn": 5,
+     "vw": 2,
+     "vd": 2,
+     "vl": 1
+    },
+    "away": {
+     "n": 5,
+     "w": 3,
+     "d": 1,
+     "l": 1,
+     "gf": 10,
+     "ga": 7,
+     "cs": 0,
+     "scored_in": 5,
+     "le3": 3,
+     "ge3": 4,
+     "win_streak": 0,
+     "unbeaten": 1,
+     "winless": 2,
+     "venue": "away",
+     "vn": 5,
+     "vw": 2,
+     "vd": 1,
+     "vl": 2
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Over 2.5 γκολ"
+    ],
+    [
+     "Απόδοση",
+     "1,42"
+    ],
+    [
+     "Δίκαιη",
+     "1,43 (70%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Sevilla Over 2.5 σε 2/5 (μ.ό. 3.0 γκολ), Racing Santander σε 4/5 (μ.ό. 3.4 γκολ) — συμφωνεί."
+    ]
+   ],
+   "slug": "2026-12-19-sevilla-racing-santander-o2-5"
+  },
+  {
+   "id": "d2f63327dcd9",
+   "category": "board_goals",
+   "label": "Γκολ – Top 5",
+   "date": "2026-12-19",
+   "ko": "19:30",
+   "league": "EPL",
+   "league_name": "Premier League",
+   "home": "Liverpool",
+   "away": "Tottenham",
+   "sel": "Δεν σκοράρουν και οι δύο (NG)",
+   "sel_code": "NG",
+   "price": 2.5,
+   "p_model": 0.396,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Liverpool NG σε 3/5, Tottenham σε 3/5 — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "goals",
+   "rank": 4,
+   "fair_odds": 2.53,
+   "fair_p": 0.3955,
+   "edge": -0.0114,
+   "label_key": "none",
+   "label_text": "Όχι value",
+   "stake_units": null,
+   "estimated": true,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": true,
+   "badges": [],
+   "why": "Η Liverpool κράτησε ανέπαφη την εστία της σε 2 από τα πέντε τελευταία, η Tottenham σε 2. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει (η δίκαιη τιμή εδώ είναι εκτίμηση), οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 40%, δηλαδή δίκαιη απόδοση 2,53. Απουσίες: Liverpool: C. Bradley, H. Ekitike, W. Endo, R. Gravenberch και άλλοι 3 · Tottenham: T. Adarabioyo, M. Mudryk, W. Odobert, Savio και άλλοι 2. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 3,02 γκολ. Χωρίς εγγύηση: περίπου 60 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 2,
+     "d": 2,
+     "l": 1,
+     "gf": 7,
+     "ga": 5,
+     "cs": 2,
+     "scored_in": 3,
+     "le3": 4,
+     "ge3": 3,
+     "win_streak": 0,
+     "unbeaten": 1,
+     "winless": 2,
+     "venue": "home",
+     "vn": 5,
+     "vw": 3,
+     "vd": 1,
+     "vl": 1
+    },
+    "away": {
+     "n": 5,
+     "w": 2,
+     "d": 2,
+     "l": 1,
+     "gf": 6,
+     "ga": 4,
+     "cs": 2,
+     "scored_in": 4,
+     "le3": 5,
+     "ge3": 0,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 3,
+     "venue": "away",
+     "vn": 5,
+     "vw": 2,
+     "vd": 1,
+     "vl": 2
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Δεν σκοράρουν και οι δύο (NG)"
+    ],
+    [
+     "Απόδοση",
+     "2,50"
+    ],
+    [
+     "Δίκαιη",
+     "2,53 (40%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Liverpool NG σε 3/5, Tottenham σε 3/5 — συμφωνεί."
+    ],
+    [
+     "Απουσίες",
+     "Liverpool: James McConnell · Tottenham: Luca Williams-Barnett"
+    ]
+   ],
+   "slug": "2026-12-19-liverpool-tottenham-ng"
+  },
+  {
+   "id": "22844f00912c",
+   "category": "board_goals",
+   "label": "Γκολ – Top 5",
+   "date": "2026-12-19",
+   "ko": "17:15",
+   "league": "ESP2",
+   "league_name": "Segunda División",
+   "home": "AD Ceuta FC",
+   "away": "Eibar",
+   "sel": "Δεν σκοράρουν και οι δύο (NG)",
+   "sel_code": "NG",
+   "price": 2.1,
+   "p_model": 0.468,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): AD Ceuta FC NG σε 2/5, Eibar σε 4/5 — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "goals",
+   "rank": 5,
+   "fair_odds": 2.14,
+   "fair_p": 0.4681,
+   "edge": -0.0171,
+   "label_key": "none",
+   "label_text": "Όχι value",
+   "stake_units": null,
+   "estimated": true,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": true,
+   "badges": [],
+   "why": "Η AD Ceuta FC κράτησε ανέπαφη την εστία της σε 1 από τα πέντε τελευταία, η Eibar σε 3. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει (η δίκαιη τιμή εδώ είναι εκτίμηση), οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 47%, δηλαδή δίκαιη απόδοση 2,14. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,87 γκολ. Χωρίς εγγύηση: περίπου 53 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 0,
+     "d": 2,
+     "l": 3,
+     "gf": 6,
+     "ga": 11,
+     "cs": 1,
+     "scored_in": 3,
+     "le3": 2,
+     "ge3": 3,
+     "win_streak": 0,
+     "unbeaten": 2,
+     "winless": 11,
+     "venue": "home",
+     "vn": 5,
+     "vw": 0,
+     "vd": 1,
+     "vl": 4
+    },
+    "away": {
+     "n": 5,
+     "w": 1,
+     "d": 2,
+     "l": 2,
+     "gf": 4,
+     "ga": 4,
+     "cs": 3,
+     "scored_in": 2,
+     "le3": 5,
+     "ge3": 2,
+     "win_streak": 0,
+     "unbeaten": 1,
+     "winless": 3,
+     "venue": "away",
+     "vn": 5,
+     "vw": 0,
+     "vd": 1,
+     "vl": 4
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Δεν σκοράρουν και οι δύο (NG)"
+    ],
+    [
+     "Απόδοση",
+     "2,10"
+    ],
+    [
+     "Δίκαιη",
+     "2,14 (47%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "AD Ceuta FC NG σε 2/5, Eibar σε 4/5 — συμφωνεί."
+    ]
+   ],
+   "slug": "2026-12-19-ad-ceuta-fc-eibar-ng"
+  },
+  {
+   "id": "986041a4f7e9",
+   "category": "fun2",
+   "label": "Fun 2 (στατιστικό μοτίβο)",
+   "date": "2026-12-19",
+   "ko": "19:30",
+   "league": "GER",
+   "league_name": "Bundesliga",
+   "home": "RB Leipzig",
+   "away": "Borussia Dortmund",
+   "sel": "Διπλή ευκαιρία X2",
+   "sel_code": "X2",
+   "price": 1.95,
+   "p_model": 0.58,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): RB Leipzig 7β. (2-1-2), Borussia Dortmund 12β. (4-0-1) — συμφωνεί.",
+   "pattern": {
+    "text": "Borussia Dortmund εκτός έδρας, Διπλή ευκαιρία X2 (λίγκα 57%)",
+    "sample": 57,
+    "hits": 43,
+    "hit_rate": 0.7544,
+    "league_rate": 0.572,
+    "roi": 0.0206,
+    "roi_n": 128
+   },
+   "model_agrees": true,
+   "sharp": "contrarian",
+   "sharp_fair_p": 0.4399,
+   "sharp_fair_odds": 2.27,
+   "sharp_explain": "Η έγκυρη αγορά εκτιμά την πιθανότητα στο 44%. Αυτό αντιστοιχεί σε δίκαιη απόδοση 2.27 — το όριο ισορροπίας, όπου μακροπρόθεσμα ούτε κερδίζεις ούτε χάνεις. Η απόδοση που μας δίνεται είναι 1.95, χαμηλότερη από αυτό το όριο, γι' αυτό δεν το προτείνουμε.",
+   "not_recommended": true,
+   "slug": "2026-12-19-rb-leipzig-borussia-dortmund",
+   "section": "points",
+   "legacy": true
+  },
+  {
+   "id": "2944d1595990",
+   "category": "value",
+   "label": "Value",
+   "date": "2026-12-19",
+   "ko": "20:00",
+   "league": "GR1",
+   "league_name": "Super League Ελλάδας",
+   "home": "AE Kifisia FC",
+   "away": "Atromitos Athens",
+   "sel": "Over 2.5 γκολ",
+   "sel_code": "O2.5",
+   "price": 1.98,
+   "p_model": 0.546,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): AE Kifisia FC Over 2.5 σε 5/5 (μ.ό. 4.2 γκολ), Atromitos Athens σε 4/5 (μ.ό. 3.0 γκολ) — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "sharp": "n/a",
+   "slug": "2026-12-19-ae-kifisia-fc-atromitos-athens",
+   "section": "goals",
+   "also_fun": true,
+   "legacy": true
+  },
+  {
+   "id": "688f4dc4cb66",
+   "category": "fun2",
+   "label": "Fun 2 (στατιστικό μοτίβο)",
+   "date": "2026-12-19",
+   "ko": "19:30",
+   "league": "GR1",
+   "league_name": "Greek Super League",
+   "home": "Asteras Aktor",
+   "away": "PAOK",
+   "sel": "Και οι δύο σκοράρουν (GG)",
+   "sel_code": "GG",
+   "price": 1.86,
+   "p_model": 0.511,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Asteras Aktor GG σε 3/5, PAOK σε 3/5 — συμφωνεί.",
+   "pattern": {
+    "text": "PAOK εκτός έδρας, GG (λίγκα 50%)",
+    "sample": 56,
+    "hits": 39,
+    "hit_rate": 0.6964,
+    "league_rate": 0.5012,
+    "roi": 0.0284,
+    "roi_n": 88
+   },
+   "model_agrees": true,
+   "sharp": "n/a",
+   "slug": "2026-12-19-asteras-aktor-paok",
+   "section": "goals",
+   "legacy": true
+  },
+  {
+   "id": "a307b0b6660c",
+   "category": "fun2",
+   "label": "Fun 2 (στατιστικό μοτίβο)",
+   "date": "2026-12-19",
+   "ko": "17:00",
+   "league": "ENG2",
+   "league_name": "Championship",
+   "home": "Wrexham",
+   "away": "Queens Park Rangers",
+   "sel": "Και οι δύο σκοράρουν (GG)",
+   "sel_code": "GG",
+   "price": 1.83,
+   "p_model": 0.509,
+   "form_status": "neutral",
+   "form_line": "Φόρμα (τελ. 5): Wrexham GG σε 2/5, Queens Park Rangers σε 3/5.",
+   "pattern": {
+    "text": "Wrexham εντός έδρας, GG (λίγκα 54%)",
+    "sample": 33,
+    "hits": 24,
+    "hit_rate": 0.7273,
+    "league_rate": 0.5393,
+    "roi": 0.0284,
+    "roi_n": 88
+   },
+   "model_agrees": true,
+   "sharp": "n/a",
+   "slug": "2026-12-19-wrexham-queens-park-rangers",
+   "section": "goals",
+   "legacy": true
+  },
+  {
+   "id": "aff361005555",
+   "category": "fun2",
+   "label": "Fun 2 (στατιστικό μοτίβο)",
+   "date": "2026-12-19",
+   "ko": "17:15",
+   "league": "ESP",
+   "league_name": "La Liga",
+   "home": "Valencia",
+   "away": "Espanyol",
+   "sel": "Και οι δύο σκοράρουν (GG)",
+   "sel_code": "GG",
+   "price": 1.82,
+   "p_model": 0.449,
+   "form_status": "neutral",
+   "form_line": "Φόρμα (τελ. 5): Valencia GG σε 2/5, Espanyol σε 2/5.",
+   "pattern": {
+    "text": "στη La Liga, GG στα τελευταία 40 ματς της λίγκας",
+    "sample": 40,
+    "hits": 27,
+    "hit_rate": 0.675,
+    "league_rate": null,
+    "roi": 0.0284,
+    "roi_n": 88
+   },
+   "model_agrees": false,
+   "sharp": "n/a",
+   "slug": "2026-12-19-valencia-espanyol",
+   "section": "goals",
+   "legacy": true
+  }
+ ],
+ "generator": "llm",
+ "model": "cloudflare:@cf/qwen/qwen3.8-27b",
+ "board_intro": "Σήμερα καμία επιλογή δεν πληρώνει πάνω από το δίκαιο. Οι κορυφαίες είναι απλώς οι λιγότερο «ακριβές» — μόνο για διασκέδαση, με μικρό ποσό. Ξεχωρίζουν: Manchester City – Hull City (Δεν σκοράρουν και οι δύο (NG), Καλύτερη της ημέρας – όχι value) · RB Leipzig – Borussia Dortmund (Νίκη γηπεδούχου (1), Καλύτερη της ημέρας – όχι value).",
+ "facts": {
+  "32cf85f71913": [
+   [
+    "Επιλογή",
+    "Δεν σκοράρουν και οι δύο (NG)"
+   ],
+   [
+    "Απόδοση",
+    "1,89"
+   ],
+   [
+    "Δίκαιη",
+    "1,89 (53%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "ουδέτερη · Manchester City NG σε 1/5, Hull City σε 3/5."
+   ],
+   [
+    "Απουσίες",
+    "Hull City: McBurnie"
+   ]
+  ],
+  "8d0d24e2090d": [
+   [
+    "Επιλογή",
+    "Νίκη γηπεδούχου (1)"
+   ],
+   [
+    "Απόδοση",
+    "1,75"
+   ],
+   [
+    "Δίκαιη",
+    "1,77 (56%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "δεν συμφωνεί · RB Leipzig 7β. (2-1-2), Borussia Dortmund 12β. (4-0-1) — αντίθετη."
+   ],
+   [
+    "Απουσίες",
+    "RB Leipzig: Nmecha, January"
+   ]
+  ],
+  "c39b74567446": [
+   [
+    "Επιλογή",
+    "Διπλή ευκαιρία Χ2"
+   ],
+   [
+    "Απόδοση",
+    "1,85"
+   ],
+   [
+    "Δίκαιη",
+    "1,90 (53%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "FSV Mainz 05 6β. (2-0-3), 1. FC Köln 7β. (2-1-2) — συμφωνεί."
+   ]
+  ],
+  "6f16bd25f477": [
+   [
+    "Επιλογή",
+    "Νίκη γηπεδούχου (1)"
+   ],
+   [
+    "Απόδοση",
+    "1,50"
+   ],
+   [
+    "Δίκαιη",
+    "1,52 (66%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "ουδέτερη · Sevilla 9β. (2-3-0), Racing Santander 10β. (3-1-1)."
+   ]
+  ],
+  "4e366f8cb973": [
+   [
+    "Επιλογή",
+    "Νίκη φιλοξενούμενου (2)"
+   ],
+   [
+    "Απόδοση",
+    "2,20"
+   ],
+   [
+    "Δίκαιη",
+    "2,25 (44%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Osasuna 8β. (2-2-1), Villarreal 12β. (4-0-1) — συμφωνεί."
+   ]
+  ],
+  "57ee2f501bce": [
+   [
+    "Επιλογή",
+    "Νίκη γηπεδούχου (1)"
+   ],
+   [
+    "Απόδοση",
+    "1,56"
+   ],
+   [
+    "Δίκαιη",
+    "1,60 (63%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "FC Augsburg 9β. (3-0-2), SC Paderborn 07 4β. (1-1-3) — συμφωνεί."
+   ]
+  ],
+  "ff453e0c8c1f": [
+   [
+    "Επιλογή",
+    "Νίκη γηπεδούχου (1)"
+   ],
+   [
+    "Απόδοση",
+    "1,42"
+   ],
+   [
+    "Δίκαιη",
+    "1,46 (68%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Bayer Leverkusen 15β. (5-0-0), Eintracht Frankfurt 9β. (2-3-0) — συμφωνεί."
+   ]
+  ],
+  "2fdc103b78ac": [
+   [
+    "Επιλογή",
+    "Δεν σκοράρουν και οι δύο (NG)"
+   ],
+   [
+    "Απόδοση",
+    "1,94"
+   ],
+   [
+    "Δίκαιη",
+    "1,94 (51%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "ουδέτερη · Vicenza Virtus NG σε 1/5, Sudtirol σε 3/5."
+   ]
+  ],
+  "3b862435f8d7": [
+   [
+    "Επιλογή",
+    "Δεν σκοράρουν και οι δύο (NG)"
+   ],
+   [
+    "Απόδοση",
+    "1,98"
+   ],
+   [
+    "Δίκαιη",
+    "1,98 (50%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "ουδέτερη · Burgos NG σε 3/5, Girona σε 2/5."
+   ]
+  ],
+  "f219deb9c1df": [
+   [
+    "Επιλογή",
+    "Over 2.5 γκολ"
+   ],
+   [
+    "Απόδοση",
+    "1,42"
+   ],
+   [
+    "Δίκαιη",
+    "1,43 (70%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Sevilla Over 2.5 σε 2/5 (μ.ό. 3.0 γκολ), Racing Santander σε 4/5 (μ.ό. 3.4 γκολ) — συμφωνεί."
+   ]
+  ],
+  "d2f63327dcd9": [
+   [
+    "Επιλογή",
+    "Δεν σκοράρουν και οι δύο (NG)"
+   ],
+   [
+    "Απόδοση",
+    "2,50"
+   ],
+   [
+    "Δίκαιη",
+    "2,53 (40%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Liverpool NG σε 3/5, Tottenham σε 3/5 — συμφωνεί."
+   ],
+   [
+    "Απουσίες",
+    "Liverpool: James McConnell · Tottenham: Luca Williams-Barnett"
+   ]
+  ],
+  "22844f00912c": [
+   [
+    "Επιλογή",
+    "Δεν σκοράρουν και οι δύο (NG)"
+   ],
+   [
+    "Απόδοση",
+    "2,10"
+   ],
+   [
+    "Δίκαιη",
+    "2,14 (47%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "AD Ceuta FC NG σε 2/5, Eibar σε 4/5 — συμφωνεί."
+   ]
+  ]
+ }
+}
