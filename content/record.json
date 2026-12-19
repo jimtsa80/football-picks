@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:33:04+02:00",
+ "updated": "2026-12-20T00:06:01+02:00",
  "results": {
   "88c739e044e9": {
    "status": "won",
@@ -1416,6 +1416,108 @@
    "ft": "2-6",
    "profit_flat": 1.1,
    "clv": -0.0318
+  },
+  "22844f00912c": {
+   "status": "won",
+   "ft": "0-2",
+   "profit_flat": 1.1,
+   "clv": null
+  },
+  "2944d1595990": {
+   "status": "won",
+   "ft": "2-1",
+   "profit_flat": 0.98,
+   "clv": 0.0112
+  },
+  "2fdc103b78ac": {
+   "status": "won",
+   "ft": "0-1",
+   "profit_flat": 0.94,
+   "clv": null
+  },
+  "32cf85f71913": {
+   "status": "lost",
+   "ft": "2-1",
+   "profit_flat": -1.0,
+   "clv": -0.0032
+  },
+  "3b862435f8d7": {
+   "status": "lost",
+   "ft": "3-1",
+   "profit_flat": -1.0,
+   "clv": null
+  },
+  "4e366f8cb973": {
+   "status": "won",
+   "ft": "1-3",
+   "profit_flat": 1.2,
+   "clv": 0.0143
+  },
+  "57ee2f501bce": {
+   "status": "won",
+   "ft": "3-2",
+   "profit_flat": 0.56,
+   "clv": 0.011
+  },
+  "688f4dc4cb66": {
+   "status": "won",
+   "ft": "1-2",
+   "profit_flat": 0.856,
+   "clv": 0.03
+  },
+  "6f16bd25f477": {
+   "status": "won",
+   "ft": "4-0",
+   "profit_flat": 0.5,
+   "clv": -0.0013
+  },
+  "8d0d24e2090d": {
+   "status": "won",
+   "ft": "2-0",
+   "profit_flat": 0.75,
+   "clv": -0.1003
+  },
+  "986041a4f7e9": {
+   "status": "lost",
+   "ft": "2-0",
+   "profit_flat": -1.0,
+   "clv": 0.035
+  },
+  "a307b0b6660c": {
+   "status": "won",
+   "ft": "2-1",
+   "profit_flat": 0.831,
+   "clv": 0.0011
+  },
+  "aff361005555": {
+   "status": "lost",
+   "ft": "0-2",
+   "profit_flat": -1.0,
+   "clv": 0.0022
+  },
+  "c39b74567446": {
+   "status": "won",
+   "ft": "2-2",
+   "profit_flat": 0.85,
+   "clv": -0.0022
+  },
+  "d2f63327dcd9": {
+   "status": "lost",
+   "ft": "2-1",
+   "profit_flat": -1.0,
+   "clv": null
+  },
+  "f219deb9c1df": {
+   "status": "won",
+   "ft": "4-0",
+   "profit_flat": 0.42,
+   "clv": -0.0274
+  },
+  "ff453e0c8c1f": {
+   "status": "won",
+   "ft": "4-1",
+   "profit_flat": 0.42,
+   "clv": -0.0281
   }
  }
 }
