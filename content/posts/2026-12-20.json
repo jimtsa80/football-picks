@@ -1,0 +1,1625 @@
+{
+ "date": "2026-12-20",
+ "published_at": "2026-12-20T09:19:09+02:00",
+ "title": "Ευκαιρίες της Ημέρας: Κυριακή 20 Δεκεμβρίου 2026",
+ "lede": "Σήμερα έχουμε δύο ευκαιρίες που ξεχωρίζουν για την αξία τους, με την Rayo Vallecano να κυνηγάει νίκη απέναντι σε μια Malaga που ψάχνει τρίποντο εδώ και 15 αγώνες. Στα Σημεία και στα Γκολ, οι υπόλοιπες επιλογές δεν πληρώνουν πάνω από το δίκαιο, οπότε τις παρουσιάζουμε για αναφορά χωρίς να τις προτείνουμε ενεργά.",
+ "texts": {
+  "a076e73df6fc": "Το μοτίβο επαληθεύτηκε σε 42 από τα 59 παρόμοια παιχνίδια (71%). Ο μέσος όρος της λίγκας είναι 57%. Στο ιστορικό backtest έδωσε απόδοση +2.1% σε 128 στοιχήματα. Το μοντέλο μας δίνει 60% και συμφωνεί. Δεν είναι value: είναι στατιστική παρατήρηση. Η έγκυρη αγορά εκτιμά την πιθανότητα στο 54%. Αυτό αντιστοιχεί σε δίκαιη απόδοση 1.86 — το όριο ισορροπίας, όπου μακροπρόθεσμα ούτε κερδίζεις ούτε χάνεις. Η απόδοση που μας δίνεται είναι 1.71, χαμηλότερη από αυτό το όριο, γι' αυτό δεν το προτείνουμε.",
+  "71b1c1f32cf1": "Το μοτίβο επαληθεύτηκε σε 59 από τα 80 παρόμοια παιχνίδια (74%). Ο μέσος όρος της λίγκας είναι 60%. Στο ιστορικό backtest έδωσε απόδοση +2.8% σε 88 στοιχήματα. Το μοντέλο μας δίνει 57% και συμφωνεί. Δεν είναι value: είναι στατιστική παρατήρηση.",
+  "03caeb262599": "Το μοτίβο επαληθεύτηκε σε 27 από τα 40 παρόμοια παιχνίδια (68%). Στο ιστορικό backtest έδωσε απόδοση +2.8% σε 88 στοιχήματα. Το μοντέλο μας δίνει 55% και συμφωνεί. Δεν είναι value: είναι στατιστική παρατήρηση.",
+  "cdb1533aca36": "Το μοτίβο επαληθεύτηκε σε 54 από τα 80 παρόμοια παιχνίδια (68%). Ο μέσος όρος της λίγκας είναι 55%. Στο ιστορικό backtest έδωσε απόδοση +2.8% σε 88 στοιχήματα. Το μοντέλο μας δίνει 54% και συμφωνεί. Δεν είναι value: είναι στατιστική παρατήρηση.",
+  "27359fb2a75b": "Το μοτίβο επαληθεύτηκε σε 27 από τα 40 παρόμοια παιχνίδια (68%). Στο ιστορικό backtest έδωσε απόδοση +2.8% σε 88 στοιχήματα. Το μοντέλο μας δίνει 53% και δεν συμφωνεί πλήρως. Δεν είναι value: είναι στατιστική παρατήρηση.",
+  "9aff853681af": "Το μοντέλο μας δίνει πιθανότητα 47%, αρκετά πάνω από όσο αποτιμά η αγορά.",
+  "1663dcbea310": "Το μοτίβο επαληθεύτηκε σε 27 από τα 40 παρόμοια παιχνίδια (68%). Στο ιστορικό backtest έδωσε απόδοση +2.8% σε 88 στοιχήματα. Το μοντέλο μας δίνει 45% και δεν συμφωνεί πλήρως. Δεν είναι value: είναι στατιστική παρατήρηση.",
+  "b8324375bb7b": "Η Catanzaro δεν έχει κρατήσει ανέπαφη την εστία της σε κανένα από τα πέντε τελευταία, ενώ η Arezzo το έχει πετύχει δύο φορές. Η τιμή είναι ελαφρώς «φουσκωμένη» υπέρ μας, οπότε μιλάμε για μικρή αξία με μισό ποσό. Η φόρμα των τελευταίων 5 είναι ουδέτερη και δεν δίνει καθαρό σήμα.",
+  "479e9f620459": "Η Rayo Vallecano υποδέχεται την Malaga, η οποία δεν έχει κερδίσει σε 15 αγώνες και έχει δεχτεί 19 γκολ στα πέντε τελευταία. Η απόδοση πληρώνει λίγο παραπάνω απ' ό,τι αξίζει, δημιουργώντας μικρή αξία που παίζεται με μισό ποσό. Η φόρμα των τελευταίων 5 συμφωνεί με την επιλογή.",
+  "2fe17cebe3fa": "Η FC Andorra έρχεται με τρεις σερί νίκες, ενώ η Cadiz έχει ένα ρεκόρ 1-2-2 στα πέντε τελευταία. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value. Η φόρμα των τελευταίων 5 συμφωνεί με την επιλογή.",
+  "5ea986735cc5": "Η Fiorentina έχει μία νίκη, μία ισοπαλία και τρεις ήττες στα πέντε τελευταία, ενώ η Bologna μετράει δύο νίκες, δύο ισοπαλίες και μία ήττα. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value. Προσοχή: η φόρμα των τελευταίων 5 δεν συμφωνεί με την επιλογή.",
+  "9cabfe91740a": "Η AEK Athens FC ταξιδεύει με πέντε σερί νίκες, ενώ η Aris Thessalonikis έχει τρεις νίκες και δύο ήττες. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value. Η φόρμα των τελευταίων 5 συμφωνεί με την επιλογή.",
+  "f37ef929ad0b": "Η Ajax έχει να χάσει 12 αγώνες, ενώ η GO Ahead Eagles μετράει δύο νίκες και τρεις ήττες στα πέντε τελευταία. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value. Η φόρμα των τελευταίων 5 συμφωνεί με την επιλογή.",
+  "e340cdfe8b47": "Η Alaves έχει να χάσει 5 αγώνες, ενώ η Elche ψάχνει νίκη εδώ και 6 αγώνες. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value. Η φόρμα των τελευταίων 5 συμφωνεί με την επιλογή.",
+  "a0f6112aeb9d": "Η Albacete κράτησε ανέπαφη την εστία της σε 3 από τα πέντε τελευταία, η Mallorca σε 4. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει (η δίκαιη τιμή είναι εκτίμηση), οπότε δεν είναι value. Η φόρμα των τελευταίων 5 συμφωνεί με την επιλογή.",
+  "f799cda43b3a": "Η Sporting Gijon κράτησε ανέπαφη την εστία της σε 2 από τα πέντε τελευταία, η Leganes σε 1. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει (η δίκαιη τιμή είναι εκτίμηση), οπότε δεν είναι value. Η φόρμα των τελευταίων 5 συμφωνεί με την επιλογή.",
+  "64102dba0b08": "Σε 8 από τα τελευταία 10 παιχνίδια των δύο ομάδων τα γκολ δεν ξεπέρασαν τα τρία. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value. Η φόρμα των τελευταίων 5 συμφωνεί με την επιλογή.",
+  "af4fdf049a06": "Η Celta Vigo έχει 13 γκολ στα πέντε τελευταία, η Atletico Madrid 26. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value. Προσοχή: η φόρμα των τελευταίων 5 δεν συμφωνεί με την επιλογή.",
+  "7da4ed504744": "Η Aris Thessalonikis κράτησε ανέπαφη την εστία της σε 2 από τα πέντε τελευταία, η AEK Athens FC σε 3. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει (η δίκαιη τιμή είναι εκτίμηση), οπότε δεν είναι value. Η φόρμα των τελευταίων 5 συμφωνεί με την επιλογή."
+ },
+ "closing": "Στις προτάσεις της προηγούμενης μέρας βγήκαν σωστές 12 από τις 17 που κρίθηκαν (+4,41 μονάδες). Συνολικό ρεκόρ: Σημεία 69/118 σωστά, ROI -1,2%, Γκολ 79/135 σωστά, ROI -3,8%.",
+ "picks": [
+  {
+   "id": "b8324375bb7b",
+   "category": "board_top",
+   "label": "Ευκαιρία της ημέρας",
+   "date": "2026-12-20",
+   "ko": "16:00",
+   "league": "ITA2",
+   "league_name": "Serie B",
+   "home": "Catanzaro",
+   "away": "Arezzo",
+   "sel": "Δεν σκοράρουν και οι δύο (NG)",
+   "sel_code": "NG",
+   "price": 1.94,
+   "p_model": 0.52,
+   "form_status": "neutral",
+   "form_line": "Φόρμα (τελ. 5): Catanzaro NG σε 1/5, Arezzo σε 4/5.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "top",
+   "rank": 1,
+   "fair_odds": 1.92,
+   "fair_p": 0.5198,
+   "edge": 0.0084,
+   "label_key": "small",
+   "label_text": "Μικρή αξία",
+   "stake_units": 0.5,
+   "estimated": true,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": true,
+   "badges": [],
+   "why": "Η Catanzaro κράτησε ανέπαφη την εστία της σε 0 από τα πέντε τελευταία, η Arezzo σε 2. Η τιμή είναι ελαφρώς «φουσκωμένη» υπέρ μας (η δίκαιη τιμή εδώ είναι εκτίμηση): μικρή αξία, γι' αυτό μισό ποσό. Η φόρμα των τελευταίων 5 δεν δίνει καθαρό σήμα. Η έγκυρη αγορά το τιμά στο 52%, δηλαδή δίκαιη απόδοση 1,92. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,73 γκολ. Χωρίς εγγύηση: περίπου 48 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 3,
+     "d": 1,
+     "l": 1,
+     "gf": 9,
+     "ga": 5,
+     "cs": 0,
+     "scored_in": 4,
+     "le3": 3,
+     "ge3": 3,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 1,
+     "venue": "home",
+     "vn": 5,
+     "vw": 3,
+     "vd": 1,
+     "vl": 1
+    },
+    "away": {
+     "n": 5,
+     "w": 3,
+     "d": 0,
+     "l": 2,
+     "gf": 4,
+     "ga": 7,
+     "cs": 2,
+     "scored_in": 3,
+     "le3": 5,
+     "ge3": 3,
+     "win_streak": 2,
+     "unbeaten": 2,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 1,
+     "vd": 0,
+     "vl": 4
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Δεν σκοράρουν και οι δύο (NG)"
+    ],
+    [
+     "Απόδοση",
+     "1,94"
+    ],
+    [
+     "Δίκαιη",
+     "1,92 (52%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "ουδέτερη · Catanzaro NG σε 1/5, Arezzo σε 4/5."
+    ]
+   ],
+   "slug": "2026-12-20-catanzaro-arezzo-ng"
+  },
+  {
+   "id": "479e9f620459",
+   "category": "board_top",
+   "label": "Ευκαιρία της ημέρας",
+   "date": "2026-12-20",
+   "ko": "15:00",
+   "league": "ESP",
+   "league_name": "La Liga",
+   "home": "Rayo Vallecano",
+   "away": "Malaga",
+   "sel": "Νίκη γηπεδούχου (1)",
+   "sel_code": "1",
+   "price": 1.55,
+   "p_model": 0.646,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Rayo Vallecano 6β. (2-0-3), Malaga 0β. (0-0-5) — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "top",
+   "rank": 2,
+   "fair_odds": 1.55,
+   "fair_p": 0.6465,
+   "edge": 0.002,
+   "label_key": "small",
+   "label_text": "Μικρή αξία",
+   "stake_units": 0.5,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": true,
+   "badges": [],
+   "why": "Η Rayo Vallecano υποδέχεται την Malaga για τη La Liga και ψάχνει το τρίποντο. Στα πέντε τελευταία ματς, η Rayo Vallecano έχει δύο νίκες και τρεις ήττες, ενώ η Malaga ψάχνει νίκη εδώ και 15 αγώνες. Η απόδοση πληρώνει λίγο παραπάνω απ' ό,τι αξίζει — μικρή αξία, γι' αυτό με μισό ποσό. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 65%, δηλαδή δίκαιη απόδοση 1,55. Απουσίες: Rayo Vallecano: A. Batalla, P. Diaz (τιμωρία), Luiz Felipe, Alemao αμφίβολος και άλλοι 1 · Malaga: H. Abaida, C. Dotor, R. Garrido, J. Lobete και άλλοι 4. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 3,31 γκολ. Χωρίς εγγύηση: περίπου 35 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 2,
+     "d": 0,
+     "l": 3,
+     "gf": 3,
+     "ga": 5,
+     "cs": 1,
+     "scored_in": 2,
+     "le3": 5,
+     "ge3": 1,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 1,
+     "venue": "home",
+     "vn": 5,
+     "vw": 2,
+     "vd": 0,
+     "vl": 3
+    },
+    "away": {
+     "n": 5,
+     "w": 0,
+     "d": 0,
+     "l": 5,
+     "gf": 5,
+     "ga": 19,
+     "cs": 0,
+     "scored_in": 3,
+     "le3": 2,
+     "ge3": 4,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 15,
+     "venue": "away",
+     "vn": 5,
+     "vw": 0,
+     "vd": 1,
+     "vl": 4
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Νίκη γηπεδούχου (1)"
+    ],
+    [
+     "Απόδοση",
+     "1,55"
+    ],
+    [
+     "Δίκαιη",
+     "1,55 (65%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Rayo Vallecano 6β. (2-0-3), Malaga 0β. (0-0-5) — συμφωνεί."
+    ]
+   ],
+   "slug": "2026-12-20-rayo-vallecano-malaga-1"
+  },
+  {
+   "id": "2fe17cebe3fa",
+   "category": "board_points",
+   "label": "Σημεία – Top 5",
+   "date": "2026-12-20",
+   "ko": "19:30",
+   "league": "ESP2",
+   "league_name": "Segunda División",
+   "home": "FC Andorra",
+   "away": "Cadiz",
+   "sel": "Νίκη γηπεδούχου (1)",
+   "sel_code": "1",
+   "price": 1.62,
+   "p_model": 0.605,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): FC Andorra 9β. (3-0-2), Cadiz 5β. (1-2-2) — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "points",
+   "rank": 1,
+   "fair_odds": 1.65,
+   "fair_p": 0.6045,
+   "edge": -0.0207,
+   "label_key": "none",
+   "label_text": "Όχι value",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": true,
+   "badges": [],
+   "why": "Στην έδρα της η FC Andorra θέλει να επιβάλει τον ρυθμό της απέναντι στην Cadiz. Η FC Andorra έρχεται με τρεις σερί νίκες, ενώ η Cadiz έχει μία νίκη, δύο ισοπαλίες και δύο ήττες στα πέντε τελευταία. Μπροστά στον κόσμο της η FC Andorra μετράει τρεις νίκες στα πέντε τελευταία ματς. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 60%, δηλαδή δίκαιη απόδοση 1,65. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,29 γκολ. Χωρίς εγγύηση: περίπου 40 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 3,
+     "d": 0,
+     "l": 2,
+     "gf": 6,
+     "ga": 8,
+     "cs": 2,
+     "scored_in": 5,
+     "le3": 3,
+     "ge3": 3,
+     "win_streak": 3,
+     "unbeaten": 3,
+     "winless": 0,
+     "venue": "home",
+     "vn": 5,
+     "vw": 3,
+     "vd": 0,
+     "vl": 2
+    },
+    "away": {
+     "n": 5,
+     "w": 1,
+     "d": 2,
+     "l": 2,
+     "gf": 10,
+     "ga": 10,
+     "cs": 1,
+     "scored_in": 5,
+     "le3": 2,
+     "ge3": 4,
+     "win_streak": 0,
+     "unbeaten": 1,
+     "winless": 3,
+     "venue": "away",
+     "vn": 5,
+     "vw": 1,
+     "vd": 1,
+     "vl": 3
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Νίκη γηπεδούχου (1)"
+    ],
+    [
+     "Απόδοση",
+     "1,62"
+    ],
+    [
+     "Δίκαιη",
+     "1,65 (60%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "FC Andorra 9β. (3-0-2), Cadiz 5β. (1-2-2) — συμφωνεί."
+    ]
+   ],
+   "slug": "2026-12-20-fc-andorra-cadiz-1"
+  },
+  {
+   "id": "5ea986735cc5",
+   "category": "board_points",
+   "label": "Σημεία – Top 5",
+   "date": "2026-12-20",
+   "ko": "13:30",
+   "league": "ITA",
+   "league_name": "Serie A",
+   "home": "Fiorentina",
+   "away": "Bologna",
+   "sel": "Νίκη γηπεδούχου (1)",
+   "sel_code": "1",
+   "price": 2.15,
+   "p_model": 0.453,
+   "form_status": "contradicts",
+   "form_line": "Φόρμα (τελ. 5): Fiorentina 4β. (1-1-3), Bologna 8β. (2-2-1) — αντίθετη.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "points",
+   "rank": 2,
+   "fair_odds": 2.21,
+   "fair_p": 0.4525,
+   "edge": -0.0271,
+   "label_key": "none",
+   "label_text": "Όχι value",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": true,
+   "badges": [],
+   "why": "Η Fiorentina υποδέχεται την Bologna για τη Serie A και ψάχνει το τρίποντο. Στα πέντε τελευταία ματς, η Fiorentina έχει μία νίκη, μία ισοπαλία και τρεις ήττες, ενώ η Bologna έχει δύο νίκες, δύο ισοπαλίες και μία ήττα. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Προσοχή: η φόρμα των τελευταίων 5 δεν συμφωνεί. Η έγκυρη αγορά το τιμά στο 45%, δηλαδή δίκαιη απόδοση 2,21. Απουσίες: Fiorentina: F. Parisi, M. Pongracic, R. Sottil, V. Valdepenas και άλλοι 1 · Bologna: R. Alhassane, A. Dovbyk, J. Enem, L. Ferguson και άλλοι 3. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 3,31 γκολ. Χωρίς εγγύηση: περίπου 55 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 1,
+     "d": 1,
+     "l": 3,
+     "gf": 5,
+     "ga": 8,
+     "cs": 0,
+     "scored_in": 2,
+     "le3": 3,
+     "ge3": 3,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 1,
+     "venue": "home",
+     "vn": 5,
+     "vw": 1,
+     "vd": 3,
+     "vl": 1
+    },
+    "away": {
+     "n": 5,
+     "w": 2,
+     "d": 2,
+     "l": 1,
+     "gf": 5,
+     "ga": 4,
+     "cs": 2,
+     "scored_in": 4,
+     "le3": 5,
+     "ge3": 2,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 1,
+     "venue": "away",
+     "vn": 5,
+     "vw": 3,
+     "vd": 1,
+     "vl": 1
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Νίκη γηπεδούχου (1)"
+    ],
+    [
+     "Απόδοση",
+     "2,15"
+    ],
+    [
+     "Δίκαιη",
+     "2,21 (45%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "δεν συμφωνεί · Fiorentina 4β. (1-1-3), Bologna 8β. (2-2-1) — αντίθετη."
+    ],
+    [
+     "Απουσίες",
+     "Fiorentina: MUSCOLARE, Viery, Valdepenas, Dovbyk · Bologna: Bernardeschi, Dovbyk"
+    ]
+   ],
+   "slug": "2026-12-20-fiorentina-bologna-1"
+  },
+  {
+   "id": "9cabfe91740a",
+   "category": "board_points",
+   "label": "Σημεία – Top 5",
+   "date": "2026-12-20",
+   "ko": "19:30",
+   "league": "GR1",
+   "league_name": "Super League Ελλάδας",
+   "home": "Aris Thessalonikis",
+   "away": "AEK Athens FC",
+   "sel": "Νίκη φιλοξενούμενου (2)",
+   "sel_code": "2",
+   "price": 1.83,
+   "p_model": 0.529,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Aris Thessalonikis 9β. (3-0-2), AEK Athens FC 15β. (5-0-0) — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "points",
+   "rank": 3,
+   "fair_odds": 1.89,
+   "fair_p": 0.5289,
+   "edge": -0.0322,
+   "label_key": "none",
+   "label_text": "Όχι value",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": true,
+   "badges": [],
+   "why": "Η AEK Athens FC ταξιδεύει στην έδρα της Aris Thessalonikis για τη Super League 1 με τον ρόλο του φαβορί. Η AEK Athens FC έρχεται με πέντε σερί νίκες, ενώ η Aris Thessalonikis έχει τρεις νίκες και δύο ήττες στα πέντε τελευταία. Εκτός έδρας η AEK Athens FC μετράει τρεις νίκες στα πέντε τελευταία ματς. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 53%, δηλαδή δίκαιη απόδοση 1,89. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,90 γκολ. Χωρίς εγγύηση: περίπου 47 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 3,
+     "d": 0,
+     "l": 2,
+     "gf": 6,
+     "ga": 5,
+     "cs": 2,
+     "scored_in": 3,
+     "le3": 5,
+     "ge3": 2,
+     "win_streak": 1,
+     "unbeaten": 1,
+     "winless": 0,
+     "venue": "home",
+     "vn": 5,
+     "vw": 3,
+     "vd": 1,
+     "vl": 1
+    },
+    "away": {
+     "n": 5,
+     "w": 5,
+     "d": 0,
+     "l": 0,
+     "gf": 13,
+     "ga": 3,
+     "cs": 3,
+     "scored_in": 5,
+     "le3": 3,
+     "ge3": 4,
+     "win_streak": 5,
+     "unbeaten": 5,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 3,
+     "vd": 1,
+     "vl": 1
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Νίκη φιλοξενούμενου (2)"
+    ],
+    [
+     "Απόδοση",
+     "1,83"
+    ],
+    [
+     "Δίκαιη",
+     "1,89 (53%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Aris Thessalonikis 9β. (3-0-2), AEK Athens FC 15β. (5-0-0) — συμφωνεί."
+    ]
+   ],
+   "slug": "2026-12-20-aris-thessalonikis-aek-athens-fc-2"
+  },
+  {
+   "id": "f37ef929ad0b",
+   "category": "board_points",
+   "label": "Σημεία – Top 5",
+   "date": "2026-12-20",
+   "ko": "17:45",
+   "league": "NED",
+   "league_name": "Eredivisie",
+   "home": "GO Ahead Eagles",
+   "away": "Ajax",
+   "sel": "Νίκη φιλοξενούμενου (2)",
+   "sel_code": "2",
+   "price": 1.57,
+   "p_model": 0.615,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): GO Ahead Eagles 6β. (2-0-3), Ajax 11β. (3-2-0) — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "points",
+   "rank": 4,
+   "fair_odds": 1.63,
+   "fair_p": 0.6147,
+   "edge": -0.0349,
+   "label_key": "none",
+   "label_text": "Όχι value",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": true,
+   "badges": [],
+   "why": "Η Ajax ταξιδεύει στην έδρα της GO Ahead Eagles για τη Eredivisie με τον ρόλο του φαβορί. Η Ajax έχει να χάσει 12 αγώνες, ενώ η GO Ahead Eagles έχει δύο νίκες και τρεις ήττες στα πέντε τελευταία. Εκτός έδρας η Ajax δεν έχει χάσει στα πέντε τελευταία ματς. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 61%, δηλαδή δίκαιη απόδοση 1,63. Απουσίες: GO Ahead Eagles: P. Saathof, D. James αμφίβολος, R. Margaret αμφίβολος, M. Meulensteen αμφίβολος · Ajax: D. Blind, K. Dolberg, O. Edvardsen, J. Mokio και άλλοι 2. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,65 γκολ. Χωρίς εγγύηση: περίπου 39 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 2,
+     "d": 0,
+     "l": 3,
+     "gf": 4,
+     "ga": 10,
+     "cs": 1,
+     "scored_in": 2,
+     "le3": 3,
+     "ge3": 3,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 1,
+     "venue": "home",
+     "vn": 5,
+     "vw": 2,
+     "vd": 2,
+     "vl": 1
+    },
+    "away": {
+     "n": 5,
+     "w": 3,
+     "d": 2,
+     "l": 0,
+     "gf": 12,
+     "ga": 4,
+     "cs": 2,
+     "scored_in": 5,
+     "le3": 3,
+     "ge3": 4,
+     "win_streak": 2,
+     "unbeaten": 12,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 3,
+     "vd": 2,
+     "vl": 0
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Νίκη φιλοξενούμενου (2)"
+    ],
+    [
+     "Απόδοση",
+     "1,57"
+    ],
+    [
+     "Δίκαιη",
+     "1,63 (61%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "GO Ahead Eagles 6β. (2-0-3), Ajax 11β. (3-2-0) — συμφωνεί."
+    ]
+   ],
+   "slug": "2026-12-20-go-ahead-eagles-ajax-2"
+  },
+  {
+   "id": "e340cdfe8b47",
+   "category": "board_points",
+   "label": "Σημεία – Top 5",
+   "date": "2026-12-20",
+   "ko": "19:30",
+   "league": "ESP",
+   "league_name": "La Liga",
+   "home": "Alaves",
+   "away": "Elche",
+   "sel": "Νίκη γηπεδούχου (1)",
+   "sel_code": "1",
+   "price": 1.79,
+   "p_model": 0.539,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Alaves 9β. (2-3-0), Elche 2β. (0-2-3) — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "points",
+   "rank": 5,
+   "fair_odds": 1.86,
+   "fair_p": 0.5389,
+   "edge": -0.0353,
+   "label_key": "none",
+   "label_text": "Όχι value",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": true,
+   "badges": [],
+   "why": "Στην έδρα της η Alaves θέλει να επιβάλει τον ρυθμό της απέναντι στην Elche. Η Alaves έχει να χάσει 5 αγώνες, ενώ η Elche ψάχνει νίκη εδώ και 6 αγώνες. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 54%, δηλαδή δίκαιη απόδοση 1,86. Απουσίες: Alaves: F. Garces, A. Guevara, H. Novoa, M. Rodriguez και άλλοι 2 · Elche: F. Buonanotte (τιμωρία), T. Lemar, F. Redondo Solari (τιμωρία), Y. Santiago. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,92 γκολ. Χωρίς εγγύηση: περίπου 46 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 2,
+     "d": 3,
+     "l": 0,
+     "gf": 10,
+     "ga": 7,
+     "cs": 1,
+     "scored_in": 4,
+     "le3": 2,
+     "ge3": 4,
+     "win_streak": 0,
+     "unbeaten": 5,
+     "winless": 2,
+     "venue": "home",
+     "vn": 5,
+     "vw": 1,
+     "vd": 2,
+     "vl": 2
+    },
+    "away": {
+     "n": 5,
+     "w": 0,
+     "d": 2,
+     "l": 3,
+     "gf": 3,
+     "ga": 8,
+     "cs": 1,
+     "scored_in": 2,
+     "le3": 4,
+     "ge3": 1,
+     "win_streak": 0,
+     "unbeaten": 1,
+     "winless": 6,
+     "venue": "away",
+     "vn": 5,
+     "vw": 2,
+     "vd": 2,
+     "vl": 1
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Νίκη γηπεδούχου (1)"
+    ],
+    [
+     "Απόδοση",
+     "1,79"
+    ],
+    [
+     "Δίκαιη",
+     "1,86 (54%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Alaves 9β. (2-3-0), Elche 2β. (0-2-3) — συμφωνεί."
+    ]
+   ],
+   "slug": "2026-12-20-alaves-elche-1"
+  },
+  {
+   "id": "a0f6112aeb9d",
+   "category": "board_goals",
+   "label": "Γκολ – Top 5",
+   "date": "2026-12-20",
+   "ko": "15:00",
+   "league": "ESP2",
+   "league_name": "Segunda División",
+   "home": "Albacete",
+   "away": "Mallorca",
+   "sel": "Δεν σκοράρουν και οι δύο (NG)",
+   "sel_code": "NG",
+   "price": 1.98,
+   "p_model": 0.501,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Albacete NG σε 4/5, Mallorca σε 5/5 — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "goals",
+   "rank": 1,
+   "fair_odds": 2.0,
+   "fair_p": 0.5011,
+   "edge": -0.0079,
+   "label_key": "none",
+   "label_text": "Όχι value",
+   "stake_units": null,
+   "estimated": true,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": true,
+   "badges": [],
+   "why": "Η Albacete κράτησε ανέπαφη την εστία της σε 3 από τα πέντε τελευταία, η Mallorca σε 4. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει (η δίκαιη τιμή εδώ είναι εκτίμηση), οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 50%, δηλαδή δίκαιη απόδοση 2,00. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,25 γκολ. Χωρίς εγγύηση: περίπου 50 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 2,
+     "d": 2,
+     "l": 1,
+     "gf": 8,
+     "ga": 4,
+     "cs": 3,
+     "scored_in": 3,
+     "le3": 3,
+     "ge3": 2,
+     "win_streak": 0,
+     "unbeaten": 3,
+     "winless": 2,
+     "venue": "home",
+     "vn": 5,
+     "vw": 4,
+     "vd": 0,
+     "vl": 1
+    },
+    "away": {
+     "n": 5,
+     "w": 2,
+     "d": 2,
+     "l": 1,
+     "gf": 2,
+     "ga": 1,
+     "cs": 4,
+     "scored_in": 2,
+     "le3": 5,
+     "ge3": 0,
+     "win_streak": 1,
+     "unbeaten": 1,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 1,
+     "vd": 3,
+     "vl": 1
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Δεν σκοράρουν και οι δύο (NG)"
+    ],
+    [
+     "Απόδοση",
+     "1,98"
+    ],
+    [
+     "Δίκαιη",
+     "2,00 (50%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Albacete NG σε 4/5, Mallorca σε 5/5 — συμφωνεί."
+    ]
+   ],
+   "slug": "2026-12-20-albacete-mallorca-ng"
+  },
+  {
+   "id": "f799cda43b3a",
+   "category": "board_goals",
+   "label": "Γκολ – Top 5",
+   "date": "2026-12-20",
+   "ko": "19:30",
+   "league": "ESP2",
+   "league_name": "Segunda División",
+   "home": "Sporting Gijon",
+   "away": "Leganes",
+   "sel": "Δεν σκοράρουν και οι δύο (NG)",
+   "sel_code": "NG",
+   "price": 1.9,
+   "p_model": 0.521,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Sporting Gijon NG σε 4/5, Leganes σε 2/5 — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "goals",
+   "rank": 2,
+   "fair_odds": 1.92,
+   "fair_p": 0.5211,
+   "edge": -0.01,
+   "label_key": "none",
+   "label_text": "Όχι value",
+   "stake_units": null,
+   "estimated": true,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": true,
+   "badges": [],
+   "why": "Η Sporting Gijon κράτησε ανέπαφη την εστία της σε 2 από τα πέντε τελευταία, η Leganes σε 1. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει (η δίκαιη τιμή εδώ είναι εκτίμηση), οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 52%, δηλαδή δίκαιη απόδοση 1,92. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,07 γκολ. Χωρίς εγγύηση: περίπου 48 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 0,
+     "d": 3,
+     "l": 2,
+     "gf": 2,
+     "ga": 5,
+     "cs": 2,
+     "scored_in": 1,
+     "le3": 4,
+     "ge3": 1,
+     "win_streak": 0,
+     "unbeaten": 2,
+     "winless": 6,
+     "venue": "home",
+     "vn": 5,
+     "vw": 2,
+     "vd": 1,
+     "vl": 2
+    },
+    "away": {
+     "n": 5,
+     "w": 2,
+     "d": 2,
+     "l": 1,
+     "gf": 9,
+     "ga": 7,
+     "cs": 1,
+     "scored_in": 3,
+     "le3": 2,
+     "ge3": 3,
+     "win_streak": 0,
+     "unbeaten": 1,
+     "winless": 3,
+     "venue": "away",
+     "vn": 5,
+     "vw": 1,
+     "vd": 0,
+     "vl": 4
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Δεν σκοράρουν και οι δύο (NG)"
+    ],
+    [
+     "Απόδοση",
+     "1,90"
+    ],
+    [
+     "Δίκαιη",
+     "1,92 (52%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Sporting Gijon NG σε 4/5, Leganes σε 2/5 — συμφωνεί."
+    ]
+   ],
+   "slug": "2026-12-20-sporting-gijon-leganes-ng"
+  },
+  {
+   "id": "64102dba0b08",
+   "category": "board_goals",
+   "label": "Γκολ – Top 5",
+   "date": "2026-12-20",
+   "ko": "17:00",
+   "league": "GR1",
+   "league_name": "Super League Ελλάδας",
+   "home": "Olympiakos Piraeus",
+   "away": "Panetolikos",
+   "sel": "Under 3.5 γκολ",
+   "sel_code": "U3.5",
+   "price": 1.67,
+   "p_model": 0.592,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Olympiakos Piraeus Under 3.5 σε 3/5, Panetolikos σε 5/5 — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "goals",
+   "rank": 3,
+   "fair_odds": 1.69,
+   "fair_p": 0.5918,
+   "edge": -0.0116,
+   "label_key": "none",
+   "label_text": "Όχι value",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": true,
+   "badges": [],
+   "why": "Ματς που μάλλον θα παιχτεί «κλειστό»: σε 8 από τα τελευταία 10 παιχνίδια τους τα γκολ δεν ξεπέρασαν τα τρία. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 59%, δηλαδή δίκαιη απόδοση 1,69. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,89 γκολ. Χωρίς εγγύηση: περίπου 41 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 4,
+     "d": 1,
+     "l": 0,
+     "gf": 14,
+     "ga": 6,
+     "cs": 1,
+     "scored_in": 5,
+     "le3": 3,
+     "ge3": 3,
+     "win_streak": 3,
+     "unbeaten": 9,
+     "winless": 0,
+     "venue": "home",
+     "vn": 5,
+     "vw": 3,
+     "vd": 1,
+     "vl": 1
+    },
+    "away": {
+     "n": 5,
+     "w": 2,
+     "d": 0,
+     "l": 3,
+     "gf": 4,
+     "ga": 9,
+     "cs": 1,
+     "scored_in": 3,
+     "le3": 5,
+     "ge3": 4,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 1,
+     "venue": "away",
+     "vn": 5,
+     "vw": 0,
+     "vd": 0,
+     "vl": 5
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Under 3.5 γκολ"
+    ],
+    [
+     "Απόδοση",
+     "1,67"
+    ],
+    [
+     "Δίκαιη",
+     "1,69 (59%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Olympiakos Piraeus Under 3.5 σε 3/5, Panetolikos σε 5/5 — συμφωνεί."
+    ]
+   ],
+   "slug": "2026-12-20-olympiakos-piraeus-panetolikos-u3-5"
+  },
+  {
+   "id": "af4fdf049a06",
+   "category": "board_goals",
+   "label": "Γκολ – Top 5",
+   "date": "2026-12-20",
+   "ko": "17:15",
+   "league": "ESP",
+   "league_name": "La Liga",
+   "home": "Celta Vigo",
+   "away": "Atletico Madrid",
+   "sel": "Under 2.5 γκολ",
+   "sel_code": "U2.5",
+   "price": 1.82,
+   "p_model": 0.544,
+   "form_status": "contradicts",
+   "form_line": "Φόρμα (τελ. 5): Celta Vigo Under 2.5 σε 2/5 (μ.ό. 2.6 γκολ), Atletico Madrid σε 0/5 (μ.ό. 5.2 γκολ) — αντίθετη.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "goals",
+   "rank": 4,
+   "fair_odds": 1.84,
+   "fair_p": 0.5441,
+   "edge": -0.007,
+   "label_key": "none",
+   "label_text": "Όχι value",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": true,
+   "badges": [],
+   "why": "Οι δύο ομάδες δεν βγάζουν πολλά γκολ: η Celta Vigo έχει 13 γκολ στα πέντε τελευταία της, η Atletico Madrid 26. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει, οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Προσοχή: η φόρμα των τελευταίων 5 δεν συμφωνεί. Η έγκυρη αγορά το τιμά στο 54%, δηλαδή δίκαιη απόδοση 1,84. Απουσίες: Celta Vigo: I. Aspas, S. Caceres, A. Febas (τιμωρία), B. Iglesias και άλλοι 1 · Atletico Madrid: J. Alvarez, A. Baena, M. Hjulmand, A. Lookman και άλλοι 1. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 3,59 γκολ. Χωρίς εγγύηση: περίπου 46 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 0,
+     "d": 2,
+     "l": 3,
+     "gf": 4,
+     "ga": 9,
+     "cs": 1,
+     "scored_in": 4,
+     "le3": 4,
+     "ge3": 3,
+     "win_streak": 0,
+     "unbeaten": 1,
+     "winless": 7,
+     "venue": "home",
+     "vn": 5,
+     "vw": 2,
+     "vd": 2,
+     "vl": 1
+    },
+    "away": {
+     "n": 5,
+     "w": 2,
+     "d": 1,
+     "l": 2,
+     "gf": 14,
+     "ga": 12,
+     "cs": 1,
+     "scored_in": 5,
+     "le3": 2,
+     "ge3": 5,
+     "win_streak": 0,
+     "unbeaten": 1,
+     "winless": 3,
+     "venue": "away",
+     "vn": 5,
+     "vw": 4,
+     "vd": 0,
+     "vl": 1
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Under 2.5 γκολ"
+    ],
+    [
+     "Απόδοση",
+     "1,82"
+    ],
+    [
+     "Δίκαιη",
+     "1,84 (54%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "δεν συμφωνεί · Celta Vigo Under 2.5 σε 2/5 (μ.ό. 2.6 γκολ), Atletico Madrid σε 0/5 (μ.ό. 5.2 γκολ) — αντίθετη."
+    ]
+   ],
+   "slug": "2026-12-20-celta-vigo-atletico-madrid-u2-5"
+  },
+  {
+   "id": "7da4ed504744",
+   "category": "board_goals",
+   "label": "Γκολ – Top 5",
+   "date": "2026-12-20",
+   "ko": "19:30",
+   "league": "GR1",
+   "league_name": "Super League Ελλάδας",
+   "home": "Aris Thessalonikis",
+   "away": "AEK Athens FC",
+   "sel": "Δεν σκοράρουν και οι δύο (NG)",
+   "sel_code": "NG",
+   "price": 1.86,
+   "p_model": 0.528,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Aris Thessalonikis NG σε 4/5, AEK Athens FC σε 3/5 — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "goals",
+   "rank": 5,
+   "fair_odds": 1.89,
+   "fair_p": 0.5284,
+   "edge": -0.0172,
+   "label_key": "none",
+   "label_text": "Όχι value",
+   "stake_units": null,
+   "estimated": true,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": true,
+   "badges": [],
+   "why": "Η Aris Thessalonikis κράτησε ανέπαφη την εστία της σε 2 από τα πέντε τελευταία, η AEK Athens FC σε 3. Η απόδοση είναι λίγο κάτω απ' ό,τι αξίζει (η δίκαιη τιμή εδώ είναι εκτίμηση), οπότε δεν είναι value· τη δείχνουμε για να κρίνεις μόνος σου. Η φόρμα των τελευταίων 5 συμφωνεί. Η έγκυρη αγορά το τιμά στο 53%, δηλαδή δίκαιη απόδοση 1,89. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,90 γκολ. Χωρίς εγγύηση: περίπου 47 στις 100 φορές αυτό χάνει — παίζουμε μόνο ό,τι αντέχουμε.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 3,
+     "d": 0,
+     "l": 2,
+     "gf": 6,
+     "ga": 5,
+     "cs": 2,
+     "scored_in": 3,
+     "le3": 5,
+     "ge3": 2,
+     "win_streak": 1,
+     "unbeaten": 1,
+     "winless": 0,
+     "venue": "home",
+     "vn": 5,
+     "vw": 3,
+     "vd": 1,
+     "vl": 1
+    },
+    "away": {
+     "n": 5,
+     "w": 5,
+     "d": 0,
+     "l": 0,
+     "gf": 13,
+     "ga": 3,
+     "cs": 3,
+     "scored_in": 5,
+     "le3": 3,
+     "ge3": 4,
+     "win_streak": 5,
+     "unbeaten": 5,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 3,
+     "vd": 1,
+     "vl": 1
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Δεν σκοράρουν και οι δύο (NG)"
+    ],
+    [
+     "Απόδοση",
+     "1,86"
+    ],
+    [
+     "Δίκαιη",
+     "1,89 (53%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Aris Thessalonikis NG σε 4/5, AEK Athens FC σε 3/5 — συμφωνεί."
+    ]
+   ],
+   "slug": "2026-12-20-aris-thessalonikis-aek-athens-fc-ng"
+  },
+  {
+   "id": "a076e73df6fc",
+   "category": "fun2",
+   "label": "Fun 2 (στατιστικό μοτίβο)",
+   "date": "2026-12-20",
+   "ko": "15:30",
+   "league": "NED",
+   "league_name": "Eredivisie",
+   "home": "Feyenoord",
+   "away": "FC Twente",
+   "sel": "Διπλή ευκαιρία X2",
+   "sel_code": "X2",
+   "price": 1.71,
+   "p_model": 0.6,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Feyenoord 1β. (0-1-4), FC Twente 10β. (3-1-1) — συμφωνεί.",
+   "pattern": {
+    "text": "FC Twente εκτός έδρας, Διπλή ευκαιρία X2 (λίγκα 57%)",
+    "sample": 59,
+    "hits": 42,
+    "hit_rate": 0.7119,
+    "league_rate": 0.5689,
+    "roi": 0.0206,
+    "roi_n": 128
+   },
+   "model_agrees": true,
+   "sharp": "contrarian",
+   "sharp_fair_p": 0.539,
+   "sharp_fair_odds": 1.86,
+   "sharp_explain": "Η έγκυρη αγορά εκτιμά την πιθανότητα στο 54%. Αυτό αντιστοιχεί σε δίκαιη απόδοση 1.86 — το όριο ισορροπίας, όπου μακροπρόθεσμα ούτε κερδίζεις ούτε χάνεις. Η απόδοση που μας δίνεται είναι 1.71, χαμηλότερη από αυτό το όριο, γι' αυτό δεν το προτείνουμε.",
+   "not_recommended": true,
+   "slug": "2026-12-20-feyenoord-fc-twente",
+   "section": "points",
+   "legacy": true
+  },
+  {
+   "id": "71b1c1f32cf1",
+   "category": "fun2",
+   "label": "Fun 2 (στατιστικό μοτίβο)",
+   "date": "2026-12-20",
+   "ko": "21:00",
+   "league": "NED",
+   "league_name": "Eredivisie",
+   "home": "PSV Eindhoven",
+   "away": "PEC Zwolle",
+   "sel": "Και οι δύο σκοράρουν (GG)",
+   "sel_code": "GG",
+   "price": 1.7,
+   "p_model": 0.575,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): PSV Eindhoven GG σε 4/5, PEC Zwolle σε 3/5 — συμφωνεί.",
+   "pattern": {
+    "text": "PSV Eindhoven (εντός+εκτός), GG (λίγκα 60%)",
+    "sample": 80,
+    "hits": 59,
+    "hit_rate": 0.7375,
+    "league_rate": 0.5953,
+    "roi": 0.0284,
+    "roi_n": 88
+   },
+   "model_agrees": true,
+   "sharp": "n/a",
+   "slug": "2026-12-20-psv-eindhoven-pec-zwolle",
+   "section": "goals",
+   "legacy": true
+  },
+  {
+   "id": "03caeb262599",
+   "category": "fun2",
+   "label": "Fun 2 (στατιστικό μοτίβο)",
+   "date": "2026-12-20",
+   "ko": "17:15",
+   "league": "ESP",
+   "league_name": "La Liga",
+   "home": "Celta Vigo",
+   "away": "Atlético Madrid",
+   "sel": "Και οι δύο σκοράρουν (GG)",
+   "sel_code": "GG",
+   "price": 1.79,
+   "p_model": 0.549,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Celta Vigo GG σε 4/5, Atlético Madrid σε 4/5 — συμφωνεί.",
+   "pattern": {
+    "text": "στη La Liga, GG στα τελευταία 40 ματς της λίγκας",
+    "sample": 40,
+    "hits": 27,
+    "hit_rate": 0.675,
+    "league_rate": null,
+    "roi": 0.0284,
+    "roi_n": 88
+   },
+   "model_agrees": true,
+   "sharp": "n/a",
+   "slug": "2026-12-20-celta-vigo-atl-tico-madrid",
+   "section": "goals",
+   "legacy": true
+  },
+  {
+   "id": "cdb1533aca36",
+   "category": "fun2",
+   "label": "Fun 2 (στατιστικό μοτίβο)",
+   "date": "2026-12-20",
+   "ko": "16:00",
+   "league": "ITA2",
+   "league_name": "Serie B",
+   "home": "Catanzaro",
+   "away": "Arezzo",
+   "sel": "Και οι δύο σκοράρουν (GG)",
+   "sel_code": "GG",
+   "price": 1.82,
+   "p_model": 0.537,
+   "form_status": "neutral",
+   "form_line": "Φόρμα (τελ. 5): Catanzaro GG σε 4/5, Arezzo σε 1/5.",
+   "pattern": {
+    "text": "Catanzaro (εντός+εκτός), GG (λίγκα 55%)",
+    "sample": 80,
+    "hits": 54,
+    "hit_rate": 0.675,
+    "league_rate": 0.5534,
+    "roi": 0.0284,
+    "roi_n": 88
+   },
+   "model_agrees": true,
+   "sharp": "n/a",
+   "slug": "2026-12-20-catanzaro-arezzo",
+   "section": "goals",
+   "legacy": true
+  },
+  {
+   "id": "27359fb2a75b",
+   "category": "fun2",
+   "label": "Fun 2 (στατιστικό μοτίβο)",
+   "date": "2026-12-20",
+   "ko": "19:30",
+   "league": "ESP",
+   "league_name": "La Liga",
+   "home": "Deportivo Alavés",
+   "away": "Elche",
+   "sel": "Και οι δύο σκοράρουν (GG)",
+   "sel_code": "GG",
+   "price": 1.74,
+   "p_model": 0.533,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Deportivo Alavés GG σε 4/5, Elche σε 2/5 — συμφωνεί.",
+   "pattern": {
+    "text": "στη La Liga, GG στα τελευταία 40 ματς της λίγκας",
+    "sample": 40,
+    "hits": 27,
+    "hit_rate": 0.675,
+    "league_rate": null,
+    "roi": 0.0284,
+    "roi_n": 88
+   },
+   "model_agrees": false,
+   "sharp": "n/a",
+   "slug": "2026-12-20-deportivo-alav-s-elche",
+   "section": "goals",
+   "legacy": true
+  },
+  {
+   "id": "9aff853681af",
+   "category": "value",
+   "label": "Value",
+   "date": "2026-12-20",
+   "ko": "17:00",
+   "league": "GR1",
+   "league_name": "Super League Ελλάδας",
+   "home": "Olympiakos Piraeus",
+   "away": "Panetolikos Agrinio",
+   "sel": "Under 2.5 γκολ",
+   "sel_code": "U2.5",
+   "price": 2.63,
+   "p_model": 0.468,
+   "form_status": "contradicts",
+   "form_line": "Φόρμα (τελ. 5): Olympiakos Piraeus Under 2.5 σε 2/5 (μ.ό. 4.0 γκολ), Panetolikos Agrinio σε 1/5 (μ.ό. 2.6 γκολ) — αντίθετη.",
+   "pattern": null,
+   "model_agrees": null,
+   "sharp": "n/a",
+   "slug": "2026-12-20-olympiakos-piraeus-panetolikos-agrinio",
+   "section": "goals",
+   "also_fun": true,
+   "legacy": true
+  },
+  {
+   "id": "1663dcbea310",
+   "category": "fun2",
+   "label": "Fun 2 (στατιστικό μοτίβο)",
+   "date": "2026-12-20",
+   "ko": "19:30",
+   "league": "ESP",
+   "league_name": "La Liga",
+   "home": "Getafe",
+   "away": "Levante UD",
+   "sel": "Και οι δύο σκοράρουν (GG)",
+   "sel_code": "GG",
+   "price": 1.88,
+   "p_model": 0.448,
+   "form_status": "neutral",
+   "form_line": "Φόρμα (τελ. 5): Getafe GG σε 0/5, Levante UD σε 4/5.",
+   "pattern": {
+    "text": "στη La Liga, GG στα τελευταία 40 ματς της λίγκας",
+    "sample": 40,
+    "hits": 27,
+    "hit_rate": 0.675,
+    "league_rate": null,
+    "roi": 0.0284,
+    "roi_n": 88
+   },
+   "model_agrees": false,
+   "sharp": "n/a",
+   "slug": "2026-12-20-getafe-levante-ud",
+   "section": "goals",
+   "legacy": true
+  }
+ ],
+ "generator": "llm",
+ "model": "cloudflare:@cf/qwen/qwen3.8-27b",
+ "board_intro": "Δεν υπάρχει σήμερα καθαρό value· οι κορυφαίες επιλογές πληρώνουν μόνο λίγο παραπάνω απ' ό,τι αξίζουν. Ξεχωρίζουν: Catanzaro – Arezzo (Δεν σκοράρουν και οι δύο (NG), Μικρή αξία) · Rayo Vallecano – Malaga (Νίκη γηπεδούχου (1), Μικρή αξία).",
+ "facts": {
+  "b8324375bb7b": [
+   [
+    "Επιλογή",
+    "Δεν σκοράρουν και οι δύο (NG)"
+   ],
+   [
+    "Απόδοση",
+    "1,94"
+   ],
+   [
+    "Δίκαιη",
+    "1,92 (52%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "ουδέτερη · Catanzaro NG σε 1/5, Arezzo σε 4/5."
+   ]
+  ],
+  "479e9f620459": [
+   [
+    "Επιλογή",
+    "Νίκη γηπεδούχου (1)"
+   ],
+   [
+    "Απόδοση",
+    "1,55"
+   ],
+   [
+    "Δίκαιη",
+    "1,55 (65%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Rayo Vallecano 6β. (2-0-3), Malaga 0β. (0-0-5) — συμφωνεί."
+   ]
+  ],
+  "2fe17cebe3fa": [
+   [
+    "Επιλογή",
+    "Νίκη γηπεδούχου (1)"
+   ],
+   [
+    "Απόδοση",
+    "1,62"
+   ],
+   [
+    "Δίκαιη",
+    "1,65 (60%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "FC Andorra 9β. (3-0-2), Cadiz 5β. (1-2-2) — συμφωνεί."
+   ]
+  ],
+  "5ea986735cc5": [
+   [
+    "Επιλογή",
+    "Νίκη γηπεδούχου (1)"
+   ],
+   [
+    "Απόδοση",
+    "2,15"
+   ],
+   [
+    "Δίκαιη",
+    "2,21 (45%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "δεν συμφωνεί · Fiorentina 4β. (1-1-3), Bologna 8β. (2-2-1) — αντίθετη."
+   ],
+   [
+    "Απουσίες",
+    "Fiorentina: MUSCOLARE, Viery, Valdepenas, Dovbyk · Bologna: Bernardeschi, Dovbyk"
+   ]
+  ],
+  "9cabfe91740a": [
+   [
+    "Επιλογή",
+    "Νίκη φιλοξενούμενου (2)"
+   ],
+   [
+    "Απόδοση",
+    "1,83"
+   ],
+   [
+    "Δίκαιη",
+    "1,89 (53%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Aris Thessalonikis 9β. (3-0-2), AEK Athens FC 15β. (5-0-0) — συμφωνεί."
+   ]
+  ],
+  "f37ef929ad0b": [
+   [
+    "Επιλογή",
+    "Νίκη φιλοξενούμενου (2)"
+   ],
+   [
+    "Απόδοση",
+    "1,57"
+   ],
+   [
+    "Δίκαιη",
+    "1,63 (61%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "GO Ahead Eagles 6β. (2-0-3), Ajax 11β. (3-2-0) — συμφωνεί."
+   ]
+  ],
+  "e340cdfe8b47": [
+   [
+    "Επιλογή",
+    "Νίκη γηπεδούχου (1)"
+   ],
+   [
+    "Απόδοση",
+    "1,79"
+   ],
+   [
+    "Δίκαιη",
+    "1,86 (54%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Alaves 9β. (2-3-0), Elche 2β. (0-2-3) — συμφωνεί."
+   ]
+  ],
+  "a0f6112aeb9d": [
+   [
+    "Επιλογή",
+    "Δεν σκοράρουν και οι δύο (NG)"
+   ],
+   [
+    "Απόδοση",
+    "1,98"
+   ],
+   [
+    "Δίκαιη",
+    "2,00 (50%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Albacete NG σε 4/5, Mallorca σε 5/5 — συμφωνεί."
+   ]
+  ],
+  "f799cda43b3a": [
+   [
+    "Επιλογή",
+    "Δεν σκοράρουν και οι δύο (NG)"
+   ],
+   [
+    "Απόδοση",
+    "1,90"
+   ],
+   [
+    "Δίκαιη",
+    "1,92 (52%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Sporting Gijon NG σε 4/5, Leganes σε 2/5 — συμφωνεί."
+   ]
+  ],
+  "64102dba0b08": [
+   [
+    "Επιλογή",
+    "Under 3.5 γκολ"
+   ],
+   [
+    "Απόδοση",
+    "1,67"
+   ],
+   [
+    "Δίκαιη",
+    "1,69 (59%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Olympiakos Piraeus Under 3.5 σε 3/5, Panetolikos σε 5/5 — συμφωνεί."
+   ]
+  ],
+  "af4fdf049a06": [
+   [
+    "Επιλογή",
+    "Under 2.5 γκολ"
+   ],
+   [
+    "Απόδοση",
+    "1,82"
+   ],
+   [
+    "Δίκαιη",
+    "1,84 (54%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "δεν συμφωνεί · Celta Vigo Under 2.5 σε 2/5 (μ.ό. 2.6 γκολ), Atletico Madrid σε 0/5 (μ.ό. 5.2 γκολ) — αντίθετη."
+   ]
+  ],
+  "7da4ed504744": [
+   [
+    "Επιλογή",
+    "Δεν σκοράρουν και οι δύο (NG)"
+   ],
+   [
+    "Απόδοση",
+    "1,86"
+   ],
+   [
+    "Δίκαιη",
+    "1,89 (53%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Aris Thessalonikis NG σε 4/5, AEK Athens FC σε 3/5 — συμφωνεί."
+   ]
+  ]
+ }
+}
