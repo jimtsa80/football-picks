@@ -8,6 +8,7 @@ clarity, Greek decimal commas, and small UX cleanups.
 
 from __future__ import annotations
 
+import math
 import re
 import sys
 from pathlib import Path
@@ -56,7 +57,10 @@ def should_skip_text_parent(tag) -> bool:
     name = getattr(tag, "name", None)
     if name in {"script", "style", "svg", "code", "pre", "noscript"}:
         return True
-    # Keep datetime / machine attrs out via text-only walk
+    # Skip all SVG descendants (text/title/etc.) — chart rebuild owns those labels
+    for parent in getattr(tag, "parents", []):
+        if getattr(parent, "name", None) == "svg":
+            return True
     return False
 
 
@@ -284,6 +288,312 @@ def dedupe_match_title(soup: BeautifulSoup, path: Path) -> None:
                 h3.decompose()
 
 
+def _fmt_greek_units(value: float, digits: int = 2) -> str:
+    """Format a number for visible Greek labels (comma decimal, keep sign)."""
+    sign = "+" if value > 0 else ("−" if value < 0 else "")
+    body = f"{abs(value):.{digits}f}".replace(".", ",")
+    return f"{sign}{body}"
+
+
+def _fmt_axis_tick(value: float) -> str:
+    """Compact y-axis tick: whole numbers without ,00; Greek minus."""
+    if abs(value) < 1e-9:
+        return "0"
+    if abs(value - round(value)) < 1e-9:
+        n = int(round(value))
+        if n > 0:
+            return f"+{n}"
+        return f"−{abs(n)}"
+    return _fmt_greek_units(value, 1)
+
+
+def _nice_ticks(lo: float, hi: float, target: int = 6) -> list[float]:
+    """Nice inclusive ticks covering [lo, hi], preferring little empty overshoot."""
+    if hi < lo:
+        lo, hi = hi, lo
+    if abs(hi - lo) < 1e-9:
+        lo, hi = lo - 1.0, hi + 1.0
+    span = hi - lo
+    raw_step = span / max(target - 1, 1)
+    exp = math.floor(math.log10(raw_step)) if raw_step > 0 else 0
+
+    best: tuple[float, float, float] | None = None
+    best_score = None
+    for exp_adj in (-1, 0, 1):
+        base = 10 ** (exp + exp_adj)
+        for mult in (1.0, 2.0, 2.5, 5.0, 10.0):
+            step = mult * base
+            if step <= 0:
+                continue
+            tick_lo = math.floor(lo / step) * step
+            tick_hi = math.ceil(hi / step) * step
+            n = int(round((tick_hi - tick_lo) / step)) + 1
+            if n < 4 or n > 14:
+                continue
+            # Must include 0 when data crosses it
+            if lo <= 0 <= hi:
+                # snap so 0 is on a tick
+                if abs((0 - tick_lo) / step - round((0 - tick_lo) / step)) > 1e-9:
+                    continue
+            overshoot = (tick_hi - tick_lo) - span
+            # Prefer low overshoot over hitting target tick count exactly
+            score = (overshoot / span) * 10 + abs(n - target) * 0.35
+            if best_score is None or score < best_score:
+                best_score = score
+                best = (tick_lo, tick_hi, step)
+
+    if best is None:
+        step = raw_step or 1.0
+        tick_lo, tick_hi = lo, hi
+    else:
+        tick_lo, tick_hi, step = best
+
+    ticks: list[float] = []
+    x = tick_lo
+    while x <= tick_hi + step * 0.5:
+        ticks.append(round(x, 10))
+        x += step
+    if ticks and ticks[0] <= 0.0 <= ticks[-1] and all(abs(t) > 1e-9 for t in ticks):
+        ticks.append(0.0)
+        ticks = sorted(set(round(t, 10) for t in ticks))
+    return ticks
+
+
+def _extract_chart_points(svg) -> list[tuple[str, float]]:
+    """Read (date_label, cumulative_units) from published chart circle titles."""
+    points: list[tuple[str, float]] = []
+    title_re = re.compile(
+        r"(?P<label>\d{1,2}/\d{1,2})\s*:\s*(?P<sign>[+\-−])?(?P<num>\d+(?:[.,]\d+)?)"
+    )
+    for circ in svg.find_all("circle"):
+        title = circ.find("title")
+        if not title:
+            continue
+        m = title_re.search(title.get_text(" ", strip=True))
+        if not m:
+            continue
+        num = float(m.group("num").replace(",", "."))
+        sign = m.group("sign") or ""
+        if sign in {"-", "−"}:
+            num = -num
+        points.append((m.group("label"), num))
+    return points
+
+
+def _pick_x_labels(
+    labels: list[str], xs: list[float], min_gap: float
+) -> list[tuple[float, str]]:
+    """Choose non-overlapping x-axis labels; always keep first and last."""
+    if not labels:
+        return []
+    n = len(labels)
+    chosen: list[tuple[float, str]] = [(xs[0], labels[0])]
+    last_x = xs[0]
+    # Prefer roughly evenly spaced intermediates
+    for i in range(1, n - 1):
+        if xs[i] - last_x >= min_gap and (xs[-1] - xs[i]) >= min_gap:
+            chosen.append((xs[i], labels[i]))
+            last_x = xs[i]
+    if n > 1:
+        if xs[-1] - last_x < min_gap and len(chosen) > 1:
+            # Drop previous intermediate if it collides with the final date
+            chosen.pop()
+        chosen.append((xs[-1], labels[-1]))
+    return chosen
+
+
+def build_profit_chart_svg(points: list[tuple[str, float]], soup: BeautifulSoup):
+    """Build a clearer cumulative P/L SVG from (date, units) points."""
+    if not points:
+        return None
+
+    # Geometry — taller aspect than published 520×260 so ~390px width stays readable
+    W, H = 640, 420
+    pad_l, pad_r, pad_t, pad_b = 54, 52, 30, 46
+    plot_w = W - pad_l - pad_r
+    plot_h = H - pad_t - pad_b
+
+    values = [0.0] + [v for _, v in points]
+    data_lo = min(values)
+    data_hi = max(values)
+    pad = max(0.35, (data_hi - data_lo) * 0.03)
+    y_lo = min(0.0, data_lo) - pad
+    y_hi = max(0.0, data_hi) + pad
+    # Prefer ticks that hug the data (less empty ± margin)
+    ticks = _nice_ticks(y_lo, y_hi, target=10)
+    y_lo = ticks[0]
+    y_hi = ticks[-1]
+    y_span = y_hi - y_lo or 1.0
+
+    def x_at(i: int, n: int) -> float:
+        if n <= 1:
+            return pad_l + plot_w
+        return pad_l + plot_w * (i / (n - 1))
+
+    def y_at(v: float) -> float:
+        return pad_t + plot_h * (1.0 - (v - y_lo) / y_span)
+
+    n = len(points) + 1  # include origin
+    coords: list[tuple[float, float, float, str | None]] = []
+    coords.append((x_at(0, n), y_at(0.0), 0.0, None))
+    for i, (label, val) in enumerate(points, start=1):
+        coords.append((x_at(i, n), y_at(val), val, label))
+
+    svg = soup.new_tag("svg")
+    svg["viewBox"] = f"0 0 {W} {H}"
+    svg["role"] = "img"
+    svg["aria-label"] = "Κέρδος ή ζημιά σε μονάδες, αθροιστικά ανά ημέρα"
+    svg["style"] = "color:var(--fg);width:100%;height:auto;display:block;max-width:none"
+
+    # Soft band: above zero tint / below zero tint
+    zero_y = y_at(0.0)
+    pos_band = soup.new_tag("rect")
+    pos_band["x"] = str(pad_l)
+    pos_band["y"] = str(pad_t)
+    pos_band["width"] = str(plot_w)
+    pos_band["height"] = str(max(0.0, zero_y - pad_t))
+    pos_band["fill"] = "var(--ok)"
+    pos_band["fill-opacity"] = "0.05"
+    svg.append(pos_band)
+    neg_band = soup.new_tag("rect")
+    neg_band["x"] = str(pad_l)
+    neg_band["y"] = str(zero_y)
+    neg_band["width"] = str(plot_w)
+    neg_band["height"] = str(max(0.0, pad_t + plot_h - zero_y))
+    neg_band["fill"] = "var(--bad)"
+    neg_band["fill-opacity"] = "0.05"
+    svg.append(neg_band)
+
+    # Grid + y labels (grid on every tick; labels only on majors to avoid clutter)
+    for idx, t in enumerate(ticks):
+        yy = round(y_at(t), 1)
+        is_zero = abs(t) < 1e-9
+        is_end = idx == 0 or idx == len(ticks) - 1
+        is_major = is_zero or is_end or abs(t % 5) < 1e-9
+        line = soup.new_tag("line")
+        line["x1"] = str(pad_l)
+        line["x2"] = str(pad_l + plot_w)
+        line["y1"] = str(yy)
+        line["y2"] = str(yy)
+        if is_zero:
+            line["stroke"] = "currentColor"
+            line["stroke-opacity"] = "0.72"
+            line["stroke-width"] = "2.2"
+        else:
+            line["stroke"] = "currentColor"
+            line["stroke-opacity"] = "0.14" if not is_major else "0.18"
+            line["stroke-width"] = "1"
+            line["stroke-dasharray"] = "4 5"
+        svg.append(line)
+        if not is_major:
+            continue
+        lab = soup.new_tag("text")
+        lab["x"] = str(pad_l - 10)
+        lab["y"] = str(yy + 5)
+        lab["text-anchor"] = "end"
+        # font-size controlled in CSS (px) so mobile stays readable when SVG scales
+        lab["class"] = "rec-chart-axis"
+        lab["font-weight"] = "700" if is_zero else "600"
+        lab["fill"] = "currentColor"
+        lab["fill-opacity"] = "0.92" if is_zero else "0.82"
+        lab.string = _fmt_axis_tick(t)
+        svg.append(lab)
+
+    # X labels — start marker + non-overlapping dates
+    date_labels = ["αρχή"] + [lab for lab, _ in points]
+    date_xs = [c[0] for c in coords]
+    # ~72 units ≈ readable gap at font-size 15
+    for xx, text in _pick_x_labels(date_labels, date_xs, min_gap=72):
+        lab = soup.new_tag("text")
+        lab["x"] = f"{xx:.1f}"
+        lab["y"] = str(H - 14)
+        lab["text-anchor"] = "middle"
+        lab["class"] = "rec-chart-axis"
+        lab["font-weight"] = "600"
+        lab["fill"] = "currentColor"
+        lab["fill-opacity"] = "0.82"
+        lab.string = text
+        svg.append(lab)
+
+    # Segments colored by direction
+    for i in range(1, len(coords)):
+        x1, y1, _, _ = coords[i - 1]
+        x2, y2, v2, _ = coords[i]
+        seg = soup.new_tag("line")
+        seg["x1"] = f"{x1:.1f}"
+        seg["y1"] = f"{y1:.1f}"
+        seg["x2"] = f"{x2:.1f}"
+        seg["y2"] = f"{y2:.1f}"
+        rising = v2 >= coords[i - 1][2]
+        seg["stroke"] = "var(--ok)" if rising else "var(--bad)"
+        seg["stroke-width"] = "4.5"
+        seg["stroke-linecap"] = "round"
+        seg["stroke-linejoin"] = "round"
+        svg.append(seg)
+
+    # Points
+    for i, (xx, yy, val, label) in enumerate(coords):
+        if i == 0:
+            continue
+        rising = val >= coords[i - 1][2]
+        circ = soup.new_tag("circle")
+        circ["cx"] = f"{xx:.1f}"
+        circ["cy"] = f"{yy:.1f}"
+        is_last = i == len(coords) - 1
+        circ["r"] = "7" if is_last else "5"
+        # Final marker: P/L sign; intermediates: segment direction
+        if is_last:
+            circ["fill"] = "var(--ok)" if val >= 0 else "var(--bad)"
+        else:
+            circ["fill"] = "var(--ok)" if rising else "var(--bad)"
+        circ["stroke"] = "var(--card)"
+        circ["stroke-width"] = "2.2"
+        title = soup.new_tag("title")
+        title.string = f"{label}: {_fmt_greek_units(val)} μονάδες"
+        circ.append(title)
+        svg.append(circ)
+
+    # End value callout — offset so it never sits on the line
+    last_x, last_y, last_v, _ = coords[-1]
+    end = soup.new_tag("text")
+    end["class"] = "rec-chart-end"
+    end["font-weight"] = "750"
+    end["fill"] = "var(--ok)" if last_v >= 0 else "var(--bad)"
+    label_txt = f"{_fmt_greek_units(last_v)} μον."
+    # Prefer above the point when there is room; else below; keep inside plot
+    above = last_y - pad_t > 32
+    end_y = (last_y - 18) if above else (last_y + 26)
+    # If near the right edge, anchor end and shift left of the point
+    if last_x > pad_l + plot_w * 0.72:
+        end["text-anchor"] = "end"
+        end["x"] = f"{last_x - 12:.1f}"
+    else:
+        end["text-anchor"] = "start"
+        end["x"] = f"{last_x + 12:.1f}"
+    end["y"] = f"{end_y:.1f}"
+    end.string = label_txt
+    svg.append(end)
+
+    return svg
+
+
+def polish_profit_chart(soup: BeautifulSoup) -> None:
+    """Rewrite the record-page P/L chart for readability (survives daily Publish)."""
+    wrap = soup.select_one("div.rec-chart")
+    if not wrap:
+        return
+    old = wrap.find("svg")
+    if not old:
+        return
+    points = _extract_chart_points(old)
+    if len(points) < 2:
+        return
+    new_svg = build_profit_chart_svg(points, soup)
+    if new_svg is None:
+        return
+    old.replace_with(new_svg)
+
+
 def polish_record_page(soup: BeautifulSoup) -> None:
     main = soup.find("main")
     if not main:
@@ -301,6 +611,8 @@ def polish_record_page(soup: BeautifulSoup) -> None:
             "Στο ρεκόρ μετράνε όλες οι δημοσιευμένες επιλογές — Σημεία, Γκολ, "
             "Κορυφαίες της ημέρας και Fun 2."
         )
+
+    polish_profit_chart(soup)
 
     # Rename category table label
     for b in main.select("table.rec-tab b"):
@@ -554,6 +866,44 @@ def polish_about(soup: BeautifulSoup, path: Path) -> None:
                     node.replace_with(node.replace("Το μοντέλο μας", "Η ανάλυση"))
 
 
+def ensure_chart_css(css_path: Path) -> bool:
+    """Keep .rec-chart CSS readable after Publish (idempotent replace)."""
+    if not css_path.exists():
+        return False
+    raw = css_path.read_text(encoding="utf-8")
+    block = (
+        ".rec-chart{background:var(--card);border:1px solid var(--line);"
+        "border-radius:var(--radius);padding:14px 12px 10px;"
+        "box-shadow:var(--card-shadow);margin:12px 0 16px}\n"
+        ".rec-chart svg{display:block;width:100%;max-width:none;height:auto;margin:0}\n"
+        ".rec-chart svg text.rec-chart-axis{font-size:13px}\n"
+        ".rec-chart svg text.rec-chart-end{font-size:15px;font-weight:750}\n"
+        "@media (min-width:700px){\n"
+        "  .rec-chart svg text.rec-chart-axis{font-size:14px}\n"
+        "  .rec-chart svg text.rec-chart-end{font-size:16px}\n"
+        "}\n"
+        "@media (max-width:560px){.rec-chart{padding:12px 6px 8px}}"
+    )
+    pattern = re.compile(
+        r"\.rec-chart\{[^}]*\}\s*\.rec-chart svg\{[^}]*\}"
+        r"(?:\s*\.rec-chart svg text\.rec-chart-axis\{[^}]*\})?"
+        r"(?:\s*\.rec-chart svg text\.rec-chart-end\{[^}]*\})?"
+        r"(?:\s*@media \(min-width:700px\)\{[^}]*\{[^}]*\}[^}]*\{[^}]*\}[^}]*\})?"
+        r"(?:\s*@media \(max-width:560px\)\{\.rec-chart\{[^}]*\}\})?",
+        re.MULTILINE,
+    )
+    if pattern.search(raw):
+        new = pattern.sub(block, raw, count=1)
+    elif ".rec-chart{" in raw:
+        return False
+    else:
+        new = raw.rstrip() + "\n" + block + "\n"
+    if new == raw:
+        return False
+    css_path.write_text(new, encoding="utf-8")
+    return True
+
+
 def process_file(path: Path) -> bool:
     raw = path.read_text(encoding="utf-8")
     soup = BeautifulSoup(raw, "html.parser")
@@ -599,6 +949,9 @@ def main() -> int:
         if process_file(p):
             changed += 1
             print(f"updated {p.relative_to(ROOT)}")
+    if ensure_chart_css(ROOT / "style.css"):
+        print("updated style.css (.rec-chart)")
+        changed += 1
     print(f"done: {changed}/{len(paths)} files changed")
     return 0
 
