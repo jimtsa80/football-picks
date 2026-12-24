@@ -885,27 +885,151 @@ def polish_home_highlights(soup: BeautifulSoup, path: Path) -> None:
         main.insert(0, box)
 
 
+ABOUT_META_DESC = (
+    "Στατιστική ανάλυση και τεχνητή νοημοσύνη για τις καθημερινές επιλογές "
+    "ποδοσφαίρου — δημόσια καταγραφή πριν τη σέντρα και ανοιχτή εκκαθάριση."
+)
+
+ABOUT_INTRO = (
+    "Κάθε πρωί, πριν τη σέντρα, αξιολογούμε το ποδοσφαιρικό πρόγραμμα της ημέρας "
+    "μέσα από το δικό μας σύστημα στατιστικής ανάλυσης και τεχνητής νοημοσύνης. "
+    "Κάθε επιλογή καταγράφεται δημόσια πριν την έναρξη του αγώνα, παραμένει "
+    "αμετάβλητη στο αρχείο και εκκαθαρίζεται ανοιχτά μετά τη λήξη."
+)
+
+ABOUT_APPROACH = (
+    (
+        "Ιδιόκτητα στατιστικά μοντέλα",
+        "Εκτιμούμε την πραγματική δυναμική κάθε αγώνα συνδυάζοντας πολυετή ιστορικά "
+        "δεδομένα, προηγμένους δείκτες αγωνιστικής απόδοσης και χαρακτηριστικά κάθε πρωταθλήματος.",
+    ),
+    (
+        "Ανάλυση αγοράς",
+        "Συγκρίνουμε τις δικές μας εκτιμήσεις με τη συμπεριφορά της διεθνούς αγοράς, "
+        "ώστε να ξεχωρίζουμε τις περιπτώσεις όπου η προσφερόμενη τιμή παρουσιάζει "
+        "ουσιαστικό στατιστικό ενδιαφέρον.",
+    ),
+    (
+        "Αγωνιστικό πλαίσιο",
+        "Οι αριθμοί φιλτράρονται με βάση την τρέχουσα αγωνιστική εικόνα, τη δυναμική "
+        "των ομάδων και τα βασικά νέα πριν τη σέντρα.",
+    ),
+    (
+        "Αυστηρή επιλεκτικότητα",
+        "Δημοσιεύουμε μόνο όσες επιλογές περνούν τους εσωτερικούς μας ελέγχους ποιότητας. "
+        "Αν μια μέρα το πρόγραμμα δεν προσφέρει καθαρές ευκαιρίες, μένουμε χωρίς προτάσεις.",
+    ),
+)
+
+ABOUT_ORG_BEFORE_RECORD = (
+    "Οι επιλογές οργανώνονται σε Σημεία και Γκολ, με ξεχωριστή ανάδειξη για τις "
+    "Κορυφαίες της ημέρας και τις επιλογές που προκύπτουν από Ιστορικά μοτίβα. "
+    "Όλες οι προτάσεις μετρώνται ισότιμα με 1 μονάδα (flat staking), με πλήρες "
+    "δημόσιο ιστορικό επιτυχίας, ROI ανά αγορά και δείκτες μακροχρόνιας ποιότητας "
+    "στη σελίδα "
+)
+ABOUT_ORG_AFTER_RECORD = "."
+
+ABOUT_RESPONSIBLE = (
+    "Το περιεχόμενο αποτελεί στατιστική ανάλυση και όχι εγγύηση κέρδους. "
+    "Οι αποδόσεις είναι ενδεικτικές τιμές αναφοράς τη στιγμή της δημοσίευσης. "
+    "Δεν είμαστε στοιχηματική εταιρεία και δεν δεχόμαστε χρήματα. "
+    "Ο ιστότοπος απευθύνεται αποκλειστικά σε άτομα άνω των 18 ετών."
+)
+
+ABOUT_RG_HTML = (
+    "<b>18+· Παίξε υπεύθυνα.</b> Το περιεχόμενο είναι στατιστική ανάλυση, "
+    "όχι στοιχηματική συμβουλή και δεν εγγυάται κέρδος. Ο στοιχηματισμός ενέχει "
+    "κίνδυνο οικονομικής απώλειας και εθισμού. Δεν διαφημίζουμε ούτε συνεργαζόμαστε "
+    "με στοιχηματικές εταιρείες. Πληροφορίες: "
+    '<a href="https://www.gamingcommission.gov.gr/" rel="noopener">'
+    "Ελληνική Επιτροπή Εποπτείας και Ελέγχου Παιγνίων (ΕΕΕΠ)</a>."
+)
+
+
 def polish_about(soup: BeautifulSoup, path: Path) -> None:
+    """Replace Μεθοδολογία body with the approved closed scientific copy (idempotent)."""
     if "about" not in path.parts:
         return
-    for li in soup.select("main ul li"):
-        text = li.get_text(" ", strip=True)
-        if text.startswith("Fun 2:"):
-            b = li.find("b")
-            rest = " Στατιστικό μοτίβο από ιστορικά αποτελέσματα, με ελάχιστο δείγμα 30 αγώνων. Μετράει κανονικά στο ρεκόρ."
-            li.clear()
-            if b:
-                li.append(b)
-            else:
-                strong = soup.new_tag("b")
-                strong.string = "Fun 2:"
-                li.append(strong)
-            li.append(rest)
-        if "μοντέλο μας" in text.lower() or text.startswith("Value:") or text.startswith("Fun:"):
-            # Soften "Το μοντέλο μας" meta in category bullets if present
-            for node in li.find_all(string=True):
-                if "Το μοντέλο μας" in node:
-                    node.replace_with(node.replace("Το μοντέλο μας", "Η ανάλυση"))
+    main = soup.find("main")
+    if not main:
+        return
+
+    # Meta descriptions — keep closed / non-technical
+    head = soup.find("head")
+    if head:
+        for attrs in (
+            {"name": "description"},
+            {"property": "og:description"},
+            {"name": "twitter:description"},
+        ):
+            tag = head.find("meta", attrs=attrs)
+            if tag is None:
+                tag = soup.new_tag("meta")
+                for k, v in attrs.items():
+                    tag[k] = v
+                head.append(tag)
+            tag["content"] = ABOUT_META_DESC
+
+    # Rebuild main content; share-row is re-inserted later by ensure_copy_link
+    main.clear()
+
+    h1 = soup.new_tag("h1")
+    h1.string = "Μεθοδολογία"
+    main.append(h1)
+
+    intro = soup.new_tag("p")
+    intro["class"] = ["lede"]
+    intro.string = ABOUT_INTRO
+    main.append(intro)
+
+    h2_approach = soup.new_tag("h2")
+    h2_approach.string = "Η προσέγγισή μας"
+    main.append(h2_approach)
+
+    grid = soup.new_tag("div")
+    grid["class"] = ["about-pillars"]
+    for title, body in ABOUT_APPROACH:
+        # Use div.card (not article.card) so enhance_match_cards leaves these alone
+        card = soup.new_tag("div")
+        card["class"] = ["card"]
+        h3 = soup.new_tag("h3")
+        h3.string = title
+        card.append(h3)
+        p = soup.new_tag("p")
+        p.string = body
+        card.append(p)
+        grid.append(card)
+    main.append(grid)
+
+    h2_org = soup.new_tag("h2")
+    h2_org.string = "Οργάνωση & Διαφάνεια"
+    main.append(h2_org)
+
+    org = soup.new_tag("p")
+    org.append(ABOUT_ORG_BEFORE_RECORD)
+    link = soup.new_tag("a", href="/football-picks/record/")
+    link.string = "Ρεκόρ"
+    org.append(link)
+    org.append(ABOUT_ORG_AFTER_RECORD)
+    main.append(org)
+
+    h2_resp = soup.new_tag("h2")
+    h2_resp.string = "Υπεύθυνο παιχνίδι"
+    main.append(h2_resp)
+
+    resp = soup.new_tag("p")
+    resp.string = ABOUT_RESPONSIBLE
+    main.append(resp)
+
+    rg = soup.new_tag("div")
+    rg["class"] = ["rg"]
+    frag = BeautifulSoup(f"<div>{ABOUT_RG_HTML}</div>", "html.parser")
+    wrapper = frag.find("div")
+    if wrapper:
+        for child in list(wrapper.contents):
+            rg.append(child)
+    main.append(rg)
 
 
 def ensure_chart_css(css_path: Path) -> bool:
@@ -1289,6 +1413,9 @@ def enhance_match_cards(soup: BeautifulSoup) -> None:
     cards = soup.select("article.card")
     for card in cards:
         if "empty" in (card.get("class") or []):
+            continue
+        # Methodology pillars are not match picks
+        if card.find_parent(class_="about-pillars"):
             continue
         # Strip previous polish chrome for idempotency
         for old_body in list(card.find_all("div", class_="mc-body", recursive=False)):
