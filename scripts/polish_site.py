@@ -32,9 +32,9 @@ LOGO_CROP_MARGIN = 0.08
 HEADER_LOGO_PX = 62
 HEADER_LOGO_PX_MOBILE = 50
 HERO_LEDE = (
-    "Στατιστικές προτάσεις ποδοσφαίρου κάθε πρωί, πριν τη σέντρα "
-    "— με δημόσιο, επαληθευμένο ρεκόρ."
+    "Μην πας κουβά στα τυφλά — δες τι λένε οι αριθμοί πριν τη σέντρα."
 )
+HERO_SUB = "Δημόσιο, επαληθευμένο ρεκόρ κάθε πρωί."
 NAV_ITEMS = (
     ("Σήμερα", "/football-picks/", "home"),
     ("Ρεκόρ", "/football-picks/record/", "record"),
@@ -725,24 +725,9 @@ def polish_record_page(soup: BeautifulSoup) -> None:
         sub.string = "Κατηγορίες και αγορές με θετικό ROI μέχρι σήμερα — για γρήγορη εικόνα."
         box.append(sub)
         ul = soup.new_tag("ul")
-        ul["class"] = ["rec-hi-list"]
+        ul["class"] = ["rec-hi-list", "hi-tiles"]
         for name, roi, units in top:
-            li = soup.new_tag("li")
-            strong = soup.new_tag("b")
-            strong.string = name
-            li.append(strong)
-            li.append(" ")
-            span = soup.new_tag("span")
-            span["class"] = ["pos"]
-            span.string = greek_decimals(roi) + " ROI"
-            li.append(span)
-            if units:
-                li.append(" · ")
-                u = soup.new_tag("span")
-                u["class"] = ["pos"]
-                u.string = greek_decimals(units) + " μον."
-                li.append(u)
-            ul.append(li)
+            ul.append(_hi_tile_li(soup, name, roi, units))
         box.append(ul)
         # Insert after rec-cards / before or after rec-help
         cards = main.select_one(".rec-cards")
@@ -871,18 +856,9 @@ def polish_home_highlights(soup: BeautifulSoup, path: Path) -> None:
     p.string = "Αγορές με θετικό ROI μέχρι χθες — για γρήγορη εικόνα πριν τις σημερινές επιλογές."
     box.append(p)
     ul = soup.new_tag("ul")
-    ul["class"] = ["rec-hi-list"]
+    ul["class"] = ["rec-hi-list", "hi-tiles"]
     for name, roi in top:
-        li = soup.new_tag("li")
-        b = soup.new_tag("b")
-        b.string = name
-        li.append(b)
-        li.append(" ")
-        s = soup.new_tag("span")
-        s["class"] = ["pos"]
-        s.string = greek_decimals(roi) + " ROI"
-        li.append(s)
-        ul.append(li)
+        ul.append(_hi_tile_li(soup, name, roi, None))
     box.append(ul)
     # Place after hero / before today's heading when possible
     hero = main.select_one("section.hero")
@@ -890,6 +866,70 @@ def polish_home_highlights(soup: BeautifulSoup, path: Path) -> None:
         hero.insert_after(box)
     else:
         main.insert(0, box)
+
+
+def _roi_percent_only(roi_text: str) -> str:
+    """'+36,0% ROI' / '+36,0%' → '+36,0%'."""
+    m = re.search(r"([+−-]?\d+[.,]\d+\s*%)", roi_text or "")
+    if m:
+        return m.group(1)
+    return (roi_text or "").replace(" ROI", "").strip()
+
+
+def _hi_tile_li(soup: BeautifulSoup, name: str, roi: str, units: str | None):
+    """One highlight tile: big ROI on top, market name below."""
+    li = soup.new_tag("li")
+    li["class"] = ["hi-tile"]
+    roi_span = soup.new_tag("span")
+    roi_span["class"] = ["hi-roi", "pos"]
+    roi_span.string = greek_decimals(_roi_percent_only(roi))
+    li.append(roi_span)
+    name_span = soup.new_tag("span")
+    name_span["class"] = ["hi-name"]
+    name_span.string = name
+    li.append(name_span)
+    if units:
+        u = soup.new_tag("span")
+        u["class"] = ["hi-units", "pos"]
+        u.string = greek_decimals(units) + " μον."
+        li.append(u)
+    return li
+
+
+def polish_highlight_tiles(soup: BeautifulSoup) -> None:
+    """Upgrade .rec-hi-list bullets into responsive ROI tile cards (idempotent)."""
+    for ul in soup.select("ul.rec-hi-list"):
+        classes = ul.get("class") or []
+        if isinstance(classes, str):
+            classes = [classes]
+        items: list[tuple[str, str, str | None]] = []
+        for li in ul.find_all("li", recursive=False):
+            if "hi-tile" in (li.get("class") or []) and li.select_one(".hi-roi") and li.select_one(".hi-name"):
+                name = li.select_one(".hi-name").get_text(strip=True)
+                roi = li.select_one(".hi-roi").get_text(strip=True)
+                units_el = li.select_one(".hi-units")
+                units = units_el.get_text(strip=True).replace(" μον.", "") if units_el else None
+                items.append((name, roi, units))
+                continue
+            name_el = li.find("b") or li.select_one(".hi-name")
+            roi_el = li.select_one(".pos, .hi-roi")
+            if not name_el or not roi_el:
+                continue
+            name = name_el.get_text(strip=True)
+            roi = _roi_percent_only(roi_el.get_text(strip=True))
+            units = None
+            poses = li.select(".pos")
+            if len(poses) >= 2 and "μον" in poses[1].get_text():
+                units = poses[1].get_text(strip=True).replace(" μον.", "")
+            items.append((name, roi, units))
+        if not items:
+            continue
+        ul.clear()
+        if "hi-tiles" not in classes:
+            classes.append("hi-tiles")
+        ul["class"] = classes
+        for name, roi, units in items:
+            ul.append(_hi_tile_li(soup, name, roi, units))
 
 
 ABOUT_META_DESC = (
@@ -1373,12 +1413,16 @@ def polish_site_header(soup: BeautifulSoup, path: Path) -> None:
             img["height"] = str(HEADER_LOGO_PX)
             img["alt"] = "Πάμε Κουβά AI"
             img["class"] = ["logo"]
-        # Normalize brand text to a single title (logo + name)
+        # Normalize brand text: logo + name with emerald «AI»
         for child in list(brand.children):
             if getattr(child, "name", None) == "img":
                 continue
             child.extract()
-        brand.append(" Πάμε Κουβά AI")
+        brand.append(" Πάμε Κουβά ")
+        ai = soup.new_tag("span")
+        ai["class"] = ["brand-ai"]
+        ai.string = "AI"
+        brand.append(ai)
 
     nav = header.select_one("nav.site-nav")
     if not nav:
@@ -1406,27 +1450,54 @@ def polish_site_header(soup: BeautifulSoup, path: Path) -> None:
         nav.append(toggle)
 
 
-def _top_positive_roi(soup: BeautifulSoup) -> str | None:
-    """Best positive market ROI label from home-highlights or recap table."""
-    hi = soup.select_one(".home-highlights .rec-hi-list li .pos")
-    if hi:
-        text = hi.get_text(strip=True)
-        # Expect "+36,0% ROI" or "+36,0%"
-        m = re.search(r"([+−-]?\d+[.,]\d+\s*%)", text)
-        if m:
-            return m.group(1).replace("-", "−")
+def _short_market_label(name: str) -> str:
+    """Compact market chip for the hero pill (e.g. Διπλή ευκαιρία 1Χ → 1Χ)."""
+    name = (name or "").strip()
+    if not name:
+        return name
+    m = re.search(r"\(([12ΧX]|1Χ|Χ2|12)\)\s*$", name)
+    if m:
+        return m.group(1).replace("X", "Χ")
+    m = re.search(
+        r"(1Χ|Χ2|12|GG|NG|Over\s*[\d,]+|Under\s*[\d,]+)\s*$",
+        name,
+        re.IGNORECASE,
+    )
+    if m:
+        return m.group(1)
+    return name
+
+
+def _top_positive_market(soup: BeautifulSoup) -> tuple[str, str] | None:
+    """Best positive market (name, '+36,0%') from highlights tiles or list."""
+    for li in soup.select(".home-highlights .rec-hi-list li"):
+        name_el = li.select_one(".hi-name, b")
+        roi_el = li.select_one(".hi-roi, .pos")
+        if not name_el or not roi_el:
+            continue
+        name = name_el.get_text(strip=True)
+        m = re.search(r"(\+\d+[.,]\d+\s*%)", roi_el.get_text())
+        if name and m:
+            return name, m.group(1)
     for span in soup.select("section.recap .pos"):
         text = span.get_text(strip=True)
-        if "%" in text and ("+" in text or text.startswith("−") is False):
-            if text.startswith("+") or (text[:1].isdigit()):
-                m = re.search(r"(\+\d+[.,]\d+\s*%)", text)
-                if m:
-                    return m.group(1)
+        m = re.search(r"(\+\d+[.,]\d+\s*%)", text)
+        if not m:
+            continue
+        tr = span.find_parent("tr")
+        if not tr:
+            continue
+        td0 = tr.find("td")
+        if not td0:
+            continue
+        name = td0.get_text(strip=True)
+        if name:
+            return name, m.group(1)
     return None
 
 
 def polish_home_hero(soup: BeautifulSoup, path: Path) -> None:
-    """Replace duplicated logo+title hero with a compact editorial intro strip."""
+    """Replace duplicated logo+title hero with a commercial editorial intro strip."""
     if path.name != "index.html" or path.parent != ROOT:
         return
     main = soup.find("main")
@@ -1447,20 +1518,25 @@ def polish_home_hero(soup: BeautifulSoup, path: Path) -> None:
     h1["id"] = "hero-lede"
     h1.string = HERO_LEDE
     hero.append(h1)
+    sub = soup.new_tag("p")
+    sub["class"] = ["hero-sub"]
+    sub.string = HERO_SUB
+    hero.append(sub)
 
     ctas = soup.new_tag("div")
     ctas["class"] = ["hero-ctas"]
-    roi = _top_positive_roi(soup)
-    if roi:
+    top = _top_positive_market(soup)
+    if top:
+        name, roi = top
+        short = _short_market_label(name)
         pill = soup.new_tag("a", href="#")
-        # Point at home-highlights when present
         if main.select_one(".home-highlights"):
             pill["href"] = "#home-highlights"
             hi = main.select_one(".home-highlights")
             if hi and not hi.get("id"):
                 hi["id"] = "home-highlights"
         pill["class"] = ["hero-pill"]
-        pill.string = f"Κορυφαίες: {roi} ROI"
+        pill.string = f"Καλύτερη αγορά: {short} {roi} ROI"
         ctas.append(pill)
     rec = soup.new_tag("a", href="/football-picks/record/")
     rec["class"] = ["hero-pill", "hero-pill-accent"]
@@ -2111,36 +2187,154 @@ def ensure_share_meta(soup: BeautifulSoup, path: Path) -> None:
     upsert(name="twitter:image", content=og_image)
 
 
-def ensure_copy_link(soup: BeautifulSoup, path: Path) -> None:
-    """Subtle Copy-link control near the page title / lede."""
-    main = soup.find("main")
-    if not main:
-        return
-    for old in main.select(".share-row"):
-        old.decompose()
-    # Skip pure 404-ish
-    if path.name == "404.html":
-        return
-    url = _page_url(path)
-    row = soup.new_tag("div")
-    row["class"] = ["share-row"]
+def _make_share_button(soup: BeautifulSoup, path: Path):
     btn = soup.new_tag("button")
     btn["type"] = "button"
     btn["class"] = ["share-copy"]
-    btn["data-url"] = url
+    btn["data-url"] = _page_url(path)
     btn["aria-label"] = "Αντιγραφή συνδέσμου σελίδας"
     btn.string = "Αντιγραφή συνδέσμου"
-    row.append(btn)
+    return btn
 
-    # Prefer after hero intro strip, else after first h1, else top
+
+def ensure_copy_link(soup: BeautifulSoup, path: Path) -> None:
+    """Place Copy-link beside the date / permanent-link meta row (not above the fold)."""
+    main = soup.find("main")
+    if not main:
+        return
+    for old in main.select(".share-row, .page-meta-row"):
+        # Keep unwrapping meta content if we previously wrapped it
+        if "page-meta-row" in (old.get("class") or []):
+            for child in list(old.children):
+                if getattr(child, "name", None) == "button":
+                    child.decompose()
+                else:
+                    old.insert_before(child)
+            old.decompose()
+        else:
+            old.decompose()
+    for orphan in main.select("button.share-copy"):
+        orphan.decompose()
+    if path.name == "404.html":
+        return
+
+    btn = _make_share_button(soup, path)
+    row = soup.new_tag("div")
+    row["class"] = ["page-meta-row"]
+
+    # Prefer the «μόνιμος σύνδεσμος» line, else a top-level date mut, else after h1
+    target_p = None
+    for a in main.select("a"):
+        if "μόνιμος" in a.get_text(strip=True):
+            parent = a.find_parent("p")
+            if parent and parent.find_parent("main") is not None:
+                target_p = parent
+                break
+    if target_p is None:
+        for p in main.find_all("p", class_="mut", recursive=False):
+            # Skip highlight blurbs
+            if p.find_parent(class_="home-highlights") or p.find_parent(
+                class_="rec-highlights"
+            ):
+                continue
+            target_p = p
+            break
+    if target_p is None:
+        # Posts sometimes nest mut after share; take first mut with a weekday/date
+        for p in main.select("p.mut"):
+            if p.find_parent(class_=["home-highlights", "rec-highlights", "hero"]):
+                continue
+            text = p.get_text(" ", strip=True)
+            if re.search(
+                r"(Δευτέρα|Τρίτη|Τετάρτη|Πέμπτη|Παρασκευή|Σάββατο|Κυριακή|\d{4})",
+                text,
+            ):
+                target_p = p
+                break
+
+    if target_p is not None:
+        target_p.insert_before(row)
+        row.append(target_p.extract())
+        row.append(btn)
+        return
+
     h1 = main.find("h1")
-    hero = main.select_one("section.hero")
-    if hero:
-        hero.insert_after(row)
-    elif h1:
+    if h1:
         h1.insert_after(row)
+        row.append(btn)
     else:
         main.insert(0, row)
+        row.append(btn)
+
+
+def polish_featured_pick(soup: BeautifulSoup, path: Path) -> None:
+    """Mark the #1 tip of the day with a Featured accent (skip empty days)."""
+    # Clear previous featured chrome (idempotent) — including stray match-page marks
+    for badge in soup.select(".pick-featured-badge"):
+        badge.decompose()
+    for card in soup.select("article.card.pick-featured"):
+        classes = [c for c in (card.get("class") or []) if c != "pick-featured"]
+        card["class"] = classes
+
+    # Only day boards: home + /posts/YYYY-MM-DD/ — not single-match pages
+    rel = path.relative_to(ROOT).as_posix()
+    is_home = rel == "index.html"
+    is_day_post = bool(re.match(r"posts/\d{4}-\d{2}-\d{2}/index\.html$", rel))
+    if not (is_home or is_day_post):
+        return
+
+    # Prefer Κορυφαίες της ημέρας (#1 / first), else first real pick card
+    featured = soup.select_one(
+        'section.sec-board_top article.card[data-rank="1"]:not(.empty), '
+        'section.sec-top article.card[data-rank="1"]:not(.empty)'
+    )
+    if featured is None:
+        featured = soup.select_one(
+            "section.sec-board_top article.card:not(.empty), "
+            "section.sec-top article.card:not(.empty)"
+        )
+    if featured is None:
+        for card in soup.select("article.card.board-card, article.card.mc-card"):
+            if "empty" in (card.get("class") or []):
+                continue
+            if card.find_parent(class_="about-pillars"):
+                continue
+            cats = (card.get("data-cat") or "").split()
+            if "top" in cats:
+                featured = card
+                break
+        if featured is None:
+            for card in soup.select("#picksBoard article.card, main article.card.board-card"):
+                if "empty" in (card.get("class") or []):
+                    continue
+                if card.find_parent(class_="about-pillars"):
+                    continue
+                if card.find_parent("section", class_=re.compile(r"recap")):
+                    continue
+                featured = card
+                break
+
+    if featured is None:
+        return
+
+    classes = list(featured.get("class") or [])
+    if "pick-featured" not in classes:
+        classes.append("pick-featured")
+    featured["class"] = classes
+
+    badge = soup.new_tag("span")
+    badge["class"] = ["pick-featured-badge"]
+    badge.string = "★ Πρόταση της ημέρας"
+
+    badges = featured.select_one(".badges")
+    if badges:
+        badges.insert(0, badge)
+        return
+    mc_body = featured.select_one(".mc-body")
+    if mc_body:
+        mc_body.insert(0, badge)
+        return
+    featured.insert(0, badge)
 
 
 def process_file(path: Path) -> bool:
@@ -2157,10 +2351,12 @@ def process_file(path: Path) -> bool:
     dedupe_match_title(soup, path)
     polish_record_page(soup)
     polish_home_highlights(soup, path)
+    polish_highlight_tiles(soup)
     polish_home_hero(soup, path)
     polish_site_header(soup, path)
     polish_about(soup, path)
     enhance_match_cards(soup)
+    polish_featured_pick(soup, path)
     ensure_pick_tabs(soup)
     enhance_record_analytics(soup)
     ensure_share_meta(soup, path)
