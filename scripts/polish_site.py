@@ -23,11 +23,18 @@ SITE_BASE = "https://jimtsa80.github.io/football-picks"
 ASSET_CSS = "site-ui.css"
 ASSET_JS = "site-ui.js"
 OG_IMAGE = "og-image.png"
+LOGO_SOURCE = "logo-source.jpg"
 BRAND_ASSETS = ("logo.png", "favicon.png", OG_IMAGE)
+LOGO_SIZE = 512
+FAVICON_SIZE = 128
+# Keep ~8% breathing room around the emblem after crop (user: 8–10%).
+LOGO_CROP_MARGIN = 0.08
+HEADER_LOGO_PX = 62
+HEADER_LOGO_PX_MOBILE = 50
 HERO_LEDE = (
-    "Στατιστικές προτάσεις ποδοσφαίρου κάθε πρωί, πριν τη σέντρα "
-    "— με δημόσιο, επαληθευμένο ρεκόρ."
+    "Μην πας κουβά στα τυφλά — δες τι λένε οι αριθμοί πριν τη σέντρα."
 )
+HERO_SUB = "Δημόσιο, επαληθευμένο ρεκόρ κάθε πρωί."
 NAV_ITEMS = (
     ("Σήμερα", "/football-picks/", "home"),
     ("Ρεκόρ", "/football-picks/record/", "record"),
@@ -718,24 +725,9 @@ def polish_record_page(soup: BeautifulSoup) -> None:
         sub.string = "Κατηγορίες και αγορές με θετικό ROI μέχρι σήμερα — για γρήγορη εικόνα."
         box.append(sub)
         ul = soup.new_tag("ul")
-        ul["class"] = ["rec-hi-list"]
+        ul["class"] = ["rec-hi-list", "hi-tiles"]
         for name, roi, units in top:
-            li = soup.new_tag("li")
-            strong = soup.new_tag("b")
-            strong.string = name
-            li.append(strong)
-            li.append(" ")
-            span = soup.new_tag("span")
-            span["class"] = ["pos"]
-            span.string = greek_decimals(roi) + " ROI"
-            li.append(span)
-            if units:
-                li.append(" · ")
-                u = soup.new_tag("span")
-                u["class"] = ["pos"]
-                u.string = greek_decimals(units) + " μον."
-                li.append(u)
-            ul.append(li)
+            ul.append(_hi_tile_li(soup, name, roi, units))
         box.append(ul)
         # Insert after rec-cards / before or after rec-help
         cards = main.select_one(".rec-cards")
@@ -864,18 +856,9 @@ def polish_home_highlights(soup: BeautifulSoup, path: Path) -> None:
     p.string = "Αγορές με θετικό ROI μέχρι χθες — για γρήγορη εικόνα πριν τις σημερινές επιλογές."
     box.append(p)
     ul = soup.new_tag("ul")
-    ul["class"] = ["rec-hi-list"]
+    ul["class"] = ["rec-hi-list", "hi-tiles"]
     for name, roi in top:
-        li = soup.new_tag("li")
-        b = soup.new_tag("b")
-        b.string = name
-        li.append(b)
-        li.append(" ")
-        s = soup.new_tag("span")
-        s["class"] = ["pos"]
-        s.string = greek_decimals(roi) + " ROI"
-        li.append(s)
-        ul.append(li)
+        ul.append(_hi_tile_li(soup, name, roi, None))
     box.append(ul)
     # Place after hero / before today's heading when possible
     hero = main.select_one("section.hero")
@@ -883,6 +866,70 @@ def polish_home_highlights(soup: BeautifulSoup, path: Path) -> None:
         hero.insert_after(box)
     else:
         main.insert(0, box)
+
+
+def _roi_percent_only(roi_text: str) -> str:
+    """'+36,0% ROI' / '+36,0%' → '+36,0%'."""
+    m = re.search(r"([+−-]?\d+[.,]\d+\s*%)", roi_text or "")
+    if m:
+        return m.group(1)
+    return (roi_text or "").replace(" ROI", "").strip()
+
+
+def _hi_tile_li(soup: BeautifulSoup, name: str, roi: str, units: str | None):
+    """One highlight tile: big ROI on top, market name below."""
+    li = soup.new_tag("li")
+    li["class"] = ["hi-tile"]
+    roi_span = soup.new_tag("span")
+    roi_span["class"] = ["hi-roi", "pos"]
+    roi_span.string = greek_decimals(_roi_percent_only(roi))
+    li.append(roi_span)
+    name_span = soup.new_tag("span")
+    name_span["class"] = ["hi-name"]
+    name_span.string = name
+    li.append(name_span)
+    if units:
+        u = soup.new_tag("span")
+        u["class"] = ["hi-units", "pos"]
+        u.string = greek_decimals(units) + " μον."
+        li.append(u)
+    return li
+
+
+def polish_highlight_tiles(soup: BeautifulSoup) -> None:
+    """Upgrade .rec-hi-list bullets into responsive ROI tile cards (idempotent)."""
+    for ul in soup.select("ul.rec-hi-list"):
+        classes = ul.get("class") or []
+        if isinstance(classes, str):
+            classes = [classes]
+        items: list[tuple[str, str, str | None]] = []
+        for li in ul.find_all("li", recursive=False):
+            if "hi-tile" in (li.get("class") or []) and li.select_one(".hi-roi") and li.select_one(".hi-name"):
+                name = li.select_one(".hi-name").get_text(strip=True)
+                roi = li.select_one(".hi-roi").get_text(strip=True)
+                units_el = li.select_one(".hi-units")
+                units = units_el.get_text(strip=True).replace(" μον.", "") if units_el else None
+                items.append((name, roi, units))
+                continue
+            name_el = li.find("b") or li.select_one(".hi-name")
+            roi_el = li.select_one(".pos, .hi-roi")
+            if not name_el or not roi_el:
+                continue
+            name = name_el.get_text(strip=True)
+            roi = _roi_percent_only(roi_el.get_text(strip=True))
+            units = None
+            poses = li.select(".pos")
+            if len(poses) >= 2 and "μον" in poses[1].get_text():
+                units = poses[1].get_text(strip=True).replace(" μον.", "")
+            items.append((name, roi, units))
+        if not items:
+            continue
+        ul.clear()
+        if "hi-tiles" not in classes:
+            classes.append("hi-tiles")
+        ul["class"] = classes
+        for name, roi, units in items:
+            ul.append(_hi_tile_li(soup, name, roi, units))
 
 
 ABOUT_META_DESC = (
@@ -1065,9 +1112,10 @@ def ensure_chart_css(css_path: Path) -> bool:
 
 
 HEADER_HERO_CSS = """/* pk-header-hero */
-.site-header .w{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding-top:8px;padding-bottom:8px}
-.brand{display:inline-flex;align-items:center;gap:9px;color:var(--header-fg);text-decoration:none;font-weight:750;font-size:1.05rem;letter-spacing:.01em;min-width:0}
-.brand img.logo{width:40px;height:40px;object-fit:contain;border-radius:10px;background:transparent;box-shadow:0 0 0 1px rgba(245,249,252,.14);flex:0 0 auto}
+.site-header .w{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding-top:10px;padding-bottom:10px}
+.brand{display:inline-flex;align-items:center;gap:12px;color:var(--header-fg);text-decoration:none;font-weight:750;font-size:1.18rem;letter-spacing:.01em;min-width:0;line-height:1.15}
+.brand img.logo{width:62px;height:62px;object-fit:contain;border-radius:14px;background:transparent;border:1px solid rgba(245,249,252,.22);box-shadow:0 4px 14px rgba(0,0,0,.28);flex:0 0 auto}
+html[data-theme="dark"] .brand img.logo{border-color:rgba(76,194,90,.38);box-shadow:0 0 0 1px rgba(76,194,90,.12),0 6px 18px rgba(0,0,0,.45)}
 .site-nav{display:flex;flex-wrap:wrap;gap:3px;margin-left:auto;align-items:center}
 .site-nav a{color:var(--header-fg);text-decoration:none;padding:6px 10px;border-radius:999px;font-size:.9rem;opacity:.9}
 .site-nav a:hover,.site-nav a:focus-visible{background:rgba(43,123,196,.35);outline:none;opacity:1}
@@ -1082,9 +1130,9 @@ HEADER_HERO_CSS = """/* pk-header-hero */
 .hero-pill-accent{background:var(--navy);color:#F5F9FC;border-color:var(--navy)}
 html[data-theme="dark"] .hero-pill-accent{background:var(--acc);border-color:var(--acc);color:#0B1624}
 @media(max-width:520px){
-  .site-header .w{gap:6px 8px;padding-top:6px;padding-bottom:6px}
-  .brand{font-size:.92rem;gap:7px}
-  .brand img.logo{width:36px;height:36px;border-radius:9px}
+  .site-header .w{gap:6px 8px;padding-top:8px;padding-bottom:8px}
+  .brand{font-size:1.02rem;gap:10px}
+  .brand img.logo{width:50px;height:50px;border-radius:12px}
   .site-nav{margin-left:0;width:100%;gap:2px 4px}
   .site-nav a{padding:5px 8px;font-size:.8rem;white-space:nowrap}
   .theme-toggle{width:32px;height:32px;margin-left:auto}
@@ -1125,6 +1173,191 @@ def _page_url(path: Path) -> str:
     return f"{SITE_BASE}/{rel}"
 
 
+def _write_png_if_changed(path: Path, img) -> bool:
+    """Save PNG only when bytes differ (idempotent for polish_site)."""
+    import io
+
+    buf = io.BytesIO()
+    img.save(buf, format="PNG", optimize=True)
+    new_bytes = buf.getvalue()
+    if path.exists() and path.read_bytes() == new_bytes:
+        return False
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(new_bytes)
+    return True
+
+
+def _content_bbox_rgb(img, threshold: int = 35) -> tuple[int, int, int, int]:
+    """Bounding box of pixels that differ from corner background color."""
+    rgb = img.convert("RGB")
+    w, h = rgb.size
+    try:
+        import numpy as np  # type: ignore
+
+        arr = np.asarray(rgb, dtype=np.int16)
+        bg = arr[2, 2]
+        diff = np.abs(arr - bg).sum(axis=2)
+        ys, xs = np.where(diff > threshold)
+        if xs.size == 0:
+            return 0, 0, w - 1, h - 1
+        return int(xs.min()), int(ys.min()), int(xs.max()), int(ys.max())
+    except Exception:
+        pass
+    pixels = rgb.load()
+    bg = pixels[2, 2]
+    min_x, min_y, max_x, max_y = w, h, 0, 0
+    found = False
+    for y in range(h):
+        for x in range(w):
+            r, g, b = pixels[x, y]
+            if abs(r - bg[0]) + abs(g - bg[1]) + abs(b - bg[2]) > threshold:
+                found = True
+                if x < min_x:
+                    min_x = x
+                if y < min_y:
+                    min_y = y
+                if x > max_x:
+                    max_x = x
+                if y > max_y:
+                    max_y = y
+    if not found:
+        return 0, 0, w - 1, h - 1
+    return min_x, min_y, max_x, max_y
+
+
+def _tight_square_crop(img, margin: float = LOGO_CROP_MARGIN):
+    """Crop to a square around the emblem with ~margin fraction of breathing room."""
+    from PIL import Image  # type: ignore
+
+    rgb = img.convert("RGB")
+    min_x, min_y, max_x, max_y = _content_bbox_rgb(rgb)
+    cw = max_x - min_x + 1
+    ch = max_y - min_y + 1
+    side_content = max(cw, ch)
+    # Expand so content + margin fills the square (margin each side).
+    side = int(round(side_content / max(1e-6, (1.0 - 2.0 * margin))))
+    cx = (min_x + max_x) / 2.0
+    cy = (min_y + max_y) / 2.0
+    half = side / 2.0
+    left = int(round(cx - half))
+    top = int(round(cy - half))
+    right = left + side
+    bottom = top + side
+    w, h = rgb.size
+    # Clamp within source; pad with background if needed.
+    bg = rgb.getpixel((2, 2))
+    pad_l = max(0, -left)
+    pad_t = max(0, -top)
+    pad_r = max(0, right - w)
+    pad_b = max(0, bottom - h)
+    crop = rgb.crop(
+        (
+            max(0, left),
+            max(0, top),
+            min(w, right),
+            min(h, bottom),
+        )
+    )
+    if pad_l or pad_t or pad_r or pad_b:
+        canvas = Image.new("RGB", (side, side), bg)
+        canvas.paste(crop, (pad_l, pad_t))
+        return canvas
+    if crop.size != (side, side):
+        canvas = Image.new("RGB", (side, side), bg)
+        canvas.paste(crop, (0, 0))
+        return canvas
+    return crop
+
+
+def _build_og_image(logo_rgba):
+    """1200×630 share card with the (tight) logo + brand title."""
+    from PIL import Image, ImageDraw, ImageFont  # type: ignore
+
+    W, H = 1200, 630
+    img = Image.new("RGB", (W, H), "#0F2A4A")
+    draw = ImageDraw.Draw(img)
+    for i in range(H):
+        t = i / H
+        draw.line(
+            [(0, i), (W, i)],
+            fill=(int(15 + t * 8), int(42 + t * 20), int(74 + t * 30)),
+        )
+    draw.rectangle([0, 0, W, 8], fill="#2B7BC4")
+    draw.rectangle([0, H - 8, W, H], fill="#4CC25A")
+    logo_sz = 240
+    logo = logo_rgba.convert("RGBA").resize(
+        (logo_sz, logo_sz), Image.Resampling.LANCZOS
+    )
+    # Soft rounded plate behind logo so it sits on the gradient
+    plate = Image.new("RGBA", (logo_sz + 16, logo_sz + 16), (0, 0, 0, 0))
+    plate_draw = ImageDraw.Draw(plate)
+    plate_draw.rounded_rectangle(
+        [0, 0, logo_sz + 15, logo_sz + 15],
+        radius=28,
+        fill=(10, 18, 30, 220),
+        outline=(76, 194, 90, 90),
+        width=2,
+    )
+    img_rgba = img.convert("RGBA")
+    lx, ly = 72, (H - logo_sz) // 2
+    img_rgba.paste(plate, (lx - 8, ly - 8), plate)
+    img_rgba.paste(logo, (lx, ly), logo)
+    img = img_rgba.convert("RGB")
+    draw = ImageDraw.Draw(img)
+    try:
+        font_lg = ImageFont.truetype(
+            "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 58
+        )
+        font_md = ImageFont.truetype(
+            "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 30
+        )
+    except Exception:
+        font_lg = font_md = ImageFont.load_default()
+    tx = lx + logo_sz + 48
+    draw.text((tx, 210), "Πάμε Κουβά AI", font=font_lg, fill="#F5F9FC")
+    draw.line([(tx, 288), (tx + 420, 288)], fill="#2B7BC4", width=3)
+    draw.text(
+        (tx, 308),
+        "Στατιστικές προτάσεις ποδοσφαίρου",
+        font=font_md,
+        fill="#A8C4DE",
+    )
+    return img
+
+
+def ensure_brand_logo_assets() -> list[str]:
+    """Tight-crop logo-source.jpg → logo.png / favicon.png / og-image.png (idempotent)."""
+    src = SITE_UI_SRC / LOGO_SOURCE
+    if not src.exists():
+        return []
+    try:
+        from PIL import Image  # type: ignore
+    except ImportError:
+        print("warn: Pillow missing — skip brand logo regenerate", file=sys.stderr)
+        return []
+
+    changed: list[str] = []
+    source = Image.open(src)
+    cropped = _tight_square_crop(source, LOGO_CROP_MARGIN)
+    logo = cropped.resize((LOGO_SIZE, LOGO_SIZE), Image.Resampling.LANCZOS).convert(
+        "RGBA"
+    )
+    fav = cropped.resize(
+        (FAVICON_SIZE, FAVICON_SIZE), Image.Resampling.LANCZOS
+    ).convert("RGBA")
+    og = _build_og_image(logo)
+
+    for name, img in (
+        ("logo.png", logo),
+        ("favicon.png", fav),
+        (OG_IMAGE, og),
+    ):
+        dest = SITE_UI_SRC / name
+        if _write_png_if_changed(dest, img):
+            changed.append(f"scripts/site_ui/{name}")
+    return changed
+
+
 def ensure_site_ui_assets() -> list[str]:
     """Copy site-ui CSS/JS/brand assets into assets/ (overwrite = idempotent)."""
     changed: list[str] = []
@@ -1148,55 +1381,6 @@ def ensure_site_ui_assets() -> list[str]:
         if not root_fav.exists() or root_fav.read_bytes() != new_bytes:
             root_fav.write_bytes(new_bytes)
             changed.append("favicon.png")
-    # Fallback OG generation only when source missing from site_ui
-    og_dest = dest_dir / OG_IMAGE
-    if not og_dest.exists() and not (SITE_UI_SRC / OG_IMAGE).exists():
-        try:
-            from PIL import Image, ImageDraw, ImageFont  # type: ignore
-
-            W, H = 1200, 630
-            img = Image.new("RGB", (W, H), "#0F2A4A")
-            draw = ImageDraw.Draw(img)
-            for i in range(H):
-                t = i / H
-                draw.line(
-                    [(0, i), (W, i)],
-                    fill=(int(15 + t * 8), int(42 + t * 20), int(74 + t * 30)),
-                )
-            draw.rectangle([0, 0, W, 8], fill="#2B7BC4")
-            draw.rectangle([0, H - 8, W, H], fill="#4CC25A")
-            logo_path = dest_dir / "logo.png"
-            if logo_path.exists():
-                logo = Image.open(logo_path).convert("RGBA").resize(
-                    (200, 200), Image.Resampling.LANCZOS
-                )
-                img_rgba = img.convert("RGBA")
-                img_rgba.paste(logo, (80, (H - 200) // 2), logo)
-                img = img_rgba.convert("RGB")
-                draw = ImageDraw.Draw(img)
-            try:
-                font_lg = ImageFont.truetype(
-                    "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 58
-                )
-                font_md = ImageFont.truetype(
-                    "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 30
-                )
-            except Exception:
-                font_lg = font_md = ImageFont.load_default()
-            draw.text((340, 210), "Πάμε Κουβά AI", font=font_lg, fill="#F5F9FC")
-            draw.text(
-                (340, 300),
-                "Στατιστικές προτάσεις ποδοσφαίρου",
-                font=font_md,
-                fill="#A8C4DE",
-            )
-            img.save(og_dest, "PNG", optimize=True)
-            changed.append(f"assets/{OG_IMAGE}")
-        except Exception:
-            logo = dest_dir / "logo.png"
-            if logo.exists():
-                shutil.copy2(logo, og_dest)
-                changed.append(f"assets/{OG_IMAGE}")
     return changed
 
 
@@ -1216,7 +1400,7 @@ def _nav_section_for(path: Path) -> str | None:
 
 
 def polish_site_header(soup: BeautifulSoup, path: Path) -> None:
-    """Slim sticky header: logo 40px, brand title, nav + active state, theme toggle."""
+    """Slim sticky header: larger logo, brand title, nav + active state, theme toggle."""
     header = soup.select_one("header.site-header")
     if not header:
         return
@@ -1225,16 +1409,20 @@ def polish_site_header(soup: BeautifulSoup, path: Path) -> None:
         img = brand.find("img", class_="logo")
         if img:
             img["src"] = "/football-picks/assets/logo.png"
-            img["width"] = "40"
-            img["height"] = "40"
+            img["width"] = str(HEADER_LOGO_PX)
+            img["height"] = str(HEADER_LOGO_PX)
             img["alt"] = "Πάμε Κουβά AI"
             img["class"] = ["logo"]
-        # Normalize brand text to a single title (logo + name)
+        # Normalize brand text: logo + name with emerald «AI»
         for child in list(brand.children):
             if getattr(child, "name", None) == "img":
                 continue
             child.extract()
-        brand.append(" Πάμε Κουβά AI")
+        brand.append(" Πάμε Κουβά ")
+        ai = soup.new_tag("span")
+        ai["class"] = ["brand-ai"]
+        ai.string = "AI"
+        brand.append(ai)
 
     nav = header.select_one("nav.site-nav")
     if not nav:
@@ -1262,27 +1450,54 @@ def polish_site_header(soup: BeautifulSoup, path: Path) -> None:
         nav.append(toggle)
 
 
-def _top_positive_roi(soup: BeautifulSoup) -> str | None:
-    """Best positive market ROI label from home-highlights or recap table."""
-    hi = soup.select_one(".home-highlights .rec-hi-list li .pos")
-    if hi:
-        text = hi.get_text(strip=True)
-        # Expect "+36,0% ROI" or "+36,0%"
-        m = re.search(r"([+−-]?\d+[.,]\d+\s*%)", text)
-        if m:
-            return m.group(1).replace("-", "−")
+def _short_market_label(name: str) -> str:
+    """Compact market chip for the hero pill (e.g. Διπλή ευκαιρία 1Χ → 1Χ)."""
+    name = (name or "").strip()
+    if not name:
+        return name
+    m = re.search(r"\(([12ΧX]|1Χ|Χ2|12)\)\s*$", name)
+    if m:
+        return m.group(1).replace("X", "Χ")
+    m = re.search(
+        r"(1Χ|Χ2|12|GG|NG|Over\s*[\d,]+|Under\s*[\d,]+)\s*$",
+        name,
+        re.IGNORECASE,
+    )
+    if m:
+        return m.group(1)
+    return name
+
+
+def _top_positive_market(soup: BeautifulSoup) -> tuple[str, str] | None:
+    """Best positive market (name, '+36,0%') from highlights tiles or list."""
+    for li in soup.select(".home-highlights .rec-hi-list li"):
+        name_el = li.select_one(".hi-name, b")
+        roi_el = li.select_one(".hi-roi, .pos")
+        if not name_el or not roi_el:
+            continue
+        name = name_el.get_text(strip=True)
+        m = re.search(r"(\+\d+[.,]\d+\s*%)", roi_el.get_text())
+        if name and m:
+            return name, m.group(1)
     for span in soup.select("section.recap .pos"):
         text = span.get_text(strip=True)
-        if "%" in text and ("+" in text or text.startswith("−") is False):
-            if text.startswith("+") or (text[:1].isdigit()):
-                m = re.search(r"(\+\d+[.,]\d+\s*%)", text)
-                if m:
-                    return m.group(1)
+        m = re.search(r"(\+\d+[.,]\d+\s*%)", text)
+        if not m:
+            continue
+        tr = span.find_parent("tr")
+        if not tr:
+            continue
+        td0 = tr.find("td")
+        if not td0:
+            continue
+        name = td0.get_text(strip=True)
+        if name:
+            return name, m.group(1)
     return None
 
 
 def polish_home_hero(soup: BeautifulSoup, path: Path) -> None:
-    """Replace duplicated logo+title hero with a compact editorial intro strip."""
+    """Replace duplicated logo+title hero with a commercial editorial intro strip."""
     if path.name != "index.html" or path.parent != ROOT:
         return
     main = soup.find("main")
@@ -1303,20 +1518,25 @@ def polish_home_hero(soup: BeautifulSoup, path: Path) -> None:
     h1["id"] = "hero-lede"
     h1.string = HERO_LEDE
     hero.append(h1)
+    sub = soup.new_tag("p")
+    sub["class"] = ["hero-sub"]
+    sub.string = HERO_SUB
+    hero.append(sub)
 
     ctas = soup.new_tag("div")
     ctas["class"] = ["hero-ctas"]
-    roi = _top_positive_roi(soup)
-    if roi:
+    top = _top_positive_market(soup)
+    if top:
+        name, roi = top
+        short = _short_market_label(name)
         pill = soup.new_tag("a", href="#")
-        # Point at home-highlights when present
         if main.select_one(".home-highlights"):
             pill["href"] = "#home-highlights"
             hi = main.select_one(".home-highlights")
             if hi and not hi.get("id"):
                 hi["id"] = "home-highlights"
         pill["class"] = ["hero-pill"]
-        pill.string = f"Κορυφαίες: {roi} ROI"
+        pill.string = f"Καλύτερη αγορά: {short} {roi} ROI"
         ctas.append(pill)
     rec = soup.new_tag("a", href="/football-picks/record/")
     rec["class"] = ["hero-pill", "hero-pill-accent"]
@@ -1967,36 +2187,154 @@ def ensure_share_meta(soup: BeautifulSoup, path: Path) -> None:
     upsert(name="twitter:image", content=og_image)
 
 
-def ensure_copy_link(soup: BeautifulSoup, path: Path) -> None:
-    """Subtle Copy-link control near the page title / lede."""
-    main = soup.find("main")
-    if not main:
-        return
-    for old in main.select(".share-row"):
-        old.decompose()
-    # Skip pure 404-ish
-    if path.name == "404.html":
-        return
-    url = _page_url(path)
-    row = soup.new_tag("div")
-    row["class"] = ["share-row"]
+def _make_share_button(soup: BeautifulSoup, path: Path):
     btn = soup.new_tag("button")
     btn["type"] = "button"
     btn["class"] = ["share-copy"]
-    btn["data-url"] = url
+    btn["data-url"] = _page_url(path)
     btn["aria-label"] = "Αντιγραφή συνδέσμου σελίδας"
     btn.string = "Αντιγραφή συνδέσμου"
-    row.append(btn)
+    return btn
 
-    # Prefer after hero intro strip, else after first h1, else top
+
+def ensure_copy_link(soup: BeautifulSoup, path: Path) -> None:
+    """Place Copy-link beside the date / permanent-link meta row (not above the fold)."""
+    main = soup.find("main")
+    if not main:
+        return
+    for old in main.select(".share-row, .page-meta-row"):
+        # Keep unwrapping meta content if we previously wrapped it
+        if "page-meta-row" in (old.get("class") or []):
+            for child in list(old.children):
+                if getattr(child, "name", None) == "button":
+                    child.decompose()
+                else:
+                    old.insert_before(child)
+            old.decompose()
+        else:
+            old.decompose()
+    for orphan in main.select("button.share-copy"):
+        orphan.decompose()
+    if path.name == "404.html":
+        return
+
+    btn = _make_share_button(soup, path)
+    row = soup.new_tag("div")
+    row["class"] = ["page-meta-row"]
+
+    # Prefer the «μόνιμος σύνδεσμος» line, else a top-level date mut, else after h1
+    target_p = None
+    for a in main.select("a"):
+        if "μόνιμος" in a.get_text(strip=True):
+            parent = a.find_parent("p")
+            if parent and parent.find_parent("main") is not None:
+                target_p = parent
+                break
+    if target_p is None:
+        for p in main.find_all("p", class_="mut", recursive=False):
+            # Skip highlight blurbs
+            if p.find_parent(class_="home-highlights") or p.find_parent(
+                class_="rec-highlights"
+            ):
+                continue
+            target_p = p
+            break
+    if target_p is None:
+        # Posts sometimes nest mut after share; take first mut with a weekday/date
+        for p in main.select("p.mut"):
+            if p.find_parent(class_=["home-highlights", "rec-highlights", "hero"]):
+                continue
+            text = p.get_text(" ", strip=True)
+            if re.search(
+                r"(Δευτέρα|Τρίτη|Τετάρτη|Πέμπτη|Παρασκευή|Σάββατο|Κυριακή|\d{4})",
+                text,
+            ):
+                target_p = p
+                break
+
+    if target_p is not None:
+        target_p.insert_before(row)
+        row.append(target_p.extract())
+        row.append(btn)
+        return
+
     h1 = main.find("h1")
-    hero = main.select_one("section.hero")
-    if hero:
-        hero.insert_after(row)
-    elif h1:
+    if h1:
         h1.insert_after(row)
+        row.append(btn)
     else:
         main.insert(0, row)
+        row.append(btn)
+
+
+def polish_featured_pick(soup: BeautifulSoup, path: Path) -> None:
+    """Mark the #1 tip of the day with a Featured accent (skip empty days)."""
+    # Clear previous featured chrome (idempotent) — including stray match-page marks
+    for badge in soup.select(".pick-featured-badge"):
+        badge.decompose()
+    for card in soup.select("article.card.pick-featured"):
+        classes = [c for c in (card.get("class") or []) if c != "pick-featured"]
+        card["class"] = classes
+
+    # Only day boards: home + /posts/YYYY-MM-DD/ — not single-match pages
+    rel = path.relative_to(ROOT).as_posix()
+    is_home = rel == "index.html"
+    is_day_post = bool(re.match(r"posts/\d{4}-\d{2}-\d{2}/index\.html$", rel))
+    if not (is_home or is_day_post):
+        return
+
+    # Prefer Κορυφαίες της ημέρας (#1 / first), else first real pick card
+    featured = soup.select_one(
+        'section.sec-board_top article.card[data-rank="1"]:not(.empty), '
+        'section.sec-top article.card[data-rank="1"]:not(.empty)'
+    )
+    if featured is None:
+        featured = soup.select_one(
+            "section.sec-board_top article.card:not(.empty), "
+            "section.sec-top article.card:not(.empty)"
+        )
+    if featured is None:
+        for card in soup.select("article.card.board-card, article.card.mc-card"):
+            if "empty" in (card.get("class") or []):
+                continue
+            if card.find_parent(class_="about-pillars"):
+                continue
+            cats = (card.get("data-cat") or "").split()
+            if "top" in cats:
+                featured = card
+                break
+        if featured is None:
+            for card in soup.select("#picksBoard article.card, main article.card.board-card"):
+                if "empty" in (card.get("class") or []):
+                    continue
+                if card.find_parent(class_="about-pillars"):
+                    continue
+                if card.find_parent("section", class_=re.compile(r"recap")):
+                    continue
+                featured = card
+                break
+
+    if featured is None:
+        return
+
+    classes = list(featured.get("class") or [])
+    if "pick-featured" not in classes:
+        classes.append("pick-featured")
+    featured["class"] = classes
+
+    badge = soup.new_tag("span")
+    badge["class"] = ["pick-featured-badge"]
+    badge.string = "★ Πρόταση της ημέρας"
+
+    badges = featured.select_one(".badges")
+    if badges:
+        badges.insert(0, badge)
+        return
+    mc_body = featured.select_one(".mc-body")
+    if mc_body:
+        mc_body.insert(0, badge)
+        return
+    featured.insert(0, badge)
 
 
 def process_file(path: Path) -> bool:
@@ -2013,10 +2351,12 @@ def process_file(path: Path) -> bool:
     dedupe_match_title(soup, path)
     polish_record_page(soup)
     polish_home_highlights(soup, path)
+    polish_highlight_tiles(soup)
     polish_home_hero(soup, path)
     polish_site_header(soup, path)
     polish_about(soup, path)
     enhance_match_cards(soup)
+    polish_featured_pick(soup, path)
     ensure_pick_tabs(soup)
     enhance_record_analytics(soup)
     ensure_share_meta(soup, path)
@@ -2035,9 +2375,13 @@ def process_file(path: Path) -> bool:
 
 
 def main() -> int:
+    brand_changes = ensure_brand_logo_assets()
+    for rel in brand_changes:
+        print(f"updated {rel}")
     asset_changes = ensure_site_ui_assets()
     for rel in asset_changes:
         print(f"updated {rel}")
+    asset_changes = brand_changes + asset_changes
 
     paths = []
     paths.append(ROOT / "index.html")
