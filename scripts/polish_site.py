@@ -23,7 +23,14 @@ SITE_BASE = "https://jimtsa80.github.io/football-picks"
 ASSET_CSS = "site-ui.css"
 ASSET_JS = "site-ui.js"
 OG_IMAGE = "og-image.png"
+LOGO_SOURCE = "logo-source.jpg"
 BRAND_ASSETS = ("logo.png", "favicon.png", OG_IMAGE)
+LOGO_SIZE = 512
+FAVICON_SIZE = 128
+# Keep ~8% breathing room around the emblem after crop (user: 8–10%).
+LOGO_CROP_MARGIN = 0.08
+HEADER_LOGO_PX = 62
+HEADER_LOGO_PX_MOBILE = 50
 HERO_LEDE = (
     "Στατιστικές προτάσεις ποδοσφαίρου κάθε πρωί, πριν τη σέντρα "
     "— με δημόσιο, επαληθευμένο ρεκόρ."
@@ -1065,9 +1072,10 @@ def ensure_chart_css(css_path: Path) -> bool:
 
 
 HEADER_HERO_CSS = """/* pk-header-hero */
-.site-header .w{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding-top:8px;padding-bottom:8px}
-.brand{display:inline-flex;align-items:center;gap:9px;color:var(--header-fg);text-decoration:none;font-weight:750;font-size:1.05rem;letter-spacing:.01em;min-width:0}
-.brand img.logo{width:40px;height:40px;object-fit:contain;border-radius:10px;background:transparent;box-shadow:0 0 0 1px rgba(245,249,252,.14);flex:0 0 auto}
+.site-header .w{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding-top:10px;padding-bottom:10px}
+.brand{display:inline-flex;align-items:center;gap:12px;color:var(--header-fg);text-decoration:none;font-weight:750;font-size:1.18rem;letter-spacing:.01em;min-width:0;line-height:1.15}
+.brand img.logo{width:62px;height:62px;object-fit:contain;border-radius:14px;background:transparent;border:1px solid rgba(245,249,252,.22);box-shadow:0 4px 14px rgba(0,0,0,.28);flex:0 0 auto}
+html[data-theme="dark"] .brand img.logo{border-color:rgba(76,194,90,.38);box-shadow:0 0 0 1px rgba(76,194,90,.12),0 6px 18px rgba(0,0,0,.45)}
 .site-nav{display:flex;flex-wrap:wrap;gap:3px;margin-left:auto;align-items:center}
 .site-nav a{color:var(--header-fg);text-decoration:none;padding:6px 10px;border-radius:999px;font-size:.9rem;opacity:.9}
 .site-nav a:hover,.site-nav a:focus-visible{background:rgba(43,123,196,.35);outline:none;opacity:1}
@@ -1082,9 +1090,9 @@ HEADER_HERO_CSS = """/* pk-header-hero */
 .hero-pill-accent{background:var(--navy);color:#F5F9FC;border-color:var(--navy)}
 html[data-theme="dark"] .hero-pill-accent{background:var(--acc);border-color:var(--acc);color:#0B1624}
 @media(max-width:520px){
-  .site-header .w{gap:6px 8px;padding-top:6px;padding-bottom:6px}
-  .brand{font-size:.92rem;gap:7px}
-  .brand img.logo{width:36px;height:36px;border-radius:9px}
+  .site-header .w{gap:6px 8px;padding-top:8px;padding-bottom:8px}
+  .brand{font-size:1.02rem;gap:10px}
+  .brand img.logo{width:50px;height:50px;border-radius:12px}
   .site-nav{margin-left:0;width:100%;gap:2px 4px}
   .site-nav a{padding:5px 8px;font-size:.8rem;white-space:nowrap}
   .theme-toggle{width:32px;height:32px;margin-left:auto}
@@ -1125,6 +1133,191 @@ def _page_url(path: Path) -> str:
     return f"{SITE_BASE}/{rel}"
 
 
+def _write_png_if_changed(path: Path, img) -> bool:
+    """Save PNG only when bytes differ (idempotent for polish_site)."""
+    import io
+
+    buf = io.BytesIO()
+    img.save(buf, format="PNG", optimize=True)
+    new_bytes = buf.getvalue()
+    if path.exists() and path.read_bytes() == new_bytes:
+        return False
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(new_bytes)
+    return True
+
+
+def _content_bbox_rgb(img, threshold: int = 35) -> tuple[int, int, int, int]:
+    """Bounding box of pixels that differ from corner background color."""
+    rgb = img.convert("RGB")
+    w, h = rgb.size
+    try:
+        import numpy as np  # type: ignore
+
+        arr = np.asarray(rgb, dtype=np.int16)
+        bg = arr[2, 2]
+        diff = np.abs(arr - bg).sum(axis=2)
+        ys, xs = np.where(diff > threshold)
+        if xs.size == 0:
+            return 0, 0, w - 1, h - 1
+        return int(xs.min()), int(ys.min()), int(xs.max()), int(ys.max())
+    except Exception:
+        pass
+    pixels = rgb.load()
+    bg = pixels[2, 2]
+    min_x, min_y, max_x, max_y = w, h, 0, 0
+    found = False
+    for y in range(h):
+        for x in range(w):
+            r, g, b = pixels[x, y]
+            if abs(r - bg[0]) + abs(g - bg[1]) + abs(b - bg[2]) > threshold:
+                found = True
+                if x < min_x:
+                    min_x = x
+                if y < min_y:
+                    min_y = y
+                if x > max_x:
+                    max_x = x
+                if y > max_y:
+                    max_y = y
+    if not found:
+        return 0, 0, w - 1, h - 1
+    return min_x, min_y, max_x, max_y
+
+
+def _tight_square_crop(img, margin: float = LOGO_CROP_MARGIN):
+    """Crop to a square around the emblem with ~margin fraction of breathing room."""
+    from PIL import Image  # type: ignore
+
+    rgb = img.convert("RGB")
+    min_x, min_y, max_x, max_y = _content_bbox_rgb(rgb)
+    cw = max_x - min_x + 1
+    ch = max_y - min_y + 1
+    side_content = max(cw, ch)
+    # Expand so content + margin fills the square (margin each side).
+    side = int(round(side_content / max(1e-6, (1.0 - 2.0 * margin))))
+    cx = (min_x + max_x) / 2.0
+    cy = (min_y + max_y) / 2.0
+    half = side / 2.0
+    left = int(round(cx - half))
+    top = int(round(cy - half))
+    right = left + side
+    bottom = top + side
+    w, h = rgb.size
+    # Clamp within source; pad with background if needed.
+    bg = rgb.getpixel((2, 2))
+    pad_l = max(0, -left)
+    pad_t = max(0, -top)
+    pad_r = max(0, right - w)
+    pad_b = max(0, bottom - h)
+    crop = rgb.crop(
+        (
+            max(0, left),
+            max(0, top),
+            min(w, right),
+            min(h, bottom),
+        )
+    )
+    if pad_l or pad_t or pad_r or pad_b:
+        canvas = Image.new("RGB", (side, side), bg)
+        canvas.paste(crop, (pad_l, pad_t))
+        return canvas
+    if crop.size != (side, side):
+        canvas = Image.new("RGB", (side, side), bg)
+        canvas.paste(crop, (0, 0))
+        return canvas
+    return crop
+
+
+def _build_og_image(logo_rgba):
+    """1200×630 share card with the (tight) logo + brand title."""
+    from PIL import Image, ImageDraw, ImageFont  # type: ignore
+
+    W, H = 1200, 630
+    img = Image.new("RGB", (W, H), "#0F2A4A")
+    draw = ImageDraw.Draw(img)
+    for i in range(H):
+        t = i / H
+        draw.line(
+            [(0, i), (W, i)],
+            fill=(int(15 + t * 8), int(42 + t * 20), int(74 + t * 30)),
+        )
+    draw.rectangle([0, 0, W, 8], fill="#2B7BC4")
+    draw.rectangle([0, H - 8, W, H], fill="#4CC25A")
+    logo_sz = 240
+    logo = logo_rgba.convert("RGBA").resize(
+        (logo_sz, logo_sz), Image.Resampling.LANCZOS
+    )
+    # Soft rounded plate behind logo so it sits on the gradient
+    plate = Image.new("RGBA", (logo_sz + 16, logo_sz + 16), (0, 0, 0, 0))
+    plate_draw = ImageDraw.Draw(plate)
+    plate_draw.rounded_rectangle(
+        [0, 0, logo_sz + 15, logo_sz + 15],
+        radius=28,
+        fill=(10, 18, 30, 220),
+        outline=(76, 194, 90, 90),
+        width=2,
+    )
+    img_rgba = img.convert("RGBA")
+    lx, ly = 72, (H - logo_sz) // 2
+    img_rgba.paste(plate, (lx - 8, ly - 8), plate)
+    img_rgba.paste(logo, (lx, ly), logo)
+    img = img_rgba.convert("RGB")
+    draw = ImageDraw.Draw(img)
+    try:
+        font_lg = ImageFont.truetype(
+            "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 58
+        )
+        font_md = ImageFont.truetype(
+            "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 30
+        )
+    except Exception:
+        font_lg = font_md = ImageFont.load_default()
+    tx = lx + logo_sz + 48
+    draw.text((tx, 210), "Πάμε Κουβά AI", font=font_lg, fill="#F5F9FC")
+    draw.line([(tx, 288), (tx + 420, 288)], fill="#2B7BC4", width=3)
+    draw.text(
+        (tx, 308),
+        "Στατιστικές προτάσεις ποδοσφαίρου",
+        font=font_md,
+        fill="#A8C4DE",
+    )
+    return img
+
+
+def ensure_brand_logo_assets() -> list[str]:
+    """Tight-crop logo-source.jpg → logo.png / favicon.png / og-image.png (idempotent)."""
+    src = SITE_UI_SRC / LOGO_SOURCE
+    if not src.exists():
+        return []
+    try:
+        from PIL import Image  # type: ignore
+    except ImportError:
+        print("warn: Pillow missing — skip brand logo regenerate", file=sys.stderr)
+        return []
+
+    changed: list[str] = []
+    source = Image.open(src)
+    cropped = _tight_square_crop(source, LOGO_CROP_MARGIN)
+    logo = cropped.resize((LOGO_SIZE, LOGO_SIZE), Image.Resampling.LANCZOS).convert(
+        "RGBA"
+    )
+    fav = cropped.resize(
+        (FAVICON_SIZE, FAVICON_SIZE), Image.Resampling.LANCZOS
+    ).convert("RGBA")
+    og = _build_og_image(logo)
+
+    for name, img in (
+        ("logo.png", logo),
+        ("favicon.png", fav),
+        (OG_IMAGE, og),
+    ):
+        dest = SITE_UI_SRC / name
+        if _write_png_if_changed(dest, img):
+            changed.append(f"scripts/site_ui/{name}")
+    return changed
+
+
 def ensure_site_ui_assets() -> list[str]:
     """Copy site-ui CSS/JS/brand assets into assets/ (overwrite = idempotent)."""
     changed: list[str] = []
@@ -1148,55 +1341,6 @@ def ensure_site_ui_assets() -> list[str]:
         if not root_fav.exists() or root_fav.read_bytes() != new_bytes:
             root_fav.write_bytes(new_bytes)
             changed.append("favicon.png")
-    # Fallback OG generation only when source missing from site_ui
-    og_dest = dest_dir / OG_IMAGE
-    if not og_dest.exists() and not (SITE_UI_SRC / OG_IMAGE).exists():
-        try:
-            from PIL import Image, ImageDraw, ImageFont  # type: ignore
-
-            W, H = 1200, 630
-            img = Image.new("RGB", (W, H), "#0F2A4A")
-            draw = ImageDraw.Draw(img)
-            for i in range(H):
-                t = i / H
-                draw.line(
-                    [(0, i), (W, i)],
-                    fill=(int(15 + t * 8), int(42 + t * 20), int(74 + t * 30)),
-                )
-            draw.rectangle([0, 0, W, 8], fill="#2B7BC4")
-            draw.rectangle([0, H - 8, W, H], fill="#4CC25A")
-            logo_path = dest_dir / "logo.png"
-            if logo_path.exists():
-                logo = Image.open(logo_path).convert("RGBA").resize(
-                    (200, 200), Image.Resampling.LANCZOS
-                )
-                img_rgba = img.convert("RGBA")
-                img_rgba.paste(logo, (80, (H - 200) // 2), logo)
-                img = img_rgba.convert("RGB")
-                draw = ImageDraw.Draw(img)
-            try:
-                font_lg = ImageFont.truetype(
-                    "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 58
-                )
-                font_md = ImageFont.truetype(
-                    "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 30
-                )
-            except Exception:
-                font_lg = font_md = ImageFont.load_default()
-            draw.text((340, 210), "Πάμε Κουβά AI", font=font_lg, fill="#F5F9FC")
-            draw.text(
-                (340, 300),
-                "Στατιστικές προτάσεις ποδοσφαίρου",
-                font=font_md,
-                fill="#A8C4DE",
-            )
-            img.save(og_dest, "PNG", optimize=True)
-            changed.append(f"assets/{OG_IMAGE}")
-        except Exception:
-            logo = dest_dir / "logo.png"
-            if logo.exists():
-                shutil.copy2(logo, og_dest)
-                changed.append(f"assets/{OG_IMAGE}")
     return changed
 
 
@@ -1216,7 +1360,7 @@ def _nav_section_for(path: Path) -> str | None:
 
 
 def polish_site_header(soup: BeautifulSoup, path: Path) -> None:
-    """Slim sticky header: logo 40px, brand title, nav + active state, theme toggle."""
+    """Slim sticky header: larger logo, brand title, nav + active state, theme toggle."""
     header = soup.select_one("header.site-header")
     if not header:
         return
@@ -1225,8 +1369,8 @@ def polish_site_header(soup: BeautifulSoup, path: Path) -> None:
         img = brand.find("img", class_="logo")
         if img:
             img["src"] = "/football-picks/assets/logo.png"
-            img["width"] = "40"
-            img["height"] = "40"
+            img["width"] = str(HEADER_LOGO_PX)
+            img["height"] = str(HEADER_LOGO_PX)
             img["alt"] = "Πάμε Κουβά AI"
             img["class"] = ["logo"]
         # Normalize brand text to a single title (logo + name)
@@ -2035,9 +2179,13 @@ def process_file(path: Path) -> bool:
 
 
 def main() -> int:
+    brand_changes = ensure_brand_logo_assets()
+    for rel in brand_changes:
+        print(f"updated {rel}")
     asset_changes = ensure_site_ui_assets()
     for rel in asset_changes:
         print(f"updated {rel}")
+    asset_changes = brand_changes + asset_changes
 
     paths = []
     paths.append(ROOT / "index.html")
