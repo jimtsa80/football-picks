@@ -407,9 +407,10 @@ def build_profit_chart_svg(points: list[tuple[str, float]], soup: BeautifulSoup)
     if not points:
         return None
 
-    # Geometry — taller aspect than published 520×260 so ~390px width stays readable
-    W, H = 640, 420
-    pad_l, pad_r, pad_t, pad_b = 54, 52, 30, 46
+    # Geometry sized for ~390px phones first (user units ≈ CSS px there).
+    # Wider desktops scale the SVG up; cap via CSS max-width so type stays sane.
+    W, H = 390, 300
+    pad_l, pad_r, pad_t, pad_b = 40, 36, 22, 36
     plot_w = W - pad_l - pad_r
     plot_h = H - pad_t - pad_b
 
@@ -443,7 +444,7 @@ def build_profit_chart_svg(points: list[tuple[str, float]], soup: BeautifulSoup)
     svg["viewBox"] = f"0 0 {W} {H}"
     svg["role"] = "img"
     svg["aria-label"] = "Κέρδος ή ζημιά σε μονάδες, αθροιστικά ανά ημέρα"
-    svg["style"] = "color:var(--fg);width:100%;height:auto;display:block;max-width:none"
+    svg["style"] = "color:var(--fg);width:100%;height:auto;display:block"
 
     # Soft band: above zero tint / below zero tint
     zero_y = y_at(0.0)
@@ -465,11 +466,11 @@ def build_profit_chart_svg(points: list[tuple[str, float]], soup: BeautifulSoup)
     svg.append(neg_band)
 
     # Grid + y labels (grid on every tick; labels only on majors to avoid clutter)
-    for idx, t in enumerate(ticks):
+    for t in ticks:
         yy = round(y_at(t), 1)
         is_zero = abs(t) < 1e-9
-        is_end = idx == 0 or idx == len(ticks) - 1
-        is_major = is_zero or is_end or abs(t % 5) < 1e-9
+        # Label 0 and multiples of 5 only (skip ±12,5 next to ±10)
+        is_major = is_zero or abs(t % 5) < 1e-9
         line = soup.new_tag("line")
         line["x1"] = str(pad_l)
         line["x2"] = str(pad_l + plot_w)
@@ -477,41 +478,42 @@ def build_profit_chart_svg(points: list[tuple[str, float]], soup: BeautifulSoup)
         line["y2"] = str(yy)
         if is_zero:
             line["stroke"] = "currentColor"
-            line["stroke-opacity"] = "0.72"
-            line["stroke-width"] = "2.2"
+            line["stroke-opacity"] = "0.75"
+            line["stroke-width"] = "2"
         else:
             line["stroke"] = "currentColor"
-            line["stroke-opacity"] = "0.14" if not is_major else "0.18"
+            line["stroke-opacity"] = "0.14" if not is_major else "0.2"
             line["stroke-width"] = "1"
-            line["stroke-dasharray"] = "4 5"
+            line["stroke-dasharray"] = "3 4"
         svg.append(line)
         if not is_major:
             continue
         lab = soup.new_tag("text")
-        lab["x"] = str(pad_l - 10)
-        lab["y"] = str(yy + 5)
+        lab["x"] = str(pad_l - 8)
+        lab["y"] = str(yy + 4)
         lab["text-anchor"] = "end"
-        # font-size controlled in CSS (px) so mobile stays readable when SVG scales
         lab["class"] = "rec-chart-axis"
+        lab["font-size"] = "12"
         lab["font-weight"] = "700" if is_zero else "600"
         lab["fill"] = "currentColor"
-        lab["fill-opacity"] = "0.92" if is_zero else "0.82"
+        lab["fill-opacity"] = "0.95" if is_zero else "0.85"
         lab.string = _fmt_axis_tick(t)
         svg.append(lab)
 
     # X labels — start marker + non-overlapping dates
     date_labels = ["αρχή"] + [lab for lab, _ in points]
     date_xs = [c[0] for c in coords]
-    # ~72 units ≈ readable gap at font-size 15
-    for xx, text in _pick_x_labels(date_labels, date_xs, min_gap=72):
+    # ~48 units ≈ readable gap at font-size 12 in a 390-wide viewBox
+    for xx, text in _pick_x_labels(date_labels, date_xs, min_gap=48):
         lab = soup.new_tag("text")
         lab["x"] = f"{xx:.1f}"
-        lab["y"] = str(H - 14)
+        lab["y"] = str(H - 12)
         lab["text-anchor"] = "middle"
         lab["class"] = "rec-chart-axis"
+        lab["font-size"] = "12"
         lab["font-weight"] = "600"
         lab["fill"] = "currentColor"
-        lab["fill-opacity"] = "0.82"
+        lab["fill-opacity"] = "0.85"
         lab.string = text
         svg.append(lab)
 
@@ -526,7 +528,7 @@ def build_profit_chart_svg(points: list[tuple[str, float]], soup: BeautifulSoup)
         seg["y2"] = f"{y2:.1f}"
         rising = v2 >= coords[i - 1][2]
         seg["stroke"] = "var(--ok)" if rising else "var(--bad)"
-        seg["stroke-width"] = "4.5"
+        seg["stroke-width"] = "3.2"
         seg["stroke-linecap"] = "round"
         seg["stroke-linejoin"] = "round"
         svg.append(seg)
@@ -540,14 +542,14 @@ def build_profit_chart_svg(points: list[tuple[str, float]], soup: BeautifulSoup)
         circ["cx"] = f"{xx:.1f}"
         circ["cy"] = f"{yy:.1f}"
         is_last = i == len(coords) - 1
-        circ["r"] = "7" if is_last else "5"
+        circ["r"] = "5" if is_last else "3.6"
         # Final marker: P/L sign; intermediates: segment direction
         if is_last:
             circ["fill"] = "var(--ok)" if val >= 0 else "var(--bad)"
         else:
             circ["fill"] = "var(--ok)" if rising else "var(--bad)"
         circ["stroke"] = "var(--card)"
-        circ["stroke-width"] = "2.2"
+        circ["stroke-width"] = "1.6"
         title = soup.new_tag("title")
         title.string = f"{label}: {_fmt_greek_units(val)} μονάδες"
         circ.append(title)
@@ -557,19 +559,20 @@ def build_profit_chart_svg(points: list[tuple[str, float]], soup: BeautifulSoup)
     last_x, last_y, last_v, _ = coords[-1]
     end = soup.new_tag("text")
     end["class"] = "rec-chart-end"
+    end["font-size"] = "14"
     end["font-weight"] = "750"
     end["fill"] = "var(--ok)" if last_v >= 0 else "var(--bad)"
     label_txt = f"{_fmt_greek_units(last_v)} μον."
     # Prefer above the point when there is room; else below; keep inside plot
-    above = last_y - pad_t > 32
-    end_y = (last_y - 18) if above else (last_y + 26)
+    above = last_y - pad_t > 24
+    end_y = (last_y - 12) if above else (last_y + 18)
     # If near the right edge, anchor end and shift left of the point
-    if last_x > pad_l + plot_w * 0.72:
+    if last_x > pad_l + plot_w * 0.7:
         end["text-anchor"] = "end"
-        end["x"] = f"{last_x - 12:.1f}"
+        end["x"] = f"{last_x - 8:.1f}"
     else:
         end["text-anchor"] = "start"
-        end["x"] = f"{last_x + 12:.1f}"
+        end["x"] = f"{last_x + 8:.1f}"
     end["y"] = f"{end_y:.1f}"
     end.string = label_txt
     svg.append(end)
@@ -875,13 +878,7 @@ def ensure_chart_css(css_path: Path) -> bool:
         ".rec-chart{background:var(--card);border:1px solid var(--line);"
         "border-radius:var(--radius);padding:14px 12px 10px;"
         "box-shadow:var(--card-shadow);margin:12px 0 16px}\n"
-        ".rec-chart svg{display:block;width:100%;max-width:none;height:auto;margin:0}\n"
-        ".rec-chart svg text.rec-chart-axis{font-size:13px}\n"
-        ".rec-chart svg text.rec-chart-end{font-size:15px;font-weight:750}\n"
-        "@media (min-width:700px){\n"
-        "  .rec-chart svg text.rec-chart-axis{font-size:14px}\n"
-        "  .rec-chart svg text.rec-chart-end{font-size:16px}\n"
-        "}\n"
+        ".rec-chart svg{display:block;width:100%;max-width:560px;height:auto;margin:0 auto}\n"
         "@media (max-width:560px){.rec-chart{padding:12px 6px 8px}}"
     )
     pattern = re.compile(
