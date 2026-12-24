@@ -3,19 +3,26 @@
 
 Does NOT change content/posts/*.json picks, odds, or content/record.json results.
 Rewrites HTML/CSS presentation: commercial labels, empty sections, record page
-clarity, Greek decimal commas, and small UX cleanups.
+clarity, Greek decimal commas, match-center cards, tabs, analytics KPIs,
+theme-ready UI assets, and Open Graph / share meta.
 """
 
 from __future__ import annotations
 
 import math
 import re
+import shutil
 import sys
 from pathlib import Path
 
 from bs4 import BeautifulSoup, NavigableString, Comment
 
 ROOT = Path(__file__).resolve().parents[1]
+SITE_UI_SRC = Path(__file__).resolve().parent / "site_ui"
+SITE_BASE = "https://jimtsa80.github.io/football-picks"
+ASSET_CSS = "site-ui.css"
+ASSET_JS = "site-ui.js"
+OG_IMAGE = "og-image.png"
 
 LABEL_MAP = {
     "Καλύτερη της ημέρας – όχι value": "Κορυφαία της ημέρας",
@@ -118,9 +125,28 @@ def polish_text_nodes(soup: BeautifulSoup) -> None:
              "Είναι ιστορικό μοτίβο από τη λίγκα."),
             ("Καλύτερη της ημέρας – όχι value", "Κορυφαία της ημέρας"),
             ("Καλύτερη της ημέρας - όχι value", "Κορυφαία της ημέρας"),
+            ("οπότε δεν είναι value. ", ""),
+            ("οπότε δεν είναι value· ", "· "),
+            ("οπότε δεν είναι value: ", ": "),
+            ("άρα δεν είναι value. ", ""),
+            ("άρα δεν είναι value — ", "— "),
+            ("άρα δεν είναι value, ", ""),
+            (": δεν είναι value. ", ". "),
+            (": δεν είναι value, μόνο για ενημέρωση. ", ". "),
+            ("δεν είναι value, αφού ", "αφού "),
+            ("Παρ' όλα αυτά, δεν είναι value, ", "Παρ' όλα αυτά, "),
+            ("Παρ' όλα αυτά, αφού η απόδοση", "Η απόδοση"),
         ]
         for a, b in soft_pairs:
             new = new.replace(a, b)
+        # Generic leftover softener (keeps odds/picks untouched)
+        new = re.sub(
+            r"(?i)(?:,?\s*)(?:οπότε|άρα)?\s*δεν είναι value(?:\s*[—\-–:,·])?\s*",
+            " ",
+            new,
+        )
+        new = re.sub(r"\s{2,}", " ", new)
+        new = re.sub(r"\s+([.,·;:])", r"\1", new)
         # Light cleanup of leftover "Δεν προτείνουμε επίσης..." editorial asides
         new = new.replace(" Δεν προτείνουμε επίσης ", " Επίσης σημειώνουμε ")
         new = new.replace("αλλά δεν την προτείνουμε.", "αλλά μένει οριακή.")
@@ -550,6 +576,8 @@ def build_profit_chart_svg(points: list[tuple[str, float]], soup: BeautifulSoup)
             circ["fill"] = "var(--ok)" if rising else "var(--bad)"
         circ["stroke"] = "var(--card)"
         circ["stroke-width"] = "1.6"
+        circ["data-date"] = label or ""
+        circ["data-units"] = _fmt_greek_units(val)
         title = soup.new_tag("title")
         title.string = f"{label}: {_fmt_greek_units(val)} μονάδες"
         circ.append(title)
@@ -901,6 +929,758 @@ def ensure_chart_css(css_path: Path) -> bool:
     return True
 
 
+def _page_url(path: Path) -> str:
+    rel = path.relative_to(ROOT).as_posix()
+    if rel == "index.html":
+        return f"{SITE_BASE}/"
+    if rel.endswith("/index.html"):
+        return f"{SITE_BASE}/{rel[: -len('index.html')]}"
+    return f"{SITE_BASE}/{rel}"
+
+
+def ensure_site_ui_assets() -> list[str]:
+    """Copy site-ui CSS/JS into assets/ (overwrite = idempotent content)."""
+    changed: list[str] = []
+    dest_dir = ROOT / "assets"
+    dest_dir.mkdir(parents=True, exist_ok=True)
+    for name in (ASSET_CSS, ASSET_JS):
+        src = SITE_UI_SRC / name
+        if not src.exists():
+            continue
+        dest = dest_dir / name
+        new_bytes = src.read_bytes()
+        if dest.exists() and dest.read_bytes() == new_bytes:
+            continue
+        dest.write_bytes(new_bytes)
+        changed.append(f"assets/{name}")
+    # Ensure OG image exists (do not overwrite a newer custom file if identical skip)
+    og_src_note = ROOT / "assets" / OG_IMAGE
+    if not og_src_note.exists():
+        # Best-effort regenerate via logo pad if Pillow available
+        try:
+            from PIL import Image, ImageDraw, ImageFont  # type: ignore
+
+            W, H = 1200, 630
+            img = Image.new("RGB", (W, H), "#0F2A4A")
+            draw = ImageDraw.Draw(img)
+            for i in range(H):
+                t = i / H
+                draw.line(
+                    [(0, i), (W, i)],
+                    fill=(int(15 + t * 8), int(42 + t * 20), int(74 + t * 30)),
+                )
+            draw.rectangle([0, 0, W, 8], fill="#2B7BC4")
+            draw.rectangle([0, H - 8, W, H], fill="#F28C28")
+            logo_path = ROOT / "assets" / "logo.png"
+            if logo_path.exists():
+                logo = Image.open(logo_path).convert("RGBA").resize(
+                    (160, 160), Image.Resampling.LANCZOS
+                )
+                pad = Image.new("RGBA", (180, 180), (255, 255, 255, 255))
+                pad.paste(logo, (10, 10), logo)
+                img.paste(pad, (80, (H - 180) // 2), pad)
+            try:
+                font_lg = ImageFont.truetype(
+                    "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 64
+                )
+                font_md = ImageFont.truetype(
+                    "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 32
+                )
+            except Exception:
+                font_lg = font_md = ImageFont.load_default()
+            draw.text((300, 200), "Πάμε Κουβά AI", font=font_lg, fill="#F5F9FC")
+            draw.text(
+                (300, 290),
+                "Στατιστικές προτάσεις ποδοσφαίρου",
+                font=font_md,
+                fill="#A8C4DE",
+            )
+            img.save(og_src_note, "PNG", optimize=True)
+            changed.append(f"assets/{OG_IMAGE}")
+        except Exception:
+            # Fall back: copy logo as og-image if generation fails
+            logo = ROOT / "assets" / "logo.png"
+            if logo.exists():
+                shutil.copy2(logo, og_src_note)
+                changed.append(f"assets/{OG_IMAGE}")
+    return changed
+
+
+def ensure_asset_links(soup: BeautifulSoup) -> None:
+    head = soup.find("head")
+    if not head:
+        return
+    css_href = f"/football-picks/assets/{ASSET_CSS}"
+    js_src = f"/football-picks/assets/{ASSET_JS}"
+    if not head.find("link", href=css_href):
+        link = soup.new_tag("link", href=css_href, rel="stylesheet")
+        # After main style.css when present
+        main_css = head.find("link", href="/football-picks/style.css")
+        if main_css:
+            main_css.insert_after(link)
+        else:
+            head.append(link)
+    # Defer UI script once at end of body
+    body = soup.find("body")
+    if body and not body.find("script", src=js_src):
+        script = soup.new_tag("script", src=js_src, defer=True)
+        body.append(script)
+
+
+def _fact_dd(card, label: str):
+    for fact in card.select(".facts .fact"):
+        dt = fact.find("dt")
+        dd = fact.find("dd")
+        if dt and dd and dt.get_text(strip=True) == label:
+            return dd
+    return None
+
+
+def _parse_form_dots(form_text: str) -> list[str] | None:
+    """Build up to 5 W/D/L dots from first '(W-D-L)' in form line."""
+    if not form_text:
+        return None
+    m = re.search(r"\((\d+)\s*[-–]\s*(\d+)\s*[-–]\s*(\d+)\)", form_text)
+    if not m:
+        return None
+    w, d, l = int(m.group(1)), int(m.group(2)), int(m.group(3))
+    dots: list[str] = (["w"] * w) + (["d"] * d) + (["l"] * l)
+    if not dots:
+        return None
+    if len(dots) > 5:
+        dots = dots[:5]
+    while len(dots) < 5:
+        dots.append("na")
+    return dots
+
+
+def _card_cats(card, section) -> list[str]:
+    cats: list[str] = []
+    classes = (section.get("class") if section is not None else None) or []
+    class_set = set(classes)
+    data_sec = (card.get("data-section") or "").lower()
+    if "sec-board_top" in class_set:
+        cats.append("top")
+    if (
+        "sec-board_points" in class_set
+        or "sec-points" in class_set
+        or data_sec == "points"
+    ):
+        cats.append("points")
+    if (
+        "sec-board_goals" in class_set
+        or "sec-goals" in class_set
+        or data_sec == "goals"
+    ):
+        cats.append("goals")
+    if section is not None and section.name == "details" and "legacy" in class_set:
+        cats.append("fun2")
+    # Board top cards also belong to their market tab via data-section
+    if "top" in cats and data_sec in {"points", "goals"} and data_sec not in cats:
+        cats.append(data_sec)
+    # Dedupe preserve order
+    seen = set()
+    out = []
+    for c in cats:
+        if c not in seen:
+            seen.add(c)
+            out.append(c)
+    return out or (["points"] if data_sec == "points" else ["goals"] if data_sec == "goals" else [])
+
+
+def enhance_match_cards(soup: BeautifulSoup) -> None:
+    """Match-center chrome: league/time pill, odds badge, prob bar, form dots."""
+    boards = soup.select("#picksBoard, main")
+    cards = soup.select("article.card")
+    for card in cards:
+        if "empty" in (card.get("class") or []):
+            continue
+        # Strip previous polish chrome for idempotency
+        for old_body in list(card.find_all("div", class_="mc-body", recursive=False)):
+            old_body.unwrap()
+        for old in card.select(".mc-top, .mc-pickrow, .mc-stats"):
+            old.decompose()
+        classes = [c for c in (card.get("class") or []) if c != "mc-card"]
+        classes.append("mc-card")
+        card["class"] = classes
+
+        section = card.find_parent(["section", "details"])
+        cats = _card_cats(card, section)
+        if cats:
+            card["data-cat"] = " ".join(cats)
+
+        # League + kickoff from card-sub
+        sub = card.select_one(".card-sub")
+        time_el = sub.find("time") if sub else None
+        league = ""
+        if sub:
+            raw_sub = sub.get_text(" ", strip=True)
+            # "21:30 · Δευτέρα 21/12 · Segunda División"
+            parts = [p.strip() for p in re.split(r"\s*[·|]\s*", raw_sub) if p.strip()]
+            if parts:
+                league = parts[-1]
+                if time_el and parts[0] == time_el.get_text(strip=True) and len(parts) > 1:
+                    # last non-date-ish token
+                    for p in reversed(parts):
+                        if p != time_el.get_text(strip=True) and not re.match(
+                            r"^(Δευτέρα|Τρίτη|Τετάρτη|Πέμπτη|Παρασκευή|Σάββατο|Κυριακή)",
+                            p,
+                        ):
+                            league = p
+                            break
+
+        sel_dd = _fact_dd(card, "Επιλογή")
+        odds_dd = _fact_dd(card, "Απόδοση")
+        fair_dd = _fact_dd(card, "Δίκαιη")
+        form_dd = _fact_dd(card, "Φόρμα (τελ. 5)")
+
+        sel_txt = sel_dd.get_text(" ", strip=True) if sel_dd else ""
+        odds_txt = odds_dd.get_text(" ", strip=True) if odds_dd else ""
+        if odds_txt and not odds_txt.startswith("@"):
+            odds_disp = f"@{greek_decimals(odds_txt)}"
+        else:
+            odds_disp = greek_decimals(odds_txt) if odds_txt else ""
+
+        # Probability from data-prob or fair "(45%)"
+        prob = None
+        if card.get("data-prob"):
+            try:
+                prob = float(card["data-prob"])
+            except ValueError:
+                prob = None
+        if prob is None and fair_dd:
+            m = re.search(r"\((\d+(?:[.,]\d+)?)\s*%\)", fair_dd.get_text())
+            if m:
+                prob = float(m.group(1).replace(",", ".")) / 100.0
+
+        form_text = form_dd.get_text(" ", strip=True) if form_dd else ""
+        dots = _parse_form_dots(form_text)
+
+        # Build mc-top rail
+        top = soup.new_tag("div")
+        top["class"] = ["mc-top"]
+        pill = soup.new_tag("span")
+        pill["class"] = ["mc-pill"]
+        if league:
+            lg = soup.new_tag("span")
+            lg["class"] = ["mc-league"]
+            lg.string = league
+            pill.append(lg)
+        if time_el is not None:
+            tclone = soup.new_tag("time")
+            if time_el.get("datetime"):
+                tclone["datetime"] = time_el["datetime"]
+            tclone.string = time_el.get_text(strip=True)
+            if league:
+                pill.append(" ")
+            pill.append(tclone)
+        if league or time_el is not None:
+            top.append(pill)
+        if odds_disp:
+            ob = soup.new_tag("span")
+            ob["class"] = ["mc-odds-pill"]
+            ob.string = odds_disp
+            top.append(ob)
+
+        head = card.select_one("header.card-head")
+        if head:
+            head.insert_before(top)
+        else:
+            card.insert(0, top)
+
+        # Selection row under title
+        if sel_txt:
+            pickrow = soup.new_tag("div")
+            pickrow["class"] = ["mc-pickrow"]
+            sel = soup.new_tag("span")
+            sel["class"] = ["mc-sel"]
+            sel.string = greek_decimals(sel_txt)
+            pickrow.append(sel)
+            insert_after = head if head else top
+            # Prefer after badges if present
+            badges = card.select_one(".badges")
+            if badges:
+                badges.insert_after(pickrow)
+            else:
+                insert_after.insert_after(pickrow)
+
+        # Stats: probability + form
+        if prob is not None or dots is not None:
+            stats = soup.new_tag("div")
+            stats["class"] = ["mc-stats"]
+            if prob is not None:
+                pct = max(0.0, min(1.0, prob)) * 100.0
+                pct_label = f"{pct:.0f}".replace(".", ",") + "%"
+                block = soup.new_tag("div")
+                block["class"] = ["mc-prob"]
+                lab = soup.new_tag("div")
+                lab["class"] = ["mc-prob-label"]
+                lab.append("Πιθανότητα")
+                val = soup.new_tag("span")
+                val["class"] = ["mc-prob-val"]
+                val.string = pct_label
+                lab.append(val)
+                block.append(lab)
+                bar = soup.new_tag("div")
+                bar["class"] = ["mc-bar"]
+                bar["aria-hidden"] = "true"
+                fill = soup.new_tag("i")
+                fill["style"] = f"width:{pct:.1f}%"
+                bar.append(fill)
+                block.append(bar)
+                stats.append(block)
+            if dots is not None:
+                form_box = soup.new_tag("div")
+                form_box["class"] = ["mc-form"]
+                form_box["title"] = form_text[:180] if form_text else "Φόρμα τελευταίων 5"
+                fl = soup.new_tag("span")
+                fl["class"] = ["mc-form-label"]
+                fl.string = "Φόρμα 5"
+                form_box.append(fl)
+                dots_el = soup.new_tag("span")
+                dots_el["class"] = ["mc-dots"]
+                dots_el["aria-label"] = "Φόρμα τελευταίων 5 αγώνων"
+                for kind in dots:
+                    dot = soup.new_tag("i")
+                    dot["class"] = [kind]
+                    dots_el.append(dot)
+                form_box.append(dots_el)
+                stats.append(form_box)
+            elif form_text and "μη διαθέσιμ" not in form_text.lower() and "δεν υπάρχουν" not in form_text.lower():
+                # status-only indicator (agrees / disagrees) without W-D-L
+                form_box = soup.new_tag("div")
+                form_box["class"] = ["mc-form"]
+                form_box["title"] = form_text[:180]
+                fl = soup.new_tag("span")
+                fl["class"] = ["mc-form-label"]
+                fl.string = "Φόρμα 5"
+                form_box.append(fl)
+                dots_el = soup.new_tag("span")
+                dots_el["class"] = ["mc-dots"]
+                for _ in range(5):
+                    dot = soup.new_tag("i")
+                    dot["class"] = ["na"]
+                    dots_el.append(dot)
+                form_box.append(dots_el)
+                stats.append(form_box)
+
+            # Insert before facts or after pickrow
+            facts = card.select_one("dl.facts")
+            pickrow = card.select_one(".mc-pickrow")
+            if facts:
+                facts.insert_before(stats)
+            elif pickrow:
+                pickrow.insert_after(stats)
+            elif head:
+                head.insert_after(stats)
+
+        # Wrap everything after .mc-top in .mc-body for padding (idempotent)
+        for old_body in list(card.find_all("div", class_="mc-body", recursive=False)):
+            old_body.unwrap()
+        top_el = None
+        for ch in card.find_all("div", recursive=False):
+            if "mc-top" in (ch.get("class") or []):
+                top_el = ch
+                break
+        body = soup.new_tag("div")
+        body["class"] = ["mc-body"]
+        for child in list(card.contents):
+            if child is top_el:
+                continue
+            if isinstance(child, NavigableString) and not str(child).strip():
+                continue
+            body.append(child.extract())
+        if body.contents:
+            if top_el:
+                top_el.insert_after(body)
+            else:
+                card.append(body)
+
+
+def ensure_pick_tabs(soup: BeautifulSoup) -> None:
+    """Pill tabs for pick categories; hidden when the day has no picks."""
+    board = soup.find(id="picksBoard")
+    if not board:
+        return
+    # Fun 2 lives as a sibling after #picksBoard in generated HTML — fold into board
+    # so category tabs can show/hide it with the same data-tab rules.
+    for sib in list(board.find_next_siblings()):
+        if getattr(sib, "name", None) == "details" and "legacy" in (sib.get("class") or []):
+            board.append(sib.extract())
+        elif getattr(sib, "name", None) in {"section", "div", "details"}:
+            break
+        elif getattr(sib, "name", None) is not None:
+            break
+
+    # Remove previous tabs (idempotent rebuild)
+    for old in soup.select(".pick-tabs"):
+        old.decompose()
+
+    counts = {
+        "all": 0,
+        "top": 0,
+        "points": 0,
+        "goals": 0,
+        "fun2": 0,
+    }
+    real_cards = [
+        c
+        for c in board.select("article.card")
+        if "empty" not in (c.get("class") or [])
+    ]
+    counts["all"] = len(real_cards)
+    if counts["all"] == 0:
+        return  # empty day — no tabs
+
+    for sec in board.select("section.sec-board_top"):
+        counts["top"] += len(
+            [c for c in sec.select("article.card") if "empty" not in (c.get("class") or [])]
+        )
+    for sec in board.select("section.sec-board_points, section.sec-points"):
+        counts["points"] += len(
+            [c for c in sec.select("article.card") if "empty" not in (c.get("class") or [])]
+        )
+    for sec in board.select("section.sec-board_goals, section.sec-goals"):
+        counts["goals"] += len(
+            [c for c in sec.select("article.card") if "empty" not in (c.get("class") or [])]
+        )
+    for det in board.select("details.legacy"):
+        counts["fun2"] += len(
+            [c for c in det.select("article.card") if "empty" not in (c.get("class") or [])]
+        )
+    # Market tab counts from data-cat (Κορυφαίες that are points/goals count here too;
+    # Fun 2-only cards stay on the Fun 2 tab only)
+    def _market_cats(card) -> list[str]:
+        cats = (card.get("data-cat") or "").split()
+        if "fun2" in cats and "top" not in cats:
+            return []
+        return cats
+
+    counts["points"] = sum(1 for c in real_cards if "points" in _market_cats(c))
+    counts["goals"] = sum(1 for c in real_cards if "goals" in _market_cats(c))
+
+    labels = [
+        ("all", "Όλα"),
+        ("top", "Κορυφαίες"),
+        ("points", "Σημεία"),
+        ("goals", "Γκολ"),
+        ("fun2", "Fun 2"),
+    ]
+    visible = [(k, lab) for k, lab in labels if k == "all" or counts.get(k, 0) > 0]
+    # Only "Όλα" → no need for tabs
+    if len(visible) <= 1:
+        return
+
+    nav = soup.new_tag("div")
+    nav["class"] = ["pick-tabs"]
+    nav["role"] = "tablist"
+    nav["aria-label"] = "Φίλτρο κατηγοριών"
+    for key, lab in visible:
+        btn = soup.new_tag("button")
+        btn["type"] = "button"
+        btn["class"] = ["pick-tab"]
+        btn["role"] = "tab"
+        btn["data-tab"] = key
+        btn["aria-selected"] = "true" if key == "all" else "false"
+        btn.append(lab)
+        n = soup.new_tag("span")
+        n["class"] = ["n"]
+        n.string = str(counts.get(key, 0) if key != "all" else counts["all"])
+        btn.append(n)
+        nav.append(btn)
+
+    # Place before board (after sort-bar when present)
+    sort_bar = soup.select_one(".sort-bar")
+    if sort_bar:
+        sort_bar.insert_after(nav)
+    else:
+        board.insert_before(nav)
+    board["data-tab"] = "all"
+
+
+def enhance_record_analytics(soup: BeautifulSoup) -> None:
+    """KPI tiles, recent-result filters, chart tip shell on Ρεκόρ page."""
+    main = soup.find("main")
+    if not main:
+        return
+    h1 = main.find("h1")
+    if not h1 or h1.get_text(strip=True) != "Ρεκόρ":
+        return
+
+    # —— KPI strip from existing rec-cards + category table ——
+    for old in main.select(".rec-kpi"):
+        old.decompose()
+
+    hit = units = roi = None
+    cards = main.select_one(".rec-cards")
+    if cards:
+        for box in cards.find_all("div", recursive=False):
+            label = (box.find("span").get_text(strip=True) if box.find("span") else "")
+            b = box.find("b")
+            if not b:
+                continue
+            val = b.get_text(strip=True)
+            cls = b.get("class") or []
+            if "επιτυχίας" in label.lower():
+                hit = (val, cls)
+            elif "κέρδος" in label.lower() or "ζημιά" in label.lower():
+                units = (val, cls)
+            elif label.strip().upper() == "ROI" or label.strip() == "ROI":
+                roi = (val, cls)
+
+    top_cat = None
+    points_mkt = None
+    for table in main.select("table.rec-tab"):
+        for tr in table.select("tr"):
+            tds = tr.find_all("td")
+            if len(tds) < 5:
+                continue
+            name = (tds[0].find("b") or tds[0]).get_text(strip=True)
+            success = tds[2].get_text(strip=True)
+            roi_txt = tds[4].get_text(strip=True)
+            if name in {"Κορυφαίες της ημέρας", "Ευκαιρία της ημέρας"} and top_cat is None:
+                top_cat = (success, roi_txt)
+            if name == "Σημεία" and points_mkt is None:
+                points_mkt = (success, roi_txt)
+
+    kpi = soup.new_tag("div")
+    kpi["class"] = ["rec-kpi"]
+    kpi["aria-label"] = "Βασικοί δείκτες"
+
+    def add_rk(label: str, value: str, sub: str = "", kind: str = "", bcls=None):
+        div = soup.new_tag("div")
+        classes = ["rk"]
+        if kind:
+            classes.append(kind)
+        div["class"] = classes
+        sp = soup.new_tag("span")
+        sp.string = label
+        div.append(sp)
+        b = soup.new_tag("b")
+        if bcls:
+            b["class"] = list(bcls)
+        b.string = greek_decimals(value)
+        div.append(b)
+        if sub:
+            sm = soup.new_tag("small")
+            sm.string = greek_decimals(sub)
+            div.append(sm)
+        kpi.append(div)
+
+    if hit:
+        add_rk("Επιτυχία", hit[0], "σύνολο εκκαθαρισμένων", "rk-ok" if hit[0].rstrip("%").replace(",", ".").isdigit() and float(hit[0].rstrip("%").replace(",", ".")) >= 55 else "", hit[1])
+    if top_cat:
+        add_rk(
+            "Κορυφαίες της ημέρας",
+            top_cat[0],
+            f"ROI {top_cat[1]}",
+            "rk-hot",
+            ["pos"] if top_cat[1].startswith("+") else (["neg"] if top_cat[1].startswith("-") else None),
+        )
+    if points_mkt:
+        add_rk(
+            "Σημεία",
+            points_mkt[0],
+            f"ROI {points_mkt[1]}",
+            "rk-ok" if points_mkt[1].startswith("+") else "",
+            ["pos"] if points_mkt[1].startswith("+") else (["neg"] if points_mkt[1].startswith("-") else None),
+        )
+    if roi:
+        kind = "rk-ok" if (roi[1] and "pos" in roi[1]) or (roi[0].startswith("+")) else "rk-bad"
+        add_rk("ROI", roi[0], "flat 1 μονάδα", kind, roi[1])
+    elif units:
+        kind = "rk-ok" if (units[1] and "pos" in units[1]) or units[0].startswith("+") else "rk-bad"
+        add_rk("Κέρδος / ζημιά", units[0], "μονάδες", kind, units[1])
+
+    if kpi.find("div") and cards:
+        cards.insert_before(kpi)
+
+    # —— Chart tip shell ——
+    wrap = main.select_one("div.rec-chart")
+    if wrap and not wrap.select_one(".chart-tip"):
+        tip = soup.new_tag("div")
+        tip["class"] = ["chart-tip"]
+        tip["role"] = "tooltip"
+        d = soup.new_tag("span")
+        d["class"] = ["d"]
+        tip.append(d)
+        b = soup.new_tag("b")
+        b["class"] = ["u"]
+        tip.append(b)
+        wrap.append(tip)
+
+    # —— Recent filters ——
+    for old in main.select(".rec-filters"):
+        old.decompose()
+    recent_h2 = None
+    for h2 in main.find_all("h2"):
+        if h2.get_text(strip=True) == "Τελευταία αποτελέσματα":
+            recent_h2 = h2
+            break
+    if not recent_h2:
+        return
+
+    # Annotate list items
+    # Find the first ul.rec-list after the heading (skip details/older)
+    list_el = None
+    for sib in recent_h2.find_all_next():
+        if getattr(sib, "name", None) == "ul" and "rec-list" in (sib.get("class") or []):
+            list_el = sib
+            break
+        if getattr(sib, "name", None) == "h2":
+            break
+    if not list_el:
+        return
+
+    list_el["data-rec-filterable"] = "1"
+    list_el["data-filter"] = "all"
+    for li in list_el.find_all("li", recursive=False):
+        tags: list[str] = []
+        d = li.select_one("span.d")
+        dtxt = d.get_text(" ", strip=True).lower() if d else ""
+        ic = li.select_one("span.ic")
+        ial = (ic.get("aria-label") or ic.get_text() if ic else "") or ""
+        if "κερδ" in ial.lower() or "✅" in (ic.get_text() if ic else ""):
+            tags.append("won")
+        if "χαμ" in ial.lower() or "❌" in (ic.get_text() if ic else "") or "✗" in (ic.get_text() if ic else ""):
+            tags.append("lost")
+        # Category heuristics from .d chip
+        if any(x in dtxt for x in ("value", "σημεία", "κορυφα", "ευκαιρ", "1", "χ2", "άσος")):
+            # Prefer market from selection text
+            pass
+        sel = li.select_one(".rec-sel")
+        sel_t = (sel.get_text(" ", strip=True) if sel else "").lower()
+        goals_kw = ("γκολ", "over", "under", "gg", "ng", "και τα δύο", "δεν σκοράρ")
+        points_kw = ("νίκη", "ισοπαλία", "διπλή", "γηπεδούχ", "φιλοξενούμ", "(1)", "(2)", "(χ)", "1χ", "χ2")
+        if any(k in sel_t for k in goals_kw) or "γκολ" in dtxt:
+            tags.append("goals")
+        elif any(k in sel_t for k in points_kw) or "σημεία" in dtxt or "value" in dtxt:
+            tags.append("points")
+        else:
+            # Fun2 / other → treat as points-ish for filter breadth; still show under Όλα
+            if "fun" in dtxt or "μοτίβο" in dtxt:
+                tags.append("points")
+            else:
+                tags.append("points")
+        li["data-rf"] = " ".join(dict.fromkeys(tags))
+
+    bar = soup.new_tag("div")
+    bar["class"] = ["rec-filters"]
+    bar["role"] = "group"
+    bar["aria-label"] = "Φίλτρο αποτελεσμάτων"
+    for key, lab in (
+        ("all", "Όλα"),
+        ("points", "Σημεία"),
+        ("goals", "Γκολ"),
+        ("won", "Κερδισμένα"),
+        ("lost", "Χαμένα"),
+    ):
+        btn = soup.new_tag("button")
+        btn["type"] = "button"
+        btn["class"] = ["rec-fbtn"]
+        btn["data-filter"] = key
+        btn["aria-pressed"] = "true" if key == "all" else "false"
+        btn.string = lab
+        bar.append(btn)
+
+    # Insert after help note if present, else after h2
+    note = recent_h2.find_next_sibling("p")
+    if note and "rec-help" in (note.get("class") or []):
+        note.insert_after(bar)
+    else:
+        recent_h2.insert_after(bar)
+
+
+def ensure_share_meta(soup: BeautifulSoup, path: Path) -> None:
+    """Absolute OG + Twitter Card tags on every page."""
+    head = soup.find("head")
+    if not head:
+        return
+    page_url = _page_url(path)
+    title_el = head.find("title")
+    title = title_el.get_text(strip=True) if title_el else "Πάμε Κουβά AI"
+    desc_el = head.find("meta", attrs={"name": "description"})
+    desc = desc_el.get("content") if desc_el else ""
+    if not desc:
+        desc = "Στατιστικές προτάσεις ποδοσφαίρου με επαληθευμένο ρεκόρ."
+    # Soften empty-day OG description if still raw
+    if "δεν βρήκε σήμερα αρκετό πλεονέκτημα" in desc:
+        desc = EMPTY_DAY_LEDE
+        if desc_el:
+            desc_el["content"] = desc
+
+    og_image = f"{SITE_BASE}/assets/{OG_IMAGE}"
+    # Prefer existing og:title content when present
+    existing_og_title = head.find("meta", attrs={"property": "og:title"})
+    og_title = existing_og_title.get("content") if existing_og_title else title
+
+    def upsert(prop: str | None = None, name: str | None = None, content: str = ""):
+        attrs = {}
+        if prop:
+            attrs["property"] = prop
+        if name:
+            attrs["name"] = name
+        tag = head.find("meta", attrs=attrs)
+        if tag:
+            tag["content"] = content
+        else:
+            tag = soup.new_tag("meta")
+            if prop:
+                tag["property"] = prop
+            if name:
+                tag["name"] = name
+            tag["content"] = content
+            head.append(tag)
+
+    upsert(prop="og:title", content=og_title)
+    upsert(prop="og:description", content=desc)
+    upsert(prop="og:type", content="article" if "/posts/" in page_url or "/match/" in page_url else "website")
+    upsert(prop="og:url", content=page_url)
+    upsert(prop="og:image", content=og_image)
+    upsert(prop="og:locale", content="el_GR")
+    upsert(prop="og:site_name", content="Πάμε Κουβά AI")
+    upsert(name="twitter:card", content="summary_large_image")
+    upsert(name="twitter:title", content=og_title)
+    upsert(name="twitter:description", content=desc)
+    upsert(name="twitter:image", content=og_image)
+
+
+def ensure_copy_link(soup: BeautifulSoup, path: Path) -> None:
+    """Subtle Copy-link control near the page title / lede."""
+    main = soup.find("main")
+    if not main:
+        return
+    for old in main.select(".share-row"):
+        old.decompose()
+    # Skip pure 404-ish
+    if path.name == "404.html":
+        return
+    url = _page_url(path)
+    row = soup.new_tag("div")
+    row["class"] = ["share-row"]
+    btn = soup.new_tag("button")
+    btn["type"] = "button"
+    btn["class"] = ["share-copy"]
+    btn["data-url"] = url
+    btn["aria-label"] = "Αντιγραφή συνδέσμου σελίδας"
+    btn.string = "Αντιγραφή συνδέσμου"
+    row.append(btn)
+
+    # Prefer after first h1 in main, else after hero, else top
+    h1 = main.find("h1")
+    hero = main.select_one("section.hero")
+    if h1:
+        # On home, h1 is inside hero — place after hero section
+        if hero and h1 in hero.descendants:
+            hero.insert_after(row)
+        else:
+            h1.insert_after(row)
+    elif hero:
+        hero.insert_after(row)
+    else:
+        main.insert(0, row)
+
+
 def process_file(path: Path) -> bool:
     raw = path.read_text(encoding="utf-8")
     soup = BeautifulSoup(raw, "html.parser")
@@ -916,6 +1696,12 @@ def process_file(path: Path) -> bool:
     polish_record_page(soup)
     polish_home_highlights(soup, path)
     polish_about(soup, path)
+    enhance_match_cards(soup)
+    ensure_pick_tabs(soup)
+    enhance_record_analytics(soup)
+    ensure_share_meta(soup, path)
+    ensure_copy_link(soup, path)
+    ensure_asset_links(soup)
     polish_text_nodes(soup)
 
     out = str(soup)
@@ -929,6 +1715,10 @@ def process_file(path: Path) -> bool:
 
 
 def main() -> int:
+    asset_changes = ensure_site_ui_assets()
+    for rel in asset_changes:
+        print(f"updated {rel}")
+
     paths = []
     paths.append(ROOT / "index.html")
     paths.append(ROOT / "404.html")
@@ -939,7 +1729,7 @@ def main() -> int:
     paths.extend(sorted((ROOT / "posts").glob("*/index.html")))
     paths.extend(sorted((ROOT / "match").glob("*/index.html")))
 
-    changed = 0
+    changed = len(asset_changes)
     for p in paths:
         if not p.exists():
             continue
