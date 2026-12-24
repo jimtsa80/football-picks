@@ -23,6 +23,17 @@ SITE_BASE = "https://jimtsa80.github.io/football-picks"
 ASSET_CSS = "site-ui.css"
 ASSET_JS = "site-ui.js"
 OG_IMAGE = "og-image.png"
+BRAND_ASSETS = ("logo.png", "favicon.png", OG_IMAGE)
+HERO_LEDE = (
+    "Στατιστικές προτάσεις ποδοσφαίρου κάθε πρωί, πριν τη σέντρα "
+    "— με δημόσιο, επαληθευμένο ρεκόρ."
+)
+NAV_ITEMS = (
+    ("Σήμερα", "/football-picks/", "home"),
+    ("Ρεκόρ", "/football-picks/record/", "record"),
+    ("Αρχείο", "/football-picks/archive/", "archive"),
+    ("Μεθοδολογία", "/football-picks/about/", "about"),
+)
 
 LABEL_MAP = {
     "Καλύτερη της ημέρας – όχι value": "Κορυφαία της ημέρας",
@@ -929,6 +940,58 @@ def ensure_chart_css(css_path: Path) -> bool:
     return True
 
 
+HEADER_HERO_CSS = """/* pk-header-hero */
+.site-header .w{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding-top:8px;padding-bottom:8px}
+.brand{display:inline-flex;align-items:center;gap:9px;color:var(--header-fg);text-decoration:none;font-weight:750;font-size:1.05rem;letter-spacing:.01em;min-width:0}
+.brand img.logo{width:40px;height:40px;object-fit:contain;border-radius:10px;background:transparent;box-shadow:0 0 0 1px rgba(245,249,252,.14);flex:0 0 auto}
+.site-nav{display:flex;flex-wrap:wrap;gap:3px;margin-left:auto;align-items:center}
+.site-nav a{color:var(--header-fg);text-decoration:none;padding:6px 10px;border-radius:999px;font-size:.9rem;opacity:.9}
+.site-nav a:hover,.site-nav a:focus-visible{background:rgba(43,123,196,.35);outline:none;opacity:1}
+.site-nav a.is-active,.site-nav a[aria-current="page"]{background:rgba(43,123,196,.45);opacity:1;font-weight:750;box-shadow:inset 0 0 0 1px rgba(245,249,252,.18)}
+.hero{display:block;margin:14px 0 6px;padding:10px 0 4px;align-items:stretch}
+.hero-logo{display:none!important}
+.hero.hero-intro{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin:12px 0 8px;padding:4px 0 2px;text-align:left}
+.hero-lede{font-size:clamp(1.15rem,2.8vw,1.45rem);line-height:1.35;font-weight:700;color:var(--heading);margin:0;max-width:38rem;text-wrap:pretty;text-align:left}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:flex-start}
+.hero-pill{display:inline-flex;align-items:center;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--fg);text-decoration:none;font-size:.82rem;font-weight:750;line-height:1.2;box-shadow:var(--card-shadow)}
+.hero-pill:hover,.hero-pill:focus-visible{border-color:var(--blue);outline:none}
+.hero-pill-accent{background:var(--navy);color:#F5F9FC;border-color:var(--navy)}
+html[data-theme="dark"] .hero-pill-accent{background:var(--acc);border-color:var(--acc);color:#0B1624}
+@media(max-width:520px){
+  .site-header .w{gap:6px 8px;padding-top:6px;padding-bottom:6px}
+  .brand{font-size:.92rem;gap:7px}
+  .brand img.logo{width:36px;height:36px;border-radius:9px}
+  .site-nav{margin-left:0;width:100%;gap:2px 4px}
+  .site-nav a{padding:5px 8px;font-size:.8rem;white-space:nowrap}
+  .theme-toggle{width:32px;height:32px;margin-left:auto}
+  .hero.hero-intro{margin:8px 0 4px;gap:10px}
+  .hero-lede{font-size:1.08rem;line-height:1.4}
+  .hero-pill{font-size:.78rem;padding:5px 10px}
+}
+/* /pk-header-hero */
+"""
+
+
+def ensure_header_hero_css(css_path: Path) -> bool:
+    """Idempotently inject slim header + editorial hero rules into style.css."""
+    if not css_path.exists():
+        return False
+    raw = css_path.read_text(encoding="utf-8")
+    block = HEADER_HERO_CSS.strip() + "\n"
+    pattern = re.compile(
+        r"/\* pk-header-hero \*/.*?/\* /pk-header-hero \*/\n?",
+        re.DOTALL,
+    )
+    if pattern.search(raw):
+        new = pattern.sub(block, raw, count=1)
+    else:
+        new = raw.rstrip() + "\n\n" + block
+    if new == raw:
+        return False
+    css_path.write_text(new, encoding="utf-8")
+    return True
+
+
 def _page_url(path: Path) -> str:
     rel = path.relative_to(ROOT).as_posix()
     if rel == "index.html":
@@ -939,11 +1002,11 @@ def _page_url(path: Path) -> str:
 
 
 def ensure_site_ui_assets() -> list[str]:
-    """Copy site-ui CSS/JS into assets/ (overwrite = idempotent content)."""
+    """Copy site-ui CSS/JS/brand assets into assets/ (overwrite = idempotent)."""
     changed: list[str] = []
     dest_dir = ROOT / "assets"
     dest_dir.mkdir(parents=True, exist_ok=True)
-    for name in (ASSET_CSS, ASSET_JS):
+    for name in (ASSET_CSS, ASSET_JS, *BRAND_ASSETS):
         src = SITE_UI_SRC / name
         if not src.exists():
             continue
@@ -953,10 +1016,17 @@ def ensure_site_ui_assets() -> list[str]:
             continue
         dest.write_bytes(new_bytes)
         changed.append(f"assets/{name}")
-    # Ensure OG image exists (do not overwrite a newer custom file if identical skip)
-    og_src_note = ROOT / "assets" / OG_IMAGE
-    if not og_src_note.exists():
-        # Best-effort regenerate via logo pad if Pillow available
+    # Keep root favicon in sync with assets (hosts often request /favicon.png)
+    fav_src = dest_dir / "favicon.png"
+    root_fav = ROOT / "favicon.png"
+    if fav_src.exists():
+        new_bytes = fav_src.read_bytes()
+        if not root_fav.exists() or root_fav.read_bytes() != new_bytes:
+            root_fav.write_bytes(new_bytes)
+            changed.append("favicon.png")
+    # Fallback OG generation only when source missing from site_ui
+    og_dest = dest_dir / OG_IMAGE
+    if not og_dest.exists() and not (SITE_UI_SRC / OG_IMAGE).exists():
         try:
             from PIL import Image, ImageDraw, ImageFont  # type: ignore
 
@@ -970,40 +1040,165 @@ def ensure_site_ui_assets() -> list[str]:
                     fill=(int(15 + t * 8), int(42 + t * 20), int(74 + t * 30)),
                 )
             draw.rectangle([0, 0, W, 8], fill="#2B7BC4")
-            draw.rectangle([0, H - 8, W, H], fill="#F28C28")
-            logo_path = ROOT / "assets" / "logo.png"
+            draw.rectangle([0, H - 8, W, H], fill="#4CC25A")
+            logo_path = dest_dir / "logo.png"
             if logo_path.exists():
                 logo = Image.open(logo_path).convert("RGBA").resize(
-                    (160, 160), Image.Resampling.LANCZOS
+                    (200, 200), Image.Resampling.LANCZOS
                 )
-                pad = Image.new("RGBA", (180, 180), (255, 255, 255, 255))
-                pad.paste(logo, (10, 10), logo)
-                img.paste(pad, (80, (H - 180) // 2), pad)
+                img_rgba = img.convert("RGBA")
+                img_rgba.paste(logo, (80, (H - 200) // 2), logo)
+                img = img_rgba.convert("RGB")
+                draw = ImageDraw.Draw(img)
             try:
                 font_lg = ImageFont.truetype(
-                    "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 64
+                    "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 58
                 )
                 font_md = ImageFont.truetype(
-                    "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 32
+                    "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 30
                 )
             except Exception:
                 font_lg = font_md = ImageFont.load_default()
-            draw.text((300, 200), "Πάμε Κουβά AI", font=font_lg, fill="#F5F9FC")
+            draw.text((340, 210), "Πάμε Κουβά AI", font=font_lg, fill="#F5F9FC")
             draw.text(
-                (300, 290),
+                (340, 300),
                 "Στατιστικές προτάσεις ποδοσφαίρου",
                 font=font_md,
                 fill="#A8C4DE",
             )
-            img.save(og_src_note, "PNG", optimize=True)
+            img.save(og_dest, "PNG", optimize=True)
             changed.append(f"assets/{OG_IMAGE}")
         except Exception:
-            # Fall back: copy logo as og-image if generation fails
-            logo = ROOT / "assets" / "logo.png"
+            logo = dest_dir / "logo.png"
             if logo.exists():
-                shutil.copy2(logo, og_src_note)
+                shutil.copy2(logo, og_dest)
                 changed.append(f"assets/{OG_IMAGE}")
     return changed
+
+
+def _nav_section_for(path: Path) -> str | None:
+    rel = path.relative_to(ROOT).as_posix()
+    if rel == "index.html":
+        return "home"
+    if rel.startswith("record/"):
+        return "record"
+    if rel.startswith("archive/"):
+        return "archive"
+    if rel.startswith("about/"):
+        return "about"
+    if rel.startswith("posts/"):
+        return "archive"
+    return None
+
+
+def polish_site_header(soup: BeautifulSoup, path: Path) -> None:
+    """Slim sticky header: logo 40px, brand title, nav + active state, theme toggle."""
+    header = soup.select_one("header.site-header")
+    if not header:
+        return
+    brand = header.select_one("a.brand")
+    if brand:
+        img = brand.find("img", class_="logo")
+        if img:
+            img["src"] = "/football-picks/assets/logo.png"
+            img["width"] = "40"
+            img["height"] = "40"
+            img["alt"] = "Πάμε Κουβά AI"
+            img["class"] = ["logo"]
+        # Normalize brand text to a single title (logo + name)
+        for child in list(brand.children):
+            if getattr(child, "name", None) == "img":
+                continue
+            child.extract()
+        brand.append(" Πάμε Κουβά AI")
+
+    nav = header.select_one("nav.site-nav")
+    if not nav:
+        return
+    section = _nav_section_for(path)
+    # Preserve theme toggle; rebuild nav links for stable active state
+    toggle = nav.find("button", id="themeToggle")
+    for a in list(nav.find_all("a", recursive=False)):
+        a.decompose()
+    insert_at = 0
+    for label, href, key in NAV_ITEMS:
+        a = soup.new_tag("a", href=href)
+        a.string = label
+        if section == key:
+            a["aria-current"] = "page"
+            classes = a.get("class") or []
+            if isinstance(classes, str):
+                classes = [classes]
+            if "is-active" not in classes:
+                classes.append("is-active")
+            a["class"] = classes
+        nav.insert(insert_at, a)
+        insert_at += 1
+    if toggle and toggle.parent != nav:
+        nav.append(toggle)
+
+
+def _top_positive_roi(soup: BeautifulSoup) -> str | None:
+    """Best positive market ROI label from home-highlights or recap table."""
+    hi = soup.select_one(".home-highlights .rec-hi-list li .pos")
+    if hi:
+        text = hi.get_text(strip=True)
+        # Expect "+36,0% ROI" or "+36,0%"
+        m = re.search(r"([+−-]?\d+[.,]\d+\s*%)", text)
+        if m:
+            return m.group(1).replace("-", "−")
+    for span in soup.select("section.recap .pos"):
+        text = span.get_text(strip=True)
+        if "%" in text and ("+" in text or text.startswith("−") is False):
+            if text.startswith("+") or (text[:1].isdigit()):
+                m = re.search(r"(\+\d+[.,]\d+\s*%)", text)
+                if m:
+                    return m.group(1)
+    return None
+
+
+def polish_home_hero(soup: BeautifulSoup, path: Path) -> None:
+    """Replace duplicated logo+title hero with a compact editorial intro strip."""
+    if path.name != "index.html" or path.parent != ROOT:
+        return
+    main = soup.find("main")
+    if not main:
+        return
+    hero = main.select_one("section.hero")
+    if not hero:
+        hero = soup.new_tag("section")
+        hero["class"] = ["hero", "hero-intro"]
+        main.insert(0, hero)
+    else:
+        hero["class"] = ["hero", "hero-intro"]
+        hero.clear()
+
+    hero["aria-label"] = "Εισαγωγή"
+    h1 = soup.new_tag("h1")
+    h1["class"] = ["hero-lede"]
+    h1["id"] = "hero-lede"
+    h1.string = HERO_LEDE
+    hero.append(h1)
+
+    ctas = soup.new_tag("div")
+    ctas["class"] = ["hero-ctas"]
+    roi = _top_positive_roi(soup)
+    if roi:
+        pill = soup.new_tag("a", href="#")
+        # Point at home-highlights when present
+        if main.select_one(".home-highlights"):
+            pill["href"] = "#home-highlights"
+            hi = main.select_one(".home-highlights")
+            if hi and not hi.get("id"):
+                hi["id"] = "home-highlights"
+        pill["class"] = ["hero-pill"]
+        pill.string = f"Κορυφαίες: {roi} ROI"
+        ctas.append(pill)
+    rec = soup.new_tag("a", href="/football-picks/record/")
+    rec["class"] = ["hero-pill", "hero-pill-accent"]
+    rec.string = "Ρεκόρ →"
+    ctas.append(rec)
+    hero.append(ctas)
 
 
 def ensure_asset_links(soup: BeautifulSoup) -> None:
@@ -1666,17 +1861,13 @@ def ensure_copy_link(soup: BeautifulSoup, path: Path) -> None:
     btn.string = "Αντιγραφή συνδέσμου"
     row.append(btn)
 
-    # Prefer after first h1 in main, else after hero, else top
+    # Prefer after hero intro strip, else after first h1, else top
     h1 = main.find("h1")
     hero = main.select_one("section.hero")
-    if h1:
-        # On home, h1 is inside hero — place after hero section
-        if hero and h1 in hero.descendants:
-            hero.insert_after(row)
-        else:
-            h1.insert_after(row)
-    elif hero:
+    if hero:
         hero.insert_after(row)
+    elif h1:
+        h1.insert_after(row)
     else:
         main.insert(0, row)
 
@@ -1695,6 +1886,8 @@ def process_file(path: Path) -> bool:
     dedupe_match_title(soup, path)
     polish_record_page(soup)
     polish_home_highlights(soup, path)
+    polish_home_hero(soup, path)
+    polish_site_header(soup, path)
     polish_about(soup, path)
     enhance_match_cards(soup)
     ensure_pick_tabs(soup)
@@ -1738,6 +1931,9 @@ def main() -> int:
             print(f"updated {p.relative_to(ROOT)}")
     if ensure_chart_css(ROOT / "style.css"):
         print("updated style.css (.rec-chart)")
+        changed += 1
+    if ensure_header_hero_css(ROOT / "style.css"):
+        print("updated style.css (header/hero)")
         changed += 1
     print(f"done: {changed}/{len(paths)} files changed")
     return 0
