@@ -75,57 +75,311 @@ SECTION_RENAMES = {
     "Ευκαιρίες της Ημέρας": "Κορυφαίες της ημέρας",
 }
 
-# League name → flag emoji (covers every league_name seen in published HTML)
-LEAGUE_FLAGS: dict[str, str] = {
-    "Premier League": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-    "Championship": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-    "League One": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-    "League Two": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-    "FA Cup": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-    "EFL Cup": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-    "Greek Super League": "🇬🇷",
-    "Super League Ελλάδας": "🇬🇷",
-    "Super League 2": "🇬🇷",
-    "La Liga": "🇪🇸",
-    "Segunda División": "🇪🇸",
-    "Segunda Division": "🇪🇸",
-    "Copa del Rey": "🇪🇸",
-    "Serie A": "🇮🇹",
-    "Serie B": "🇮🇹",
-    "Bundesliga": "🇩🇪",
-    "2. Bundesliga": "🇩🇪",
-    "Ligue 1": "🇫🇷",
-    "Ligue 2": "🇫🇷",
-    "Primeira Liga": "🇵🇹",
-    "Liga Portugal": "🇵🇹",
-    "Eredivisie": "🇳🇱",
-    "Jupiler Pro League": "🇧🇪",
-    "First Division A": "🇧🇪",
-    "Süper Lig": "🇹🇷",
-    "Super Lig": "🇹🇷",
-    "Scottish Premiership": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
-    "Premiership": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
-    "Bundesliga Αυστρίας": "🇦🇹",
-    "Austrian Bundesliga": "🇦🇹",
-    "Super League Ελβετίας": "🇨🇭",
-    "Superliga": "🇩🇰",
-    "Allsvenskan": "🇸🇪",
-    "Eliteserien": "🇳🇴",
-    "Ekstraklasa": "🇵🇱",
-    "Liga I Ρουμανίας": "🇷🇴",
-    "J1 League": "🇯🇵",
-    "MLS": "🇺🇸",
-    "UEFA Champions League": "🇪🇺",
-    "Champions League": "🇪🇺",
-    "Europa League": "🇪🇺",
-    "Conference League": "🇪🇺",
-    "Copa Libertadores": "🌎",
-    "Brasileirão": "🇧🇷",
-    "Liga Profesional": "🇦🇷",
+# Legacy Unicode flags previously injected — strip these for Windows-safe SVG.
+_LEGACY_FLAG_EMOJIS = sorted(
+    {
+        "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+        "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+        "🇬🇷",
+        "🇪🇸",
+        "🇮🇹",
+        "🇩🇪",
+        "🇫🇷",
+        "🇳🇱",
+        "🇵🇹",
+        "🇧🇪",
+        "🇹🇷",
+        "🇦🇹",
+        "🇨🇭",
+        "🇩🇰",
+        "🇸🇪",
+        "🇳🇴",
+        "🇵🇱",
+        "🇷🇴",
+        "🇨🇿",
+        "🇭🇷",
+        "🇯🇵",
+        "🇺🇸",
+        "🇲🇽",
+        "🇦🇷",
+        "🇧🇷",
+        "🇪🇺",
+        "🌎",
+    },
+    key=len,
+    reverse=True,
+)
+
+
+def _star_points(cx: float, cy: float, r: float, n: int = 5) -> str:
+    """Compact n-point star polygon for tiny flag emblems."""
+    pts: list[str] = []
+    inner = r * 0.4
+    for i in range(n * 2):
+        ang = -math.pi / 2 + i * math.pi / n
+        rad = r if i % 2 == 0 else inner
+        pts.append(f"{cx + rad * math.cos(ang):.2f},{cy + rad * math.sin(ang):.2f}")
+    return " ".join(pts)
+
+
+def _eu_star_ring() -> str:
+    bits: list[str] = []
+    for i in range(12):
+        ang = -math.pi / 2 + i * (2 * math.pi / 12)
+        cx = 9 + 3.55 * math.cos(ang)
+        cy = 6 + 3.55 * math.sin(ang)
+        bits.append(
+            f'<polygon fill="#FFCC00" points="{_star_points(cx, cy, 0.85)}"/>'
+        )
+    return "".join(bits)
+
+
+# Country key → inner SVG markup (viewBox 0 0 18 12). Crisp, minimal flags.
+COUNTRY_FLAG_INNER: dict[str, str] = {
+    # England — St. George's Cross
+    "england": (
+        '<rect width="18" height="12" fill="#FFF"/>'
+        '<rect x="7.2" width="3.6" height="12" fill="#CF142B"/>'
+        '<rect y="4.2" width="18" height="3.6" fill="#CF142B"/>'
+    ),
+    # Scotland — Saltire
+    "scotland": (
+        '<rect width="18" height="12" fill="#0065BF"/>'
+        '<path d="M0 0L18 12M18 0L0 12" stroke="#FFF" stroke-width="2.6" fill="none"/>'
+    ),
+    # Greece — blue/white stripes + canton cross
+    "greece": (
+        '<rect width="18" height="12" fill="#0D5EAF"/>'
+        '<rect y="1.33" width="18" height="1.33" fill="#FFF"/>'
+        '<rect y="4" width="18" height="1.33" fill="#FFF"/>'
+        '<rect y="6.67" width="18" height="1.33" fill="#FFF"/>'
+        '<rect y="9.33" width="18" height="1.33" fill="#FFF"/>'
+        '<rect width="6.5" height="6.67" fill="#0D5EAF"/>'
+        '<rect x="2.5" width="1.5" height="6.67" fill="#FFF"/>'
+        '<rect y="2.58" width="6.5" height="1.5" fill="#FFF"/>'
+    ),
+    # Spain — red / yellow / red
+    "spain": (
+        '<rect width="18" height="3" fill="#AA151B"/>'
+        '<rect y="3" width="18" height="6" fill="#F1BF00"/>'
+        '<rect y="9" width="18" height="3" fill="#AA151B"/>'
+    ),
+    # Italy — green / white / red
+    "italy": (
+        '<rect width="6" height="12" fill="#009246"/>'
+        '<rect x="6" width="6" height="12" fill="#FFF"/>'
+        '<rect x="12" width="6" height="12" fill="#CE2B37"/>'
+    ),
+    # Germany — black / red / gold
+    "germany": (
+        '<rect width="18" height="4" fill="#000"/>'
+        '<rect y="4" width="18" height="4" fill="#D00"/>'
+        '<rect y="8" width="18" height="4" fill="#FFCE00"/>'
+    ),
+    # France — blue / white / red
+    "france": (
+        '<rect width="6" height="12" fill="#002395"/>'
+        '<rect x="6" width="6" height="12" fill="#FFF"/>'
+        '<rect x="12" width="6" height="12" fill="#ED2939"/>'
+    ),
+    # Netherlands — red / white / blue
+    "netherlands": (
+        '<rect width="18" height="4" fill="#AE1C28"/>'
+        '<rect y="4" width="18" height="4" fill="#FFF"/>'
+        '<rect y="8" width="18" height="4" fill="#21468B"/>'
+    ),
+    # Portugal — green / red + gold emblem
+    "portugal": (
+        '<rect width="7.2" height="12" fill="#006600"/>'
+        '<rect x="7.2" width="10.8" height="12" fill="#FF0000"/>'
+        '<circle cx="7.2" cy="6" r="1.85" fill="#FFD700"/>'
+    ),
+    # Belgium — black / yellow / red
+    "belgium": (
+        '<rect width="6" height="12" fill="#000"/>'
+        '<rect x="6" width="6" height="12" fill="#FFD90C"/>'
+        '<rect x="12" width="6" height="12" fill="#F31830"/>'
+    ),
+    # Turkey — red field, white crescent & star
+    "turkey": (
+        '<rect width="18" height="12" fill="#E30A17"/>'
+        '<circle cx="7.1" cy="6" r="3.15" fill="#FFF"/>'
+        '<circle cx="8.15" cy="6" r="2.5" fill="#E30A17"/>'
+        f'<polygon fill="#FFF" points="{_star_points(11.4, 6, 1.35)}"/>'
+    ),
+    # Sweden — blue with yellow Nordic cross
+    "sweden": (
+        '<rect width="18" height="12" fill="#006AA7"/>'
+        '<rect x="5" width="2.2" height="12" fill="#FECC00"/>'
+        '<rect y="4.9" width="18" height="2.2" fill="#FECC00"/>'
+    ),
+    # Norway — red with white/blue Nordic cross
+    "norway": (
+        '<rect width="18" height="12" fill="#BA0C2F"/>'
+        '<rect x="4.8" width="3.2" height="12" fill="#FFF"/>'
+        '<rect y="4.4" width="18" height="3.2" fill="#FFF"/>'
+        '<rect x="5.55" width="1.7" height="12" fill="#00205B"/>'
+        '<rect y="5.15" width="18" height="1.7" fill="#00205B"/>'
+    ),
+    # Denmark — red with white Nordic cross
+    "denmark": (
+        '<rect width="18" height="12" fill="#C8102E"/>'
+        '<rect x="5.4" width="2.2" height="12" fill="#FFF"/>'
+        '<rect y="4.9" width="18" height="2.2" fill="#FFF"/>'
+    ),
+    # Austria — red / white / red
+    "austria": (
+        '<rect width="18" height="4" fill="#ED2939"/>'
+        '<rect y="4" width="18" height="4" fill="#FFF"/>'
+        '<rect y="8" width="18" height="4" fill="#ED2939"/>'
+    ),
+    # Switzerland — red with white cross
+    "switzerland": (
+        '<rect width="18" height="12" fill="#FF0000"/>'
+        '<rect x="7.5" y="2.4" width="3" height="7.2" fill="#FFF"/>'
+        '<rect x="5.1" y="4.5" width="7.8" height="3" fill="#FFF"/>'
+    ),
+    # Poland — white / red
+    "poland": (
+        '<rect width="18" height="6" fill="#FFF"/>'
+        '<rect y="6" width="18" height="6" fill="#DC143C"/>'
+    ),
+    # Romania — blue / yellow / red
+    "romania": (
+        '<rect width="6" height="12" fill="#002B7F"/>'
+        '<rect x="6" width="6" height="12" fill="#FCD116"/>'
+        '<rect x="12" width="6" height="12" fill="#CE1126"/>'
+    ),
+    # Czechia — white / red with blue triangle
+    "czechia": (
+        '<rect width="18" height="6" fill="#FFF"/>'
+        '<rect y="6" width="18" height="6" fill="#D7141A"/>'
+        '<polygon points="0,0 9,6 0,12" fill="#11457E"/>'
+    ),
+    # Croatia — red / white / blue (simplified)
+    "croatia": (
+        '<rect width="18" height="4" fill="#FF0000"/>'
+        '<rect y="4" width="18" height="4" fill="#FFF"/>'
+        '<rect y="8" width="18" height="4" fill="#171796"/>'
+    ),
+    # Argentina — light blue / white / light blue + sun
+    "argentina": (
+        '<rect width="18" height="4" fill="#74ACDF"/>'
+        '<rect y="4" width="18" height="4" fill="#FFF"/>'
+        '<rect y="8" width="18" height="4" fill="#74ACDF"/>'
+        '<circle cx="9" cy="6" r="1.25" fill="#F6B40E"/>'
+    ),
+    # Brazil — green / yellow diamond / blue disc
+    "brazil": (
+        '<rect width="18" height="12" fill="#009B3A"/>'
+        '<polygon points="9,1.4 16.2,6 9,10.6 1.8,6" fill="#FEDF00"/>'
+        '<circle cx="9" cy="6" r="2.05" fill="#002776"/>'
+    ),
+    # Mexico — green / white / red + emblem
+    "mexico": (
+        '<rect width="6" height="12" fill="#006847"/>'
+        '<rect x="6" width="6" height="12" fill="#FFF"/>'
+        '<rect x="12" width="6" height="12" fill="#CE1126"/>'
+        '<circle cx="9" cy="6" r="1.15" fill="#8B4513"/>'
+    ),
+    # USA — simplified stars & stripes
+    "usa": (
+        '<rect width="18" height="12" fill="#BF0A30"/>'
+        '<rect y="0.92" width="18" height="0.92" fill="#FFF"/>'
+        '<rect y="2.77" width="18" height="0.92" fill="#FFF"/>'
+        '<rect y="4.62" width="18" height="0.92" fill="#FFF"/>'
+        '<rect y="6.46" width="18" height="0.92" fill="#FFF"/>'
+        '<rect y="8.31" width="18" height="0.92" fill="#FFF"/>'
+        '<rect y="10.15" width="18" height="0.92" fill="#FFF"/>'
+        '<rect width="7.4" height="6.5" fill="#002868"/>'
+        '<circle cx="1.5" cy="1.4" r="0.35" fill="#FFF"/>'
+        '<circle cx="3.2" cy="1.4" r="0.35" fill="#FFF"/>'
+        '<circle cx="4.9" cy="1.4" r="0.35" fill="#FFF"/>'
+        '<circle cx="6.6" cy="1.4" r="0.35" fill="#FFF"/>'
+        '<circle cx="2.35" cy="2.6" r="0.35" fill="#FFF"/>'
+        '<circle cx="4.05" cy="2.6" r="0.35" fill="#FFF"/>'
+        '<circle cx="5.75" cy="2.6" r="0.35" fill="#FFF"/>'
+        '<circle cx="1.5" cy="3.8" r="0.35" fill="#FFF"/>'
+        '<circle cx="3.2" cy="3.8" r="0.35" fill="#FFF"/>'
+        '<circle cx="4.9" cy="3.8" r="0.35" fill="#FFF"/>'
+        '<circle cx="6.6" cy="3.8" r="0.35" fill="#FFF"/>'
+        '<circle cx="2.35" cy="5.0" r="0.35" fill="#FFF"/>'
+        '<circle cx="4.05" cy="5.0" r="0.35" fill="#FFF"/>'
+        '<circle cx="5.75" cy="5.0" r="0.35" fill="#FFF"/>'
+    ),
+    # Japan — white with red disc
+    "japan": (
+        '<rect width="18" height="12" fill="#FFF"/>'
+        '<circle cx="9" cy="6" r="3.3" fill="#BC002D"/>'
+    ),
+    # Europe (UEFA) — EU blue with gold star ring
+    "europe": (
+        '<rect width="18" height="12" fill="#003399"/>' + _eu_star_ring()
+    ),
+    # Copa Libertadores / CONMEBOL — deep blue with gold star
+    "conmebol": (
+        '<rect width="18" height="12" fill="#0A3D62"/>'
+        f'<polygon fill="#F4C430" points="{_star_points(9, 6, 3.2)}"/>'
+    ),
+}
+
+# League name → country key (covers every league_name seen in published HTML)
+LEAGUE_COUNTRY: dict[str, str] = {
+    "Premier League": "england",
+    "Championship": "england",
+    "League One": "england",
+    "League Two": "england",
+    "FA Cup": "england",
+    "EFL Cup": "england",
+    "Greek Super League": "greece",
+    "Super League Ελλάδας": "greece",
+    "Super League 2": "greece",
+    "La Liga": "spain",
+    "La Liga 2": "spain",
+    "Segunda División": "spain",
+    "Segunda Division": "spain",
+    "Segunda": "spain",
+    "Copa del Rey": "spain",
+    "Serie A": "italy",
+    "Serie B": "italy",
+    "Bundesliga": "germany",
+    "2. Bundesliga": "germany",
+    "Ligue 1": "france",
+    "Ligue 2": "france",
+    "Primeira Liga": "portugal",
+    "Liga Portugal": "portugal",
+    "Eredivisie": "netherlands",
+    "Jupiler Pro League": "belgium",
+    "Pro League": "belgium",
+    "First Division A": "belgium",
+    "Süper Lig": "turkey",
+    "Super Lig": "turkey",
+    "Scottish Premiership": "scotland",
+    "Scottish": "scotland",
+    "Premiership": "scotland",
+    "Bundesliga Αυστρίας": "austria",
+    "Austrian Bundesliga": "austria",
+    "Super League Ελβετίας": "switzerland",
+    "Superliga": "denmark",
+    "Allsvenskan": "sweden",
+    "Eliteserien": "norway",
+    "Ekstraklasa": "poland",
+    "Liga I Ρουμανίας": "romania",
+    "Fortuna Liga": "czechia",
+    "HNL": "croatia",
+    "J1 League": "japan",
+    "MLS": "usa",
+    "Liga MX": "mexico",
+    "UEFA Champions League": "europe",
+    "Champions League": "europe",
+    "Europa League": "europe",
+    "Conference League": "europe",
+    "Copa Libertadores": "conmebol",
+    "Brasileirão": "brazil",
+    "Liga Profesional": "argentina",
 }
 # Longest names first so "Super League Ελλάδας" wins over shorter keys
-_LEAGUE_FLAG_KEYS = sorted(LEAGUE_FLAGS.keys(), key=len, reverse=True)
-_FLAG_EMOJIS = sorted(set(LEAGUE_FLAGS.values()), key=len, reverse=True)
+_LEAGUE_FLAG_KEYS = sorted(LEAGUE_COUNTRY.keys(), key=len, reverse=True)
 
 EMPTY_DAY_LEDE = (
     "Σήμερα δεν υπάρχουν προτάσεις. Ξανακοιτάμε το πρόγραμμα αύριο."
@@ -238,6 +492,17 @@ def polish_text_nodes(soup: BeautifulSoup) -> None:
             " ",
             new,
         )
+        # Drop leftover "όχι value" without leaving dangling "και." / ",."
+        new = re.sub(r"(?i)\s+και\s+όχι value\.?", ".", new)
+        new = re.sub(r"(?i)\s*,\s*όχι value\.?", ".", new)
+        new = re.sub(r"(?i)\s*\(\s*όχι value\s*\)\.?", "", new)
+        new = re.sub(r"(?i)\s+όχι value\.?", ".", new)
+        new = new.replace("και δεν είναι value", "· στατιστική παρατήρηση")
+        # Repair dangling conjunctions left by prior Fun / value rewrites
+        new = re.sub(r"\s+και\s*\.", ".", new)
+        new = re.sub(r"\s+και\s*—", " —", new)
+        new = re.sub(r"\s*,\s*\.", ".", new)
+        new = re.sub(r"\(\s*\)", "", new)
         new = re.sub(r"\s{2,}", " ", new)
         # Don't strip spaces before middle-dot (·) — used as a separator in UI copy
         new = re.sub(r"\s+([.,;:])", r"\1", new)
@@ -253,7 +518,6 @@ def polish_text_nodes(soup: BeautifulSoup) -> None:
             "«Μοτίβο» = ιστορικό στατιστικό μοτίβο:",
             new,
         )
-        new = new.replace("και δεν είναι value", "· στατιστική παρατήρηση")
         new = greek_decimals(new)
         if new != raw:
             node.replace_with(new)
@@ -1768,7 +2032,7 @@ def _card_cats(card, section) -> list[str]:
 def _strip_flag_prefix(text: str) -> str:
     """Remove a previously injected league-flag emoji from the start of a name."""
     text = (text or "").strip()
-    for flag in _FLAG_EMOJIS:
+    for flag in _LEGACY_FLAG_EMOJIS:
         if text.startswith(flag):
             return text[len(flag) :].strip()
     # Also strip generic regional-indicator / tag-flag pairs left behind
@@ -1780,52 +2044,84 @@ def _strip_flag_prefix(text: str) -> str:
     return text.strip()
 
 
-def league_flag_for(name: str) -> str | None:
+def league_country_for(name: str) -> str | None:
+    """Map a league label to a COUNTRY_FLAG_INNER key."""
     plain = _strip_flag_prefix(name)
     if not plain:
         return None
-    if plain in LEAGUE_FLAGS:
-        return LEAGUE_FLAGS[plain]
+    if plain in LEAGUE_COUNTRY:
+        return LEAGUE_COUNTRY[plain]
     for key in _LEAGUE_FLAG_KEYS:
-        if plain == key or plain.startswith(key + " ") or key in plain:
-            # Prefer exact / prefix; avoid "Super League" stealing Swiss/Greek wrongly
-            if plain == key:
-                return LEAGUE_FLAGS[key]
+        if plain == key:
+            return LEAGUE_COUNTRY[key]
     # Fuzzy contains only for distinctive long names
     for key in _LEAGUE_FLAG_KEYS:
         if key in plain:
-            return LEAGUE_FLAGS[key]
+            return LEAGUE_COUNTRY[key]
     return None
 
 
+def league_flag_for(name: str) -> str | None:
+    """Return country key for a league name (compat alias)."""
+    return league_country_for(name)
+
+
+def _make_flag_svg(soup: BeautifulSoup, country: str):
+    """Build a crisp inline SVG flag element for the given country key."""
+    inner = COUNTRY_FLAG_INNER.get(country)
+    if not inner:
+        return None
+    svg = soup.new_tag(
+        "svg",
+        attrs={
+            "class": "lg-flag",
+            "viewBox": "0 0 18 12",
+            "width": "16",
+            "height": "11",
+            "aria-hidden": "true",
+        },
+    )
+    frag = BeautifulSoup(f"<svg>{inner}</svg>", "html.parser")
+    root = frag.svg
+    if root is None:
+        return None
+    for child in list(root.children):
+        svg.append(child)
+    return svg
+
+
+def _append_league_flag(parent, soup: BeautifulSoup, country: str | None) -> None:
+    if not country:
+        return
+    flag_el = _make_flag_svg(soup, country)
+    if flag_el is None:
+        return
+    parent.append(flag_el)
+    parent.append(" ")
+
+
 def _decorate_league_el(el, soup: BeautifulSoup) -> None:
-    """Put a discreet flag emoji before a league name element (idempotent)."""
+    """Put a discreet inline SVG flag before a league name (idempotent)."""
     for old in list(el.select(".lg-flag")):
         old.decompose()
     plain = _strip_flag_prefix(el.get_text(" ", strip=True))
     if not plain:
         return
-    flag = league_flag_for(plain)
+    country = league_country_for(plain)
     el.clear()
-    if flag:
-        span = soup.new_tag("span")
-        span["class"] = ["lg-flag"]
-        span["aria-hidden"] = "true"
-        span.string = flag
-        el.append(span)
-        el.append(" ")
+    _append_league_flag(el, soup, country)
     el.append(plain)
 
 
 def _decorate_card_sub(sub, soup: BeautifulSoup) -> None:
-    """Rebuild .card-sub with a flag before the league token (keeps <time>)."""
+    """Rebuild .card-sub with an SVG flag before the league token (keeps <time>)."""
     time_el = sub.find("time")
     raw = sub.get_text(" ", strip=True)
     parts = [p.strip() for p in re.split(r"\s*[·|]\s*", raw) if p.strip()]
     if len(parts) < 2:
         return
     league = _strip_flag_prefix(parts[-1])
-    flag = league_flag_for(league)
+    country = league_country_for(league)
     time_txt = time_el.get_text(strip=True) if time_el else parts[0]
     datetime = time_el.get("datetime") if time_el else None
     mid_parts = []
@@ -1846,30 +2142,36 @@ def _decorate_card_sub(sub, soup: BeautifulSoup) -> None:
     chunks: list[str] = []
     if mid_parts:
         chunks.extend(mid_parts)
-    if league:
-        # League rendered as nodes below
-        pass
     # Join mid with ·
     if chunks:
         sub.append(" · " + " · ".join(chunks))
     if league:
         sub.append(" · ")
-        if flag:
-            span = soup.new_tag("span")
-            span["class"] = ["lg-flag"]
-            span["aria-hidden"] = "true"
-            span.string = flag
-            sub.append(span)
-            sub.append(" ")
+        _append_league_flag(sub, soup, country)
         sub.append(league)
 
 
 def inject_league_flags(soup: BeautifulSoup) -> None:
-    """Add discreet country flags before league names in the glance table + cards."""
+    """Add discreet SVG country flags before league names in the glance table + cards."""
     for el in soup.select(".ts-lg, .mc-league, span.badge-meta"):
         _decorate_league_el(el, soup)
     for sub in soup.select(".card-sub"):
         _decorate_card_sub(sub, soup)
+
+
+def omit_uncovered_sharp(soup: BeautifulSoup) -> None:
+    """Hide sharp badge + verdict when the sharp market does not cover the pick."""
+    uncovered_re = re.compile(r"δεν\s+καλύπτεται", re.I)
+    for badge in list(soup.select('.badge[title="sharp"], .badge[title="Sharp"]')):
+        text = badge.get_text(" ", strip=True)
+        if uncovered_re.search(text):
+            badge.decompose()
+    for verdict in list(soup.select(".verdict")):
+        text = verdict.get_text(" ", strip=True)
+        if re.search(r"sharp\s*αγορά", text, re.I) and uncovered_re.search(text):
+            verdict.decompose()
+        elif uncovered_re.search(text) and re.search(r"\bsharp\b", text, re.I):
+            verdict.decompose()
 
 
 def _slug_from_href(href: str | None) -> str | None:
@@ -2387,6 +2689,83 @@ def sync_today_summary(soup: BeautifulSoup, path: Path) -> None:
                 "δείχνουμε πόσες φορές βγήκε ιστορικά (επιτυχίες/δείγμα), όχι πιθανότητα μοντέλου. "
                 "Παίζουμε υπεύθυνα, χωρίς εγγυήσεις. 18+."
             )
+
+    mark_featured_glance_rows(soup)
+
+
+def mark_featured_glance_rows(soup: BeautifulSoup) -> None:
+    """Mirror ★ Πρόταση της ημέρας onto matching «Σήμερα με μια ματιά» rows."""
+    for pill in soup.select(".ts-feat-pill"):
+        pill.decompose()
+    for tr in soup.select("#tsBody tr.ts-featured, table.ts-table tr.ts-featured"):
+        classes = [c for c in (tr.get("class") or []) if c != "ts-featured"]
+        tr["class"] = classes
+
+    tbody = soup.find(id="tsBody")
+    if tbody is None:
+        return
+
+    featured_cards = [
+        c
+        for c in soup.select("article.card.pick-featured")
+        if "empty" not in (c.get("class") or [])
+    ]
+    if not featured_cards:
+        return
+
+    keys: set[str] = set()
+    for card in featured_cards:
+        href_a = card.select_one("header.card-head h3 a, h3 a")
+        href = (href_a.get("href") if href_a else "") or ""
+        if href:
+            keys.add(href)
+            keys.add(href.rstrip("/"))
+        slug = _slug_from_href(href)
+        if slug:
+            keys.add(slug)
+        cid = card.get("id") or ""
+        if cid:
+            keys.add(cid)
+            keys.add(re.sub(r"^pick-", "", cid))
+
+    if not keys:
+        return
+
+    for tr in tbody.find_all("tr", recursive=False):
+        if "ts-grp" in (tr.get("class") or []):
+            continue
+        row_keys: set[str] = set()
+        if tr.get("data-id"):
+            row_keys.add(str(tr["data-id"]))
+        a = tr.select_one("td.c-match a")
+        if a and a.get("href"):
+            row_keys.add(a["href"])
+            row_keys.add(a["href"].rstrip("/"))
+            slug = _slug_from_href(a["href"])
+            if slug:
+                row_keys.add(slug)
+        if not (row_keys & keys):
+            continue
+
+        classes = list(tr.get("class") or [])
+        if "ts-featured" not in classes:
+            classes.append("ts-featured")
+        tr["class"] = classes
+
+        pill = soup.new_tag("span")
+        pill["class"] = ["ts-feat-pill"]
+        pill["title"] = "Πρόταση της ημέρας"
+        pill.string = "★ Πρόταση ημέρας"
+
+        match_td = tr.select_one("td.c-match")
+        sel_td = tr.select_one("td.c-sel")
+        if match_td is not None:
+            # Keep pill after match block so mobile grid still shows it under the name
+            match_td.append(" ")
+            match_td.append(pill)
+        elif sel_td is not None:
+            sel_td.append(" ")
+            sel_td.append(pill)
 
 
 def enhance_match_cards(soup: BeautifulSoup) -> None:
@@ -3108,6 +3487,7 @@ def process_file(path: Path) -> bool:
     ensure_pick_tabs(soup)
     sync_today_summary(soup, path)
     inject_league_flags(soup)
+    omit_uncovered_sharp(soup)
     enhance_record_analytics(soup)
     ensure_share_meta(soup, path)
     ensure_copy_link(soup, path)
