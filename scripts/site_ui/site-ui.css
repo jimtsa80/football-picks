@@ -101,12 +101,24 @@ html[data-theme="dark"] svg.lg-flag,html[data-theme="dark"] .lg-flag{
 .today-sum .ts-lg{
   display:flex;align-items:center;gap:0;flex-wrap:wrap
 }
-/* Match cards: article prose uses the full card width (no narrow ch measure). */
+/* Match cards: kill style.css `.card p{max-width:68ch}` / `.card .prose{max-width:62ch}`
+   so article text spans the full card width (aligned with .mc-stats above).
+   Also drop text-wrap:pretty here — it can leave a large ragged right gap. */
 .mc-card .prose,
 .mc-body .prose,
 .card.mc-card .prose,
-.card.board-card .prose{
-  max-width:none
+.card.board-card .prose,
+.mc-card .prose p,
+.mc-body .prose p,
+.card.mc-card .prose p,
+.card.board-card .prose p,
+.mc-card p,
+.card.mc-card > .mc-body > p,
+.card.mc-card p{
+  max-width:none!important;
+  width:100%!important;
+  text-align:left;
+  text-wrap:wrap
 }
 .mc-odds-pill{
   display:inline-flex;align-items:center;gap:2px;padding:5px 12px;border-radius:999px;
