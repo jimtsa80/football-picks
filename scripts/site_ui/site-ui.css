@@ -84,6 +84,13 @@ article.card.mc-card:hover{
 }
 .mc-pill .mc-league{color:var(--heading);font-weight:750}
 .mc-pill time{color:var(--heading);font-weight:800;font-size:.86rem}
+.lg-flag{
+  font-style:normal;font-weight:400;margin-right:.28em;font-size:1.05em;
+  line-height:1;vertical-align:-.05em;speak:never
+}
+.ts-lg .lg-flag,.mc-league .lg-flag,.badge-meta .lg-flag,.card-sub .lg-flag{
+  margin-right:.32em
+}
 .mc-odds-pill{
   display:inline-flex;align-items:center;gap:2px;padding:5px 12px;border-radius:999px;
   background:var(--navy);color:#F5F9FC;font-weight:700;font-size:.95rem;letter-spacing:.01em;
@@ -167,15 +174,18 @@ html[data-theme="dark"] .pick-tab[aria-selected="true"]{
 #picksBoard[data-tab="top"] article.card:not([data-cat~="top"]),
 #picksBoard[data-tab="points"] article.card:not([data-cat~="points"]),
 #picksBoard[data-tab="goals"] article.card:not([data-cat~="goals"]),
+#picksBoard[data-tab="fun"] article.card:not([data-cat~="fun"]),
 #picksBoard[data-tab="fun2"] article.card:not([data-cat~="fun2"]){
   display:none!important
 }
 #picksBoard[data-tab="top"] details.legacy,
 #picksBoard[data-tab="points"] details.legacy,
-#picksBoard[data-tab="goals"] details.legacy{
+#picksBoard[data-tab="goals"] details.legacy,
+#picksBoard[data-tab="fun"] details.legacy{
   display:none!important
 }
-#picksBoard[data-tab="fun2"] > section.sec{
+/* Μοτίβα may live inside market sections (badge-cat-fun2) or details.legacy */
+#picksBoard[data-tab="fun2"] details.legacy:not(:has(article.card[data-cat~="fun2"])){
   display:none!important
 }
 #picksBoard article.card.is-tab-hidden{display:none!important}
@@ -341,4 +351,22 @@ article.card.pick-featured .badges .pick-featured-badge{margin:0}
 }
 .card,.rec-cards>div,.kpi div,.home-highlights,.rec-highlights,.recap,.today-sum{
   transition:box-shadow .15s,border-color .15s
+}
+
+/* Glance table: Fun / soft Αξία chips */
+.ts-sec-fun{
+  background:rgba(76,194,90,.14);color:#1F7A2E
+}
+html[data-theme="dark"] .ts-sec-fun{
+  color:#8FE09A;background:rgba(76,194,90,.22)
+}
+.ts-table tr.ts-fun td.c-ko{box-shadow:inset 3px 0 0 #2F9E44}
+.ts-val-soft{
+  background:rgba(107,119,133,.08);color:var(--mut);border-color:rgba(107,119,133,.22);
+  font-weight:650
+}
+html[data-theme="dark"] .ts-val-soft{color:var(--mut)}
+@media (max-width:640px){
+  .ts-table tr.ts-fun td.c-ko{box-shadow:none}
+  .ts-table tr.ts-fun:not(.lv-row-live){box-shadow:inset 3px 0 0 #2F9E44}
 }

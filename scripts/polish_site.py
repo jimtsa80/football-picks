@@ -9,6 +9,7 @@ theme-ready UI assets, and Open Graph / share meta.
 
 from __future__ import annotations
 
+import json
 import math
 import re
 import shutil
@@ -47,12 +48,84 @@ LABEL_MAP = {
     "Καλύτερη της ημέρας - όχι value": "Κορυφαία της ημέρας",
     "Όχι value": None,  # drop badge
     "Ευκαιρία της ημέρας": "Κορυφαία της ημέρας",
+    # Public-facing category labels (Fun / Fun 2 / Value → Greek)
+    "Fun 2 (στατιστικό μοτίβο)": "Ιστορικό μοτίβο",
+    "Fun 2": "Ιστορικό μοτίβο",
+    "Fun": "Στατιστική επιλογή",
+    "Value": "Κορυφαία επιλογή",
+    "Ευκαιρία": "Κορυφαία επιλογή",
+}
+
+# Short pills / tabs / value-column chips
+CAT_SHORT = {
+    "fun": "Στατιστική",
+    "fun2": "Μοτίβο",
+    "value": "Κορυφαία",
+    "top": "Κορυφαία",
+}
+CAT_FULL = {
+    "fun": "Στατιστική επιλογή",
+    "fun2": "Ιστορικό μοτίβο",
+    "value": "Κορυφαία επιλογή",
+    "top": "Κορυφαία επιλογή",
 }
 
 SECTION_RENAMES = {
     "Ευκαιρίες της ημέρας": "Κορυφαίες της ημέρας",
     "Ευκαιρίες της Ημέρας": "Κορυφαίες της ημέρας",
 }
+
+# League name → flag emoji (covers every league_name seen in published HTML)
+LEAGUE_FLAGS: dict[str, str] = {
+    "Premier League": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "Championship": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "League One": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "League Two": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "FA Cup": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "EFL Cup": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "Greek Super League": "🇬🇷",
+    "Super League Ελλάδας": "🇬🇷",
+    "Super League 2": "🇬🇷",
+    "La Liga": "🇪🇸",
+    "Segunda División": "🇪🇸",
+    "Segunda Division": "🇪🇸",
+    "Copa del Rey": "🇪🇸",
+    "Serie A": "🇮🇹",
+    "Serie B": "🇮🇹",
+    "Bundesliga": "🇩🇪",
+    "2. Bundesliga": "🇩🇪",
+    "Ligue 1": "🇫🇷",
+    "Ligue 2": "🇫🇷",
+    "Primeira Liga": "🇵🇹",
+    "Liga Portugal": "🇵🇹",
+    "Eredivisie": "🇳🇱",
+    "Jupiler Pro League": "🇧🇪",
+    "First Division A": "🇧🇪",
+    "Süper Lig": "🇹🇷",
+    "Super Lig": "🇹🇷",
+    "Scottish Premiership": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+    "Premiership": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+    "Bundesliga Αυστρίας": "🇦🇹",
+    "Austrian Bundesliga": "🇦🇹",
+    "Super League Ελβετίας": "🇨🇭",
+    "Superliga": "🇩🇰",
+    "Allsvenskan": "🇸🇪",
+    "Eliteserien": "🇳🇴",
+    "Ekstraklasa": "🇵🇱",
+    "Liga I Ρουμανίας": "🇷🇴",
+    "J1 League": "🇯🇵",
+    "MLS": "🇺🇸",
+    "UEFA Champions League": "🇪🇺",
+    "Champions League": "🇪🇺",
+    "Europa League": "🇪🇺",
+    "Conference League": "🇪🇺",
+    "Copa Libertadores": "🌎",
+    "Brasileirão": "🇧🇷",
+    "Liga Profesional": "🇦🇷",
+}
+# Longest names first so "Super League Ελλάδας" wins over shorter keys
+_LEAGUE_FLAG_KEYS = sorted(LEAGUE_FLAGS.keys(), key=len, reverse=True)
+_FLAG_EMOJIS = sorted(set(LEAGUE_FLAGS.values()), key=len, reverse=True)
 
 EMPTY_DAY_LEDE = (
     "Σήμερα δεν υπάρχουν προτάσεις. Ξανακοιτάμε το πρόγραμμα αύριο."
@@ -105,9 +178,11 @@ def polish_text_nodes(soup: BeautifulSoup) -> None:
         new = raw
         for old, repl in SECTION_RENAMES.items():
             new = new.replace(old, repl)
-        for old, repl in LABEL_MAP.items():
-            if repl is None:
-                continue
+        # Longer Fun labels first so "Fun 2" is not partially eaten by "Fun"
+        for old, repl in sorted(
+            ((k, v) for k, v in LABEL_MAP.items() if v is not None),
+            key=lambda kv: -len(kv[0]),
+        ):
             new = new.replace(old, repl)
         # Soften common meta / anti-commercial phrases in visible copy
         new = new.replace(
@@ -164,22 +239,65 @@ def polish_text_nodes(soup: BeautifulSoup) -> None:
             new,
         )
         new = re.sub(r"\s{2,}", " ", new)
-        new = re.sub(r"\s+([.,·;:])", r"\1", new)
+        # Don't strip spaces before middle-dot (·) — used as a separator in UI copy
+        new = re.sub(r"\s+([.,;:])", r"\1", new)
         # Light cleanup of leftover "Δεν προτείνουμε επίσης..." editorial asides
         new = new.replace(" Δεν προτείνουμε επίσης ", " Επίσης σημειώνουμε ")
         new = new.replace("αλλά δεν την προτείνουμε.", "αλλά μένει οριακή.")
+        # Leftover Fun / Fun 2 phrasing in footnotes & record lists
+        new = new.replace(" · Fun 2", " · Μοτίβο")
+        new = new.replace(" · Fun", " · Στατιστική")
+        new = new.replace("Fun 2 (στατιστικό μοτίβο)", "Ιστορικό μοτίβο")
+        new = re.sub(
+            r"«Μοτίβο»\s*=\s*στατιστικό μοτίβο\s*\([^)]*\):",
+            "«Μοτίβο» = ιστορικό στατιστικό μοτίβο:",
+            new,
+        )
+        new = new.replace("και δεν είναι value", "· στατιστική παρατήρηση")
         new = greek_decimals(new)
         if new != raw:
             node.replace_with(new)
+
+
+def _rewrite_fun_phrasing(text: str) -> str:
+    """Replace leftover Fun / Fun 2 / Value jargon in titles and short labels."""
+    if not text:
+        return text
+    new = text
+    for old, repl in sorted(
+        ((k, v) for k, v in LABEL_MAP.items() if v is not None),
+        key=lambda kv: -len(kv[0]),
+    ):
+        new = new.replace(old, repl)
+    new = new.replace("Fun 2 μοτίβο", "Ιστορικό μοτίβο")
+    new = new.replace("φίλτρο Fun", "φίλτρο Στατιστική")
+    new = new.replace("κατηγορία Fun", "κατηγορία Στατιστική")
+    return new
 
 
 def remap_badges(soup: BeautifulSoup) -> None:
     for badge in list(soup.select(".badge, .badge-lab-none, .badge-lab-none_top, span.badge")):
         text = badge.get_text(strip=True)
         classes = badge.get("class") or []
+        if badge.get("title"):
+            badge["title"] = _rewrite_fun_phrasing(badge["title"])
         # Drop hard "don't play" badges — leave the reader to decide
         if "badge-norec" in classes or text in {"Δεν προτείνεται", "Όχι value"}:
             badge.decompose()
+            continue
+        # Category badges: Fun / Fun 2 / Value → clear Greek
+        if "badge-cat-fun2" in classes or text in {
+            "Fun 2",
+            "Fun 2 (στατιστικό μοτίβο)",
+            "Ιστορικό μοτίβο",
+        }:
+            badge.string = CAT_FULL["fun2"]
+            continue
+        if "badge-cat-fun" in classes or text in {"Fun", "Στατιστική επιλογή"}:
+            badge.string = CAT_FULL["fun"]
+            continue
+        if "badge-cat-value" in classes or text in {"Value", "Κορυφαία επιλογή"}:
+            badge.string = CAT_FULL["value"]
             continue
         if text in LABEL_MAP:
             repl = LABEL_MAP[text]
@@ -234,14 +352,14 @@ def soften_fun2(soup: BeautifulSoup) -> None:
         summary = details.find("summary")
         if summary:
             text = summary.get_text(" ", strip=True)
-            # "Ιστορικά μοτίβα – δεν προτείνονται (2)" → commercial
+            # "Ιστορικά μοτίβα – δεν προτείνονται (2)" → commercial Greek
             m = re.search(r"\((\d+)\)\s*$", text)
             n = m.group(1) if m else None
             summary.clear()
             if n:
-                summary.append(f"Ιστορικά μοτίβα · Fun 2 ({n})")
+                summary.append(f"Ιστορικά μοτίβα ({n})")
             else:
-                summary.append("Ιστορικά μοτίβα · Fun 2")
+                summary.append("Ιστορικά μοτίβα")
         for p in details.select("p.sec-desc"):
             p.clear()
             p.append("Στατιστικές παρατηρήσεις από ιστορικά μοτίβα. Μετράνε κανονικά στο ρεκόρ.")
@@ -651,14 +769,14 @@ def polish_record_page(soup: BeautifulSoup) -> None:
     if not h1 or h1.get_text(strip=True) != "Ρεκόρ":
         return
 
-    # Clearer lede + scope sentence (Fun 2 included)
+    # Clearer lede + scope sentence (historical patterns included)
     lede = main.select_one("p.lede")
     if lede:
         lede.clear()
         lede.append(
             "Πώς πάνε οι προτάσεις του site, μόνο από αγώνες που έχουν τελειώσει. "
             "Στο ρεκόρ μετράνε όλες οι δημοσιευμένες επιλογές — Σημεία, Γκολ, "
-            "Κορυφαίες της ημέρας και Fun 2."
+            "Κορυφαίες της ημέρας και ιστορικά μοτίβα."
         )
 
     polish_profit_chart(soup)
@@ -1614,6 +1732,26 @@ def _card_cats(card, section) -> list[str]:
         cats.append("goals")
     if section is not None and section.name == "details" and "legacy" in class_set:
         cats.append("fun2")
+    # Badge-driven categories (Fun / Fun 2 / Value live inside market sections)
+    for badge in card.select(".badge"):
+        bcls = set(badge.get("class") or [])
+        btxt = badge.get_text(strip=True)
+        if "badge-cat-fun2" in bcls or btxt in {
+            "Fun 2",
+            "Ιστορικό μοτίβο",
+            CAT_FULL["fun2"],
+        }:
+            cats.append("fun2")
+        elif "badge-cat-fun" in bcls or btxt in {"Fun", "Στατιστική επιλογή", CAT_FULL["fun"]}:
+            cats.append("fun")
+        elif (
+            "badge-cat-value" in bcls
+            or "badge-lab-value" in bcls
+            or btxt in {"Value", "Κορυφαία επιλογή", CAT_FULL["value"]}
+        ):
+            cats.append("top")
+        elif "badge-lab-top" in bcls or "badge-lab-none_top" in bcls:
+            cats.append("top")
     # Board top cards also belong to their market tab via data-section
     if "top" in cats and data_sec in {"points", "goals"} and data_sec not in cats:
         cats.append(data_sec)
@@ -1625,6 +1763,630 @@ def _card_cats(card, section) -> list[str]:
             seen.add(c)
             out.append(c)
     return out or (["points"] if data_sec == "points" else ["goals"] if data_sec == "goals" else [])
+
+
+def _strip_flag_prefix(text: str) -> str:
+    """Remove a previously injected league-flag emoji from the start of a name."""
+    text = (text or "").strip()
+    for flag in _FLAG_EMOJIS:
+        if text.startswith(flag):
+            return text[len(flag) :].strip()
+    # Also strip generic regional-indicator / tag-flag pairs left behind
+    text = re.sub(
+        r"^(?:[\U0001F1E0-\U0001F1FF]{2}|[\U0001F3F4][\U000E0060-\U000E007F]+\U000E007F|[\U0001F30D-\U0001F30F])\s*",
+        "",
+        text,
+    )
+    return text.strip()
+
+
+def league_flag_for(name: str) -> str | None:
+    plain = _strip_flag_prefix(name)
+    if not plain:
+        return None
+    if plain in LEAGUE_FLAGS:
+        return LEAGUE_FLAGS[plain]
+    for key in _LEAGUE_FLAG_KEYS:
+        if plain == key or plain.startswith(key + " ") or key in plain:
+            # Prefer exact / prefix; avoid "Super League" stealing Swiss/Greek wrongly
+            if plain == key:
+                return LEAGUE_FLAGS[key]
+    # Fuzzy contains only for distinctive long names
+    for key in _LEAGUE_FLAG_KEYS:
+        if key in plain:
+            return LEAGUE_FLAGS[key]
+    return None
+
+
+def _decorate_league_el(el, soup: BeautifulSoup) -> None:
+    """Put a discreet flag emoji before a league name element (idempotent)."""
+    for old in list(el.select(".lg-flag")):
+        old.decompose()
+    plain = _strip_flag_prefix(el.get_text(" ", strip=True))
+    if not plain:
+        return
+    flag = league_flag_for(plain)
+    el.clear()
+    if flag:
+        span = soup.new_tag("span")
+        span["class"] = ["lg-flag"]
+        span["aria-hidden"] = "true"
+        span.string = flag
+        el.append(span)
+        el.append(" ")
+    el.append(plain)
+
+
+def _decorate_card_sub(sub, soup: BeautifulSoup) -> None:
+    """Rebuild .card-sub with a flag before the league token (keeps <time>)."""
+    time_el = sub.find("time")
+    raw = sub.get_text(" ", strip=True)
+    parts = [p.strip() for p in re.split(r"\s*[·|]\s*", raw) if p.strip()]
+    if len(parts) < 2:
+        return
+    league = _strip_flag_prefix(parts[-1])
+    flag = league_flag_for(league)
+    time_txt = time_el.get_text(strip=True) if time_el else parts[0]
+    datetime = time_el.get("datetime") if time_el else None
+    mid_parts = []
+    for p in parts[1:-1]:
+        mid_parts.append(_strip_flag_prefix(p))
+    # If first part is the time, drop it from mid
+    if mid_parts and mid_parts[0] == time_txt:
+        mid_parts = mid_parts[1:]
+    elif parts[0] == time_txt:
+        pass
+    sub.clear()
+    if time_txt:
+        tclone = soup.new_tag("time")
+        if datetime:
+            tclone["datetime"] = datetime
+        tclone.string = time_txt
+        sub.append(tclone)
+    chunks: list[str] = []
+    if mid_parts:
+        chunks.extend(mid_parts)
+    if league:
+        # League rendered as nodes below
+        pass
+    # Join mid with ·
+    if chunks:
+        sub.append(" · " + " · ".join(chunks))
+    if league:
+        sub.append(" · ")
+        if flag:
+            span = soup.new_tag("span")
+            span["class"] = ["lg-flag"]
+            span["aria-hidden"] = "true"
+            span.string = flag
+            sub.append(span)
+            sub.append(" ")
+        sub.append(league)
+
+
+def inject_league_flags(soup: BeautifulSoup) -> None:
+    """Add discreet country flags before league names in the glance table + cards."""
+    for el in soup.select(".ts-lg, .mc-league, span.badge-meta"):
+        _decorate_league_el(el, soup)
+    for sub in soup.select(".card-sub"):
+        _decorate_card_sub(sub, soup)
+
+
+def _slug_from_href(href: str | None) -> str | None:
+    if not href:
+        return None
+    m = re.search(r"/match/([^/#]+)/?", href)
+    return m.group(1) if m else None
+
+
+def _load_day_picks_by_slug(date: str) -> dict[str, dict]:
+    """Read-only lookup of published picks for stable data-id / pattern stats."""
+    path = ROOT / "content" / "posts" / f"{date}.json"
+    if not path.exists():
+        return {}
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return {}
+    out: dict[str, dict] = {}
+    for pick in data.get("picks") or []:
+        slug = pick.get("slug")
+        if slug:
+            out[str(slug)] = pick
+    return out
+
+
+def _card_category_kind(card) -> str:
+    """fun | fun2 | value | top | board — from badges / section."""
+    for badge in card.select(".badge"):
+        classes = set(badge.get("class") or [])
+        text = badge.get_text(strip=True)
+        if "badge-cat-fun2" in classes or text in {
+            "Fun 2",
+            "Ιστορικό μοτίβο",
+            CAT_FULL["fun2"],
+        }:
+            return "fun2"
+        if "badge-cat-fun" in classes or text in {"Fun", "Στατιστική επιλογή", CAT_FULL["fun"]}:
+            return "fun"
+        if (
+            "badge-cat-value" in classes
+            or "badge-lab-value" in classes
+            or text in {"Value", "Κορυφαία επιλογή", CAT_FULL["value"]}
+        ):
+            return "value"
+        if "badge-lab-top" in classes or "badge-lab-none_top" in classes:
+            return "top"
+        if "Κορυφαία" in text:
+            return "top"
+    sec = card.find_parent(["section", "details"])
+    if sec is not None and sec.name == "details" and "legacy" in (sec.get("class") or []):
+        return "fun2"
+    if sec is not None and "sec-board_top" in (sec.get("class") or []):
+        return "top"
+    return "board"
+
+
+def _short_sel_label(sel: str) -> str:
+    sel = greek_decimals((sel or "").strip())
+    low = sel.lower()
+    if "γκολ-γκολ" in low or re.search(r"\bgg\b", sel, re.I) or "και οι δύο σκοράρουν" in low:
+        return "Γκολ-γκολ"
+    if re.search(r"\bng\b", sel, re.I) or "δεν σκοράρουν" in low:
+        return "NG"
+    m = re.search(r"(Under|Over)\s*([\d.,]+)", sel, re.I)
+    if m:
+        return f"{m.group(1).title()} {greek_decimals(m.group(2))}"
+    m = re.search(r"Νίκη γηπεδούχου\s*\(1\)", sel, re.I)
+    if m:
+        return "Άσσος (1)"
+    m = re.search(r"Νίκη φιλοξενούμενου\s*\(2\)", sel, re.I)
+    if m:
+        return "Διπλό (2)"
+    m = re.search(r"Ισοπαλία\s*\([ΧX]\)", sel, re.I)
+    if m:
+        return "Ισοπαλία (Χ)"
+    short = _short_market_label(sel)
+    return greek_decimals(short)
+
+
+def _form_chip_from_card(card) -> str:
+    for badge in card.select(".badge"):
+        text = badge.get_text(strip=True)
+        if text.startswith("φόρμα:"):
+            status = text.split(":", 1)[-1].strip()
+            return f"φόρμα τελ. 5: {status}"
+    form_dd = _fact_dd(card, "Φόρμα (τελ. 5)")
+    if form_dd:
+        t = form_dd.get_text(" ", strip=True).lower()
+        if "συμφωνεί" in t:
+            return "φόρμα τελ. 5: συμφωνεί"
+        if "διαφωνεί" in t or "αντίθετ" in t:
+            return "φόρμα τελ. 5: διαφωνεί"
+        if "ουδέτερ" in t:
+            return "φόρμα τελ. 5: ουδέτερη"
+    return ""
+
+
+def _soft_value_badge(kind: str) -> tuple[str, str]:
+    """Return (css_modifier_without_ts-val, label) for the Αξία column."""
+    if kind in {"value", "top"}:
+        return "ts-val-value", CAT_SHORT["value"]
+    if kind == "fun2":
+        return "ts-val-soft", CAT_SHORT["fun2"]
+    if kind == "fun":
+        return "ts-val-soft", CAT_SHORT["fun"]
+    return "ts-val-soft", "—"
+
+
+def _polish_existing_ts_row(tr, soup: BeautifulSoup) -> None:
+    """Rename labels / soften Όχι value / greek odds on an existing glance row."""
+    kind = (tr.get("data-kind") or "").lower()
+    if "ts-pattern" in (tr.get("class") or []) or kind in {"pattern", "fun2", "legacy"}:
+        cat_kind = "fun2"
+    elif kind in {"value"}:
+        cat_kind = "value"
+    elif kind in {"top", "board"} and tr.select_one(".ts-sec-top"):
+        cat_kind = "top"
+    else:
+        sec = tr.select_one(".ts-sec")
+        st = sec.get_text(strip=True) if sec else ""
+        if st in {"Μοτίβο", "Ιστορικό μοτίβο", "Fun 2"}:
+            cat_kind = "fun2"
+        elif st in {"Value", "Ευκαιρία", "Κορυφαία επιλογή", "Κορυφαία"}:
+            cat_kind = "value" if st == "Value" else "top"
+        elif st in {"Fun", "Στατιστική επιλογή", "Στατιστική"}:
+            cat_kind = "fun"
+        else:
+            cat_kind = "board"
+
+    sec = tr.select_one(".ts-sec")
+    if sec is not None:
+        if cat_kind == "fun2":
+            sec.string = "Μοτίβο"
+            classes = [c for c in (sec.get("class") or []) if c != "ts-sec-top"]
+            if "ts-sec-pat" not in classes:
+                classes.append("ts-sec-pat")
+            sec["class"] = classes
+            tr["data-kind"] = "pattern"
+            classes_tr = tr.get("class") or []
+            if "ts-pattern" not in classes_tr:
+                classes_tr = list(classes_tr) + ["ts-pattern"]
+                tr["class"] = classes_tr
+        elif cat_kind in {"value", "top"}:
+            sec.string = CAT_FULL["value"]
+            classes = [c for c in (sec.get("class") or []) if c != "ts-sec-pat"]
+            if "ts-sec-top" not in classes:
+                classes.append("ts-sec-top")
+            sec["class"] = classes
+        elif cat_kind == "fun":
+            sec.string = CAT_FULL["fun"]
+            classes = [
+                c
+                for c in (sec.get("class") or [])
+                if c not in {"ts-sec-pat", "ts-sec-top"}
+            ]
+            if "ts-sec-fun" not in classes:
+                classes.append("ts-sec-fun")
+            sec["class"] = classes
+            tr["data-kind"] = "fun"
+
+    # Soften Αξία column
+    lab = tr.select_one("td.c-lab")
+    if lab is not None:
+        mod, label = _soft_value_badge(cat_kind if cat_kind != "board" else "board")
+        # Keep ★ star notes if present
+        star = lab.select_one(".ts-star")
+        star_html = star if star else None
+        lab.clear()
+        wrap = soup.new_tag("span")
+        wrap["class"] = ["ts-lab-wrap"]
+        val = soup.new_tag("span")
+        val["class"] = ["ts-val", mod]
+        val.string = label
+        wrap.append(val)
+        if star_html is not None:
+            # Soften star copy
+            st = star_html.get_text(" ", strip=True)
+            st = st.replace("Καλύτερη της ημέρας", "Κορυφαία της ημέρας")
+            star_html.clear()
+            star_html.append(st)
+            wrap.append(star_html)
+        lab.append(wrap)
+
+    # Greek comma on @odds
+    for num in tr.select(".ts-num"):
+        t = num.get_text(strip=True)
+        nt = greek_decimals(t)
+        if nt != t:
+            num.string = nt
+
+
+def _build_ts_row_from_card(
+    soup: BeautifulSoup,
+    card,
+    pick_meta: dict | None,
+) -> object:
+    """Build a #tsBody <tr> for a pick card that is missing from the glance table."""
+    kind = _card_category_kind(card)
+    href_a = card.select_one("header.card-head h3 a, h3 a")
+    href = href_a.get("href") if href_a else ""
+    match_name = href_a.get_text(" ", strip=True) if href_a else ""
+    slug = _slug_from_href(href) or (pick_meta or {}).get("slug") or ""
+    pick_id = (pick_meta or {}).get("id") or ""
+    if not pick_id and card.get("id"):
+        pick_id = re.sub(r"^pick-", "", card["id"])
+    if not pick_id:
+        pick_id = slug.replace("/", "-")[:12] or "pick"
+
+    sub = card.select_one(".card-sub")
+    time_el = sub.find("time") if sub else None
+    ko = card.get("data-ko") or (time_el.get("datetime") if time_el else "") or ""
+    hm = ""
+    if time_el:
+        hm = time_el.get_text(strip=True)
+    elif ko and "T" in ko:
+        hm = ko.split("T", 1)[1][:5]
+    elif pick_meta and pick_meta.get("ko"):
+        hm = str(pick_meta["ko"])
+
+    league = ""
+    if sub:
+        parts = [p.strip() for p in re.split(r"\s*[·|]\s*", sub.get_text(" ", strip=True)) if p.strip()]
+        if parts:
+            league = _strip_flag_prefix(parts[-1])
+    if not league and pick_meta:
+        league = str(pick_meta.get("league_name") or "")
+
+    sel_dd = _fact_dd(card, "Επιλογή")
+    odds_dd = _fact_dd(card, "Απόδοση")
+    sel_txt = sel_dd.get_text(" ", strip=True) if sel_dd else (pick_meta or {}).get("sel") or ""
+    odds_raw = odds_dd.get_text(" ", strip=True) if odds_dd else ""
+    if not odds_raw and pick_meta and pick_meta.get("price") is not None:
+        odds_raw = str(pick_meta["price"])
+    odds_raw = odds_raw.lstrip("@")
+    odds_disp = f"@{greek_decimals(odds_raw)}" if odds_raw else ""
+
+    prob = None
+    if card.get("data-prob"):
+        try:
+            prob = float(card["data-prob"])
+        except ValueError:
+            prob = None
+    if prob is None and pick_meta and pick_meta.get("p_model") is not None:
+        try:
+            prob = float(pick_meta["p_model"])
+        except (TypeError, ValueError):
+            prob = None
+    form_chip = _form_chip_from_card(card)
+
+    tr = soup.new_tag("tr")
+    if kind == "fun2":
+        tr["class"] = ["ts-pattern"]
+        tr["data-kind"] = "pattern"
+    elif kind == "fun":
+        tr["class"] = ["ts-fun"]
+        tr["data-kind"] = "fun"
+    elif kind in {"value", "top"}:
+        tr["class"] = ["ts-top"]
+        tr["data-kind"] = "board"
+    else:
+        tr["data-kind"] = "board"
+
+    tr["data-id"] = str(pick_id)
+    if ko:
+        tr["data-ko"] = ko
+    if hm:
+        tr["data-hm"] = hm
+    # Pattern rows use historical hit_rate for sorting; model rows use p_model
+    pattern = (pick_meta or {}).get("pattern") if kind == "fun2" else None
+    if isinstance(pattern, dict) and pattern.get("hit_rate") is not None:
+        tr["data-prob"] = f"{float(pattern['hit_rate']):.4g}"
+    elif prob is not None:
+        tr["data-prob"] = f"{prob:.4g}"
+    tr["data-res"] = ""
+    tr["data-ft"] = ""
+
+    # Ώρα
+    td_ko = soup.new_tag("td")
+    td_ko["class"] = ["c-ko"]
+    ko_span = soup.new_tag("span")
+    ko_span["class"] = ["ts-ko"]
+    small = soup.new_tag("small")
+    small.string = "σέντρα"
+    ko_span.append(small)
+    ko_span.append(hm or "—")
+    td_ko.append(ko_span)
+    tr.append(td_ko)
+
+    # Αγώνας
+    td_m = soup.new_tag("td")
+    td_m["class"] = ["c-match"]
+    a = soup.new_tag("a")
+    a["href"] = href or f"/football-picks/match/{slug}/"
+    a.string = match_name or slug
+    td_m.append(a)
+    lg = soup.new_tag("span")
+    lg["class"] = ["ts-lg"]
+    lg.string = league
+    _decorate_league_el(lg, soup)
+    td_m.append(lg)
+    tr.append(td_m)
+
+    # Επιλογή
+    td_sel = soup.new_tag("td")
+    td_sel["class"] = ["c-sel"]
+    sec = soup.new_tag("span")
+    if kind == "fun2":
+        sec["class"] = ["ts-sec", "ts-sec-pat"]
+        sec.string = "Μοτίβο"
+        if isinstance(pattern, dict) and pattern.get("text"):
+            sec["title"] = str(pattern["text"])
+    elif kind == "fun":
+        sec["class"] = ["ts-sec", "ts-sec-fun"]
+        sec.string = CAT_FULL["fun"]
+    elif kind in {"value", "top"}:
+        sec["class"] = ["ts-sec", "ts-sec-top"]
+        sec.string = CAT_FULL["value"]
+    else:
+        sec["class"] = ["ts-sec"]
+        section = card.find_parent("section")
+        label = "Πρόταση"
+        if section is not None:
+            h2 = section.find("h2")
+            if h2:
+                label = h2.get_text(strip=True) or label
+        sec.string = label
+    td_sel.append(sec)
+    selt = soup.new_tag("span")
+    selt["class"] = ["ts-selt"]
+    selt.string = _short_sel_label(sel_txt)
+    td_sel.append(selt)
+    if form_chip:
+        form_el = soup.new_tag("span")
+        form_el["class"] = ["ts-form"]
+        form_el.string = form_chip
+        td_sel.append(form_el)
+    tr.append(td_sel)
+
+    # Απόδοση · Πιθ.
+    td_nums = soup.new_tag("td")
+    td_nums["class"] = ["c-nums"]
+    if odds_disp:
+        num = soup.new_tag("span")
+        num["class"] = ["ts-num"]
+        num.string = odds_disp
+        td_nums.append(num)
+    if kind == "fun2" and isinstance(pattern, dict):
+        hits = pattern.get("hits")
+        sample = pattern.get("sample")
+        rate = pattern.get("hit_rate")
+        pct = int(round(float(rate) * 100)) if rate is not None else None
+        if hits is not None and sample is not None and pct is not None:
+            td_nums.append(soup.new_tag("br"))
+            pat = soup.new_tag("span")
+            pat["class"] = ["ts-pat"]
+            pat["title"] = (
+                "Ιστορικό ποσοστό επιτυχίας του μοτίβου, όχι πιθανότητα μοντέλου"
+            )
+            pat.append("ιστορικό ")
+            b = soup.new_tag("b")
+            b.string = f"{hits}/{sample} · {pct}%"
+            pat.append(b)
+            td_nums.append(pat)
+            bar = soup.new_tag("span")
+            bar["class"] = ["ts-bar", "ts-bar-pat"]
+            fill = soup.new_tag("i")
+            fill["style"] = f"width:{pct}%"
+            bar.append(fill)
+            td_nums.append(bar)
+    elif prob is not None:
+        pct = max(0.0, min(1.0, float(prob))) * 100.0
+        pct_label = f"{pct:.0f}".replace(".", ",") + "%"
+        if odds_disp:
+            td_nums.append(" · ")
+        num2 = soup.new_tag("span")
+        num2["class"] = ["ts-num"]
+        num2.string = pct_label
+        td_nums.append(num2)
+        bar = soup.new_tag("span")
+        bar["class"] = ["ts-bar"]
+        fill = soup.new_tag("i")
+        fill["style"] = f"width:{pct:.0f}%"
+        bar.append(fill)
+        td_nums.append(bar)
+    tr.append(td_nums)
+
+    td_live = soup.new_tag("td")
+    td_live["class"] = ["c-live"]
+    td_live["aria-live"] = "polite"
+    tr.append(td_live)
+
+    td_lab = soup.new_tag("td")
+    td_lab["class"] = ["c-lab"]
+    wrap = soup.new_tag("span")
+    wrap["class"] = ["ts-lab-wrap"]
+    mod, label = _soft_value_badge(kind)
+    val = soup.new_tag("span")
+    val["class"] = ["ts-val", mod]
+    val.string = label
+    wrap.append(val)
+    td_lab.append(wrap)
+    tr.append(td_lab)
+    return tr
+
+
+def sync_today_summary(soup: BeautifulSoup, path: Path) -> None:
+    """Ensure #todaySum lists every pick card from #picksBoard (idempotent)."""
+    today = soup.find(id="todaySum")
+    board = soup.find(id="picksBoard")
+    tbody = soup.find(id="tsBody")
+    if today is None or board is None or tbody is None:
+        return
+
+    date = today.get("data-date") or ""
+    meta_by_slug = _load_day_picks_by_slug(date) if date else {}
+
+    # Index existing rows
+    existing_rows = [
+        tr
+        for tr in tbody.find_all("tr", recursive=False)
+        if "ts-grp" not in (tr.get("class") or [])
+    ]
+    covered: set[str] = set()
+    for tr in existing_rows:
+        for key in (
+            tr.get("data-id"),
+            _slug_from_href(
+                (tr.select_one("td.c-match a") or {}).get("href")
+                if tr.select_one("td.c-match a")
+                else None
+            ),
+        ):
+            if key:
+                covered.add(str(key))
+        a = tr.select_one("td.c-match a")
+        if a and a.get("href"):
+            covered.add(a["href"])
+            covered.add(a["href"].rstrip("/"))
+        _polish_existing_ts_row(tr, soup)
+
+    real_cards = [
+        c
+        for c in board.select("article.card")
+        if "empty" not in (c.get("class") or [])
+        and not c.find_parent(class_="about-pillars")
+    ]
+
+    missing_rows = []
+    for card in real_cards:
+        href_a = card.select_one("header.card-head h3 a, h3 a")
+        href = (href_a.get("href") if href_a else "") or ""
+        slug = _slug_from_href(href) or ""
+        meta = meta_by_slug.get(slug) if slug else None
+        pick_id = (meta or {}).get("id") or ""
+        keys = {k for k in (href, href.rstrip("/"), slug, pick_id) if k}
+        if keys & covered:
+            continue
+        row = _build_ts_row_from_card(soup, card, meta)
+        missing_rows.append(row)
+        covered |= keys
+        if row.get("data-id"):
+            covered.add(row["data-id"])
+
+    if missing_rows:
+        # Model / Fun picks before pattern rows (matches historical board ordering)
+        first_pat = None
+        for tr in tbody.find_all("tr", recursive=False):
+            if "ts-pattern" in (tr.get("class") or []) or tr.get("data-kind") == "pattern":
+                first_pat = tr
+                break
+        for row in missing_rows:
+            if first_pat is not None:
+                first_pat.insert_before(row)
+            else:
+                tbody.append(row)
+
+    # Refresh league flags on all glance leagues
+    for lg in tbody.select(".ts-lg"):
+        _decorate_league_el(lg, soup)
+
+    # Subtitle: total pick count
+    n = len(
+        [
+            tr
+            for tr in tbody.find_all("tr", recursive=False)
+            if "ts-grp" not in (tr.get("class") or []) and tr.get("data-id")
+        ]
+    )
+    sub = today.select_one(".ts-head .ts-sub")
+    if sub is not None and n > 0:
+        raw = sub.get_text(" ", strip=True)
+        # Keep leading date, rewrite middle count phrase
+        count_phrase = "1 πρόταση" if n == 1 else f"{n} προτάσεις"
+        if "·" in raw:
+            date_part = raw.split("·", 1)[0].strip()
+            sub.clear()
+            sub.append(
+                f"{date_part} · {count_phrase} · ώρες Ελλάδας · πάτα μια γραμμή για το κείμενο"
+            )
+        else:
+            sub.clear()
+            sub.append(
+                f"{count_phrase} · ώρες Ελλάδας · πάτα μια γραμμή για το κείμενο"
+            )
+
+    # Footnote under the table: drop Fun 2 jargon
+    for p in today.select("p.ts-sub"):
+        t = p.get_text(" ", strip=True)
+        if "Μοτίβο" in t or "Fun" in t:
+            p.clear()
+            p.append(
+                "✅/❌ μόνο στο τελικό σφύριγμα· στα ματς σε εξέλιξη το «στον δρόμο / πίσω» "
+                "δείχνει αν περνάει με το τωρινό σκορ. «Μοτίβο» = ιστορικό στατιστικό μοτίβο: "
+                "δείχνουμε πόσες φορές βγήκε ιστορικά (επιτυχίες/δείγμα), όχι πιθανότητα μοντέλου. "
+                "Παίζουμε υπεύθυνα, χωρίς εγγυήσεις. 18+."
+            )
 
 
 def enhance_match_cards(soup: BeautifulSoup) -> None:
@@ -1660,15 +2422,16 @@ def enhance_match_cards(soup: BeautifulSoup) -> None:
             # "21:30 · Δευτέρα 21/12 · Segunda División"
             parts = [p.strip() for p in re.split(r"\s*[·|]\s*", raw_sub) if p.strip()]
             if parts:
-                league = parts[-1]
+                league = _strip_flag_prefix(parts[-1])
                 if time_el and parts[0] == time_el.get_text(strip=True) and len(parts) > 1:
                     # last non-date-ish token
                     for p in reversed(parts):
-                        if p != time_el.get_text(strip=True) and not re.match(
+                        plain = _strip_flag_prefix(p)
+                        if plain != time_el.get_text(strip=True) and not re.match(
                             r"^(Δευτέρα|Τρίτη|Τετάρτη|Πέμπτη|Παρασκευή|Σάββατο|Κυριακή)",
-                            p,
+                            plain,
                         ):
-                            league = p
+                            league = plain
                             break
 
         sel_dd = _fact_dd(card, "Επιλογή")
@@ -1863,6 +2626,7 @@ def ensure_pick_tabs(soup: BeautifulSoup) -> None:
         "top": 0,
         "points": 0,
         "goals": 0,
+        "fun": 0,
         "fun2": 0,
     }
     real_cards = [
@@ -1874,39 +2638,23 @@ def ensure_pick_tabs(soup: BeautifulSoup) -> None:
     if counts["all"] == 0:
         return  # empty day — no tabs
 
-    for sec in board.select("section.sec-board_top"):
-        counts["top"] += len(
-            [c for c in sec.select("article.card") if "empty" not in (c.get("class") or [])]
-        )
-    for sec in board.select("section.sec-board_points, section.sec-points"):
-        counts["points"] += len(
-            [c for c in sec.select("article.card") if "empty" not in (c.get("class") or [])]
-        )
-    for sec in board.select("section.sec-board_goals, section.sec-goals"):
-        counts["goals"] += len(
-            [c for c in sec.select("article.card") if "empty" not in (c.get("class") or [])]
-        )
-    for det in board.select("details.legacy"):
-        counts["fun2"] += len(
-            [c for c in det.select("article.card") if "empty" not in (c.get("class") or [])]
-        )
-    # Market tab counts from data-cat (Κορυφαίες that are points/goals count here too;
-    # Fun 2-only cards stay on the Fun 2 tab only)
-    def _market_cats(card) -> list[str]:
-        cats = (card.get("data-cat") or "").split()
-        if "fun2" in cats and "top" not in cats:
-            return []
-        return cats
+    # Market / category counts from data-cat (μοτίβα inside Γκολ/Σημεία still count there)
+    def _cats(card) -> list[str]:
+        return (card.get("data-cat") or "").split()
 
-    counts["points"] = sum(1 for c in real_cards if "points" in _market_cats(c))
-    counts["goals"] = sum(1 for c in real_cards if "goals" in _market_cats(c))
+    counts["top"] = sum(1 for c in real_cards if "top" in _cats(c))
+    counts["points"] = sum(1 for c in real_cards if "points" in _cats(c))
+    counts["goals"] = sum(1 for c in real_cards if "goals" in _cats(c))
+    counts["fun"] = sum(1 for c in real_cards if "fun" in _cats(c))
+    counts["fun2"] = sum(1 for c in real_cards if "fun2" in _cats(c))
 
     labels = [
         ("all", "Όλα"),
         ("top", "Κορυφαίες"),
         ("points", "Σημεία"),
         ("goals", "Γκολ"),
-        ("fun2", "Fun 2"),
+        ("fun", "Στατιστική"),
+        ("fun2", "Μοτίβα"),
     ]
     visible = [(k, lab) for k, lab in labels if k == "all" or counts.get(k, 0) > 0]
     # Only "Όλα" → no need for tabs
@@ -2358,6 +3106,8 @@ def process_file(path: Path) -> bool:
     enhance_match_cards(soup)
     polish_featured_pick(soup, path)
     ensure_pick_tabs(soup)
+    sync_today_summary(soup, path)
+    inject_league_flags(soup)
     enhance_record_analytics(soup)
     ensure_share_meta(soup, path)
     ensure_copy_link(soup, path)
