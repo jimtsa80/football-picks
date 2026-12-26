@@ -1,29 +1,129 @@
 {
- "date": "2026-12-23",
- "updated_at": "2026-12-24T00:08:55+02:00",
- "updated_hm": "00:08",
+ "date": "2026-12-26",
+ "updated_at": "2026-12-26T18:01:56+02:00",
+ "updated_hm": "18:01",
  "picks": {
-  "7a2696cbf4a4": {
-   "st": "ft",
-   "ko": "20:00",
-   "score": "1-1",
-   "min": "",
+  "6fb6824296e1": {
+   "st": "ns",
+   "ko": "19:30"
+  },
+  "99d2986fd6b6": {
+   "st": "ht",
+   "ko": "17:00",
+   "score": "0-0",
+   "min": "Ημίχρ.",
+   "out": "loss",
+   "locked": false
+  },
+  "85565a617a6d": {
+   "st": "ht",
+   "ko": "17:00",
+   "score": "0-1",
+   "min": "Ημίχρ.",
    "out": "win",
-   "locked": true
+   "locked": false
+  },
+  "2d421618593b": {
+   "st": "ht",
+   "ko": "17:00",
+   "score": "0-0",
+   "min": "Ημίχρ.",
+   "out": "loss",
+   "locked": false
+  },
+  "0520c2db1598": {
+   "st": "ht",
+   "ko": "17:00",
+   "score": "1-0",
+   "min": "Ημίχρ.",
+   "out": "win",
+   "locked": false
+  },
+  "013814b457e5": {
+   "st": "ht",
+   "ko": "17:00",
+   "score": "1-1",
+   "min": "Ημίχρ.",
+   "out": "loss",
+   "locked": false
+  },
+  "459b313e4278": {
+   "st": "ht",
+   "ko": "17:00",
+   "score": "0-0",
+   "min": "Ημίχρ.",
+   "out": "loss",
+   "locked": false
+  },
+  "e66d7700b37f": {
+   "st": "ht",
+   "ko": "17:00",
+   "score": "0-0",
+   "min": "Ημίχρ.",
+   "out": "win",
+   "locked": false
+  },
+  "b85e16626e97": {
+   "st": "ht",
+   "ko": "17:00",
+   "score": "0-1",
+   "min": "Ημίχρ.",
+   "out": "loss",
+   "locked": false
+  },
+  "f7ec9f0ba577": {
+   "st": "ht",
+   "ko": "17:00",
+   "score": "0-1",
+   "min": "Ημίχρ.",
+   "out": "win",
+   "locked": false
+  },
+  "0081d1c8c94d": {
+   "st": "ht",
+   "ko": "17:00",
+   "score": "0-1",
+   "min": "Ημίχρ.",
+   "out": "loss",
+   "locked": false
+  },
+  "90b64de0a7c2": {
+   "st": "ns",
+   "ko": "19:45"
+  },
+  "64ad5ce9ab81": {
+   "st": "ns",
+   "ko": "19:30"
+  },
+  "a35265fe9628": {
+   "st": "ht",
+   "ko": "17:00",
+   "score": "2-0",
+   "min": "Ημίχρ.",
+   "out": "loss",
+   "locked": false
+  },
+  "6716b5e87512": {
+   "st": "ht",
+   "ko": "17:00",
+   "score": "0-1",
+   "min": "Ημίχρ.",
+   "out": "loss",
+   "locked": false
   }
  },
  "summary": {
-  "won": 1,
+  "won": 0,
   "lost": 0,
-  "running": 0,
-  "not_started": 0,
-  "total": 1
+  "running": 10,
+  "not_started": 2,
+  "total": 12
  },
  "summary_all": {
-  "won": 1,
+  "won": 0,
   "lost": 0,
-  "running": 0,
-  "not_started": 0,
-  "total": 1
+  "running": 12,
+  "not_started": 3,
+  "total": 15
  }
 }
