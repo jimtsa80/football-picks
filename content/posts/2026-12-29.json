@@ -1,0 +1,1379 @@
+{
+ "date": "2026-12-29",
+ "published_at": "2026-12-29T09:22:47+02:00",
+ "title": "Ευκαιρίες της ημέρας: Wrexham και Over 2.5 στο Everton – City",
+ "lede": "Η Wrexham φιλοξενεί την Blackburn με σαφή προβάδισμα στη φόρμα, ενώ το ματς Everton – Manchester City ξεχωρίζει για τα γκολ. Στα Σημεία κυριαρχούν οι νίκες γηπεδούχων, στα Γκολ δεσπόζουν τα Under.",
+ "texts": {
+  "76f1a440caa6": "Η Wrexham έχει 10 βαθμούς στα τελευταία 5 ματς, ενώ η Blackburn ψάχνει νίκη εδώ και 5 αγώνες. Η απόδοση 1,88 πληρώνει ελαφρώς πάνω από τη δίκαιη τιμή 1,85, με μικρή αξία. Η φόρμα των τελευταίων 5 συμφωνεί με την επιλογή.",
+  "a4519f2e3d90": "Σε 7 από τα τελευταία 10 παιχνίδια των δύο ομάδων μπήκαν 3+ γκολ, με τη Manchester City να έχει 10 γκολ στα τελευταία 5. Η απόδοση 1,62 για το Over 2.5 είναι η πιο ισορροπημένη της ημέρας απέναντι στη δίκαιη τιμή 1,63. Η φόρμα των τελευταίων 5 στηρίζει την ανάγνωση.",
+  "d0d7c3c1de35": "Η Middlesbrough δεν έχει χάσει στα 5 τελευταία ματς στην έδρα της, ενώ η Bolton έχει 12 βαθμούς στα 5 τελευταία. Η απόδοση 1,42 για τη νίκη γηπεδούχου πληρώνει λίγο πάνω από τη δίκαιη τιμή 1,40. Η φόρμα των τελευταίων 5 δεν δίνει καθαρό σήμα.",
+  "3eca4fb5c783": "Η Benfica έχει τον πρώτο λόγο στο ντέρμπι απέναντι στην Sporting CP, με την απόδοση 1,65 να πληρώνει ελαφρώς πάνω από τη δίκαιη τιμή 1,64. Η φόρμα των τελευταίων 5 δεν είναι διαθέσιμη για αυτή την αναμέτρηση.",
+  "051fda026d64": "Η West Brom δεν έχει χάσει στα 5 τελευταία ματς στην έδρα της, ενώ η Preston ψάχνει νίκη εδώ και 6 αγώνες. Η απόδοση 1,47 κάθεται κοντά στη δίκαιη τιμή 1,48. Η φόρμα των τελευταίων 5 συμφωνεί με την επιλογή.",
+  "514a6bdd3d87": "Η Manchester City έχει να χάσει 7 αγώνες, ενώ η Everton ψάχνει νίκη εδώ και 7 αγώνες. Η απόδοση 1,65 για τη νίκη φιλοξενούμενου κάθεται κοντά στη δίκαιη τιμή 1,66. Η φόρμα των τελευταίων 5 συμφωνεί με την επιλογή.",
+  "f5b8580780c0": "Η Burnley ψάχνει νίκη εδώ και 5 αγώνες, ενώ η Lincoln έχει 6 βαθμούς στα 5 τελευταία. Η απόδοση 2,30 κάθεται ακριβώς στη δίκαιη τιμή. Η φόρμα των τελευταίων 5 δεν στηρίζει πλήρως την επιλογή.",
+  "d81941b06375": "Σε 7 από τα τελευταία 10 παιχνίδια των Norwich και Charlton τα γκολ δεν ξεπέρασαν τα 3. Η απόδοση 1,57 για το Under 3.5 κάθεται κοντά στη δίκαιη τιμή 1,58. Η φόρμα των τελευταίων 5 συμφωνεί με την επιλογή.",
+  "d7ce5a172b00": "Σε 6 από τα τελευταία 10 παιχνίδια των Crewe και Tranmere τα γκολ δεν ξεπέρασαν τα 3. Η απόδοση 1,40 για το Under 3.5 κάθεται κοντά στη δίκαιη τιμή 1,43. Η φόρμα των τελευταίων 5 συμφωνεί με την επιλογή.",
+  "2d741880a23d": "Σε 6 από τα τελευταία 10 ματς των Plymouth και Milton Keynes Dons μπήκαν το πολύ 3 γκολ. Η απόδοση 1,50 για το Under 3.5 κάθεται κοντά στη δίκαιη τιμή 1,53. Η φόρμα των τελευταίων 5 συμφωνεί με την επιλογή.",
+  "dd93d6acb22a": "Πρόσφατα τα γκολ δεν λείπουν, αλλά η τιμή του Under 2.5 ξεχωρίζει απέναντι στη δίκαιη αποτίμηση. Η απόδοση 1,85 κάθεται κοντά στη δίκαιη τιμή 1,89. Η φόρμα των τελευταίων 5 συμφωνεί με την επιλογή.",
+  "5ea6a10d80ba": "Σε 8 από τα τελευταία 10 παιχνίδια των Rochdale και Salford City τα γκολ δεν ξεπέρασαν τα 3. Η απόδοση 1,55 για το Under 3.5 κάθεται κοντά στη δίκαιη τιμή 1,58. Η φόρμα των τελευταίων 5 συμφωνεί με την επιλογή."
+ },
+ "closing": "Στις προτάσεις της προηγούμενης μέρας βγήκαν σωστές 3 από τις 4 που κρίθηκαν (+0,54 μονάδες). Συνολικό ρεκόρ: Σημεία 84/144 σωστά, ROI -1,8%, Γκολ 99/173 σωστά, ROI -4,7%.",
+ "picks": [
+  {
+   "id": "76f1a440caa6",
+   "category": "board_top",
+   "label": "Ευκαιρία της ημέρας",
+   "date": "2026-12-29",
+   "ko": "20:00",
+   "league": "ENG2",
+   "league_name": "Championship",
+   "home": "Wrexham",
+   "away": "Blackburn",
+   "sel": "Νίκη γηπεδούχου (1)",
+   "sel_code": "1",
+   "price": 1.88,
+   "p_model": 0.54,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Wrexham 10β. (3-1-1), Blackburn 1β. (0-1-4) — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "top",
+   "rank": 1,
+   "fair_odds": 1.85,
+   "fair_p": 0.5396,
+   "edge": 0.0145,
+   "label_key": "small",
+   "label_text": "Μικρή αξία",
+   "stake_units": 0.5,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Η Wrexham υποδέχεται την Blackburn για τη Championship και ψάχνει το τρίποντο. Στα πέντε τελευταία ματς, η Wrexham έχει τρεις νίκες, μία ισοπαλία και μία ήττα, ενώ η Blackburn ψάχνει νίκη εδώ και 5 αγώνες. Μπροστά στον κόσμο της η Wrexham δεν έχει χάσει στα πέντε τελευταία ματς. Η απόδοση πληρώνει λίγο παραπάνω απ' ό,τι αξίζει. Η φόρμα των τελευταίων 5 στηρίζει την ανάγνωση. Η έγκυρη αγορά το τιμά στο 54%, δηλαδή δίκαιη απόδοση 1,85. Απουσίες: Blackburn: L. Miller, Gady Beyuku (τιμωρία), R. Alebiosu · Wrexham: S. Revan, C. O&apos;Hare. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,76 γκολ. Χωρίς εγγύηση: περίπου 46 στις 100 φορές αυτό δεν βγαίνει.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 3,
+     "d": 1,
+     "l": 1,
+     "gf": 7,
+     "ga": 4,
+     "cs": 1,
+     "scored_in": 4,
+     "le3": 5,
+     "ge3": 2,
+     "win_streak": 2,
+     "unbeaten": 2,
+     "winless": 0,
+     "venue": "home",
+     "vn": 5,
+     "vw": 4,
+     "vd": 1,
+     "vl": 0
+    },
+    "away": {
+     "n": 5,
+     "w": 0,
+     "d": 1,
+     "l": 4,
+     "gf": 5,
+     "ga": 11,
+     "cs": 0,
+     "scored_in": 3,
+     "le3": 2,
+     "ge3": 3,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 5,
+     "venue": "away",
+     "vn": 5,
+     "vw": 1,
+     "vd": 1,
+     "vl": 3
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Νίκη γηπεδούχου (1)"
+    ],
+    [
+     "Απόδοση",
+     "1,88"
+    ],
+    [
+     "Δίκαιη",
+     "1,85 (54%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Wrexham 10β. (3-1-1), Blackburn 1β. (0-1-4) — συμφωνεί."
+    ]
+   ],
+   "slug": "2026-12-29-wrexham-blackburn-1"
+  },
+  {
+   "id": "a4519f2e3d90",
+   "category": "board_top",
+   "label": "Ευκαιρία της ημέρας",
+   "date": "2026-12-29",
+   "ko": "22:15",
+   "league": "EPL",
+   "league_name": "Premier League",
+   "home": "Everton",
+   "away": "Manchester City",
+   "sel": "Over 2.5 γκολ",
+   "sel_code": "O2.5",
+   "price": 1.62,
+   "p_model": 0.612,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Everton Over 2.5 σε 4/5 (μ.ό. 3.0 γκολ), Manchester City σε 3/5 (μ.ό. 3.2 γκολ) — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "top",
+   "rank": 2,
+   "fair_odds": 1.63,
+   "fair_p": 0.6124,
+   "edge": -0.008,
+   "label_key": "none_top",
+   "label_text": "Καλύτερη της ημέρας",
+   "stake_units": 0.25,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Ματς με άρωμα γκολ: σε 7 από τα τελευταία 10 παιχνίδια των δύο ομάδων μπήκαν τρία ή περισσότερα. Η επίθεση της Manchester City έχει 10 γκολ στα πέντε τελευταία. Ανάμεσα στις σημερινές τιμές, αυτή ξεχωρίζει ως η πιο ισορροπημένη απέναντι στη δίκαιη αποτίμηση. Η φόρμα των τελευταίων 5 στηρίζει την ανάγνωση. Η έγκυρη αγορά το τιμά στο 61%, δηλαδή δίκαιη απόδοση 1,63. Απουσίες: Everton: J. Grealish, C. Norgaard · Manchester City: M. Kovacic. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 3,29 γκολ. Χωρίς εγγύηση: περίπου 39 στις 100 φορές αυτό δεν βγαίνει.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 0,
+     "d": 1,
+     "l": 4,
+     "gf": 5,
+     "ga": 10,
+     "cs": 0,
+     "scored_in": 4,
+     "le3": 4,
+     "ge3": 4,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 7,
+     "venue": "home",
+     "vn": 5,
+     "vw": 1,
+     "vd": 2,
+     "vl": 2
+    },
+    "away": {
+     "n": 5,
+     "w": 3,
+     "d": 2,
+     "l": 0,
+     "gf": 10,
+     "ga": 6,
+     "cs": 1,
+     "scored_in": 5,
+     "le3": 4,
+     "ge3": 3,
+     "win_streak": 2,
+     "unbeaten": 7,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 1,
+     "vd": 2,
+     "vl": 2
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Over 2.5 γκολ"
+    ],
+    [
+     "Απόδοση",
+     "1,62"
+    ],
+    [
+     "Δίκαιη",
+     "1,63 (61%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Everton Over 2.5 σε 4/5 (μ.ό. 3.0 γκολ), Manchester City σε 3/5 (μ.ό. 3.2 γκολ) — συμφωνεί."
+    ],
+    [
+     "Απουσίες",
+     "Everton: Friedkin Group, Norgaard"
+    ]
+   ],
+   "slug": "2026-12-29-everton-manchester-city-o2-5"
+  },
+  {
+   "id": "d0d7c3c1de35",
+   "category": "board_points",
+   "label": "Σημεία – Top 5",
+   "date": "2026-12-29",
+   "ko": "21:45",
+   "league": "ENG2",
+   "league_name": "Championship",
+   "home": "Middlesbrough",
+   "away": "Bolton",
+   "sel": "Νίκη γηπεδούχου (1)",
+   "sel_code": "1",
+   "price": 1.42,
+   "p_model": 0.712,
+   "form_status": "neutral",
+   "form_line": "Φόρμα (τελ. 5): Middlesbrough 10β. (3-1-1), Bolton 12β. (4-0-1).",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "points",
+   "rank": 1,
+   "fair_odds": 1.4,
+   "fair_p": 0.7124,
+   "edge": 0.0116,
+   "label_key": "small",
+   "label_text": "Μικρή αξία",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Η Middlesbrough υποδέχεται την Bolton για τη Championship και ψάχνει το τρίποντο. Στα πέντε τελευταία ματς, η Middlesbrough έχει τρεις νίκες, μία ισοπαλία και μία ήττα, ενώ η Bolton έχει τέσσερις νίκες και μία ήττα. Μπροστά στον κόσμο της η Middlesbrough δεν έχει χάσει στα πέντε τελευταία ματς. Η απόδοση πληρώνει λίγο παραπάνω απ' ό,τι αξίζει. Η φόρμα των τελευταίων 5 δεν δίνει καθαρό σήμα. Η έγκυρη αγορά το τιμά στο 71%, δηλαδή δίκαιη απόδοση 1,40. Απουσίες: Bolton: Gaizka Larrazabal (τιμωρία) · Middlesbrough: W. Lankshear. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,47 γκολ. Χωρίς εγγύηση: περίπου 29 στις 100 φορές αυτό δεν βγαίνει.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 3,
+     "d": 1,
+     "l": 1,
+     "gf": 7,
+     "ga": 3,
+     "cs": 2,
+     "scored_in": 4,
+     "le3": 4,
+     "ge3": 1,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 1,
+     "venue": "home",
+     "vn": 5,
+     "vw": 4,
+     "vd": 1,
+     "vl": 0
+    },
+    "away": {
+     "n": 5,
+     "w": 4,
+     "d": 0,
+     "l": 1,
+     "gf": 10,
+     "ga": 6,
+     "cs": 1,
+     "scored_in": 5,
+     "le3": 3,
+     "ge3": 4,
+     "win_streak": 1,
+     "unbeaten": 1,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 3,
+     "vd": 0,
+     "vl": 2
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Νίκη γηπεδούχου (1)"
+    ],
+    [
+     "Απόδοση",
+     "1,42"
+    ],
+    [
+     "Δίκαιη",
+     "1,40 (71%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "ουδέτερη · Middlesbrough 10β. (3-1-1), Bolton 12β. (4-0-1)."
+    ]
+   ],
+   "slug": "2026-12-29-middlesbrough-bolton-1"
+  },
+  {
+   "id": "3eca4fb5c783",
+   "category": "board_points",
+   "label": "Σημεία – Top 5",
+   "date": "2026-12-29",
+   "ko": "22:45",
+   "league": "POR",
+   "league_name": "Primeira Liga",
+   "home": "Benfica",
+   "away": "Sporting CP",
+   "sel": "Νίκη γηπεδούχου (1)",
+   "sel_code": "1",
+   "price": 1.65,
+   "p_model": 0.608,
+   "form_status": "missing",
+   "form_line": "Φόρμα (τελ. 5): δεν υπάρχουν αρκετά πρόσφατα ματς.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "points",
+   "rank": 2,
+   "fair_odds": 1.64,
+   "fair_p": 0.608,
+   "edge": 0.0032,
+   "label_key": "small",
+   "label_text": "Μικρή αξία",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Ματς με σαφή φαβορί στη Primeira Liga: η Benfica έχει τον πρώτο λόγο απέναντι στην Sporting CP. Η απόδοση πληρώνει λίγο παραπάνω απ' ό,τι αξίζει. Η φόρμα των τελευταίων 5 δεν είναι διαθέσιμη. Η έγκυρη αγορά το τιμά στο 61%, δηλαδή δίκαιη απόδοση 1,64. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 3,32 γκολ. Απουσίες: Benfica: Jogadores PT. Πρόκειται για ντέρμπι, με ιδιαίτερη φόρτιση. Χωρίς εγγύηση: περίπου 39 στις 100 φορές αυτό δεν βγαίνει.",
+   "story": null,
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Νίκη γηπεδούχου (1)"
+    ],
+    [
+     "Απόδοση",
+     "1,65"
+    ],
+    [
+     "Δίκαιη",
+     "1,64 (61%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "δεν υπάρχουν αρκετά πρόσφατα ματς."
+    ],
+    [
+     "Απουσίες",
+     "Benfica: Jogadores PT"
+    ]
+   ],
+   "slug": "2026-12-29-benfica-sporting-cp-1"
+  },
+  {
+   "id": "051fda026d64",
+   "category": "board_points",
+   "label": "Σημεία – Top 5",
+   "date": "2026-12-29",
+   "ko": "21:45",
+   "league": "ENG2",
+   "league_name": "Championship",
+   "home": "West Brom",
+   "away": "Preston",
+   "sel": "Νίκη γηπεδούχου (1)",
+   "sel_code": "1",
+   "price": 1.47,
+   "p_model": 0.678,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): West Brom 8β. (2-2-1), Preston 3β. (0-3-2) — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "points",
+   "rank": 3,
+   "fair_odds": 1.48,
+   "fair_p": 0.6776,
+   "edge": -0.0039,
+   "label_key": "none",
+   "label_text": "Επιλογή ημέρας",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Η West Brom υποδέχεται την Preston για τη Championship και ψάχνει το τρίποντο. Στα πέντε τελευταία ματς, η West Brom έχει δύο νίκες, δύο ισοπαλίες και μία ήττα, ενώ η Preston ψάχνει νίκη εδώ και 6 αγώνες. Μπροστά στον κόσμο της η West Brom δεν έχει χάσει στα πέντε τελευταία ματς. Η απόδοση κάθεται κοντά στη δίκαιη τιμή· η κάρτα δείχνει τα στοιχεία για να κρίνεις. Η φόρμα των τελευταίων 5 στηρίζει την ανάγνωση. Η έγκυρη αγορά το τιμά στο 68%, δηλαδή δίκαιη απόδοση 1,48. Απουσίες: Preston: Pol Valentín · West Brom: C. Townsend. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,60 γκολ. Χωρίς εγγύηση: περίπου 32 στις 100 φορές αυτό δεν βγαίνει.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 2,
+     "d": 2,
+     "l": 1,
+     "gf": 5,
+     "ga": 2,
+     "cs": 3,
+     "scored_in": 3,
+     "le3": 5,
+     "ge3": 0,
+     "win_streak": 0,
+     "unbeaten": 2,
+     "winless": 1,
+     "venue": "home",
+     "vn": 5,
+     "vw": 3,
+     "vd": 2,
+     "vl": 0
+    },
+    "away": {
+     "n": 5,
+     "w": 0,
+     "d": 3,
+     "l": 2,
+     "gf": 4,
+     "ga": 7,
+     "cs": 0,
+     "scored_in": 4,
+     "le3": 4,
+     "ge3": 1,
+     "win_streak": 0,
+     "unbeaten": 2,
+     "winless": 6,
+     "venue": "away",
+     "vn": 5,
+     "vw": 1,
+     "vd": 3,
+     "vl": 1
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Νίκη γηπεδούχου (1)"
+    ],
+    [
+     "Απόδοση",
+     "1,47"
+    ],
+    [
+     "Δίκαιη",
+     "1,48 (68%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "West Brom 8β. (2-2-1), Preston 3β. (0-3-2) — συμφωνεί."
+    ]
+   ],
+   "slug": "2026-12-29-west-brom-preston-1"
+  },
+  {
+   "id": "514a6bdd3d87",
+   "category": "board_points",
+   "label": "Σημεία – Top 5",
+   "date": "2026-12-29",
+   "ko": "22:15",
+   "league": "EPL",
+   "league_name": "Premier League",
+   "home": "Everton",
+   "away": "Manchester City",
+   "sel": "Νίκη φιλοξενούμενου (2)",
+   "sel_code": "2",
+   "price": 1.65,
+   "p_model": 0.603,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Everton 1β. (0-1-4), Manchester City 11β. (3-2-0) — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "points",
+   "rank": 4,
+   "fair_odds": 1.66,
+   "fair_p": 0.6026,
+   "edge": -0.0057,
+   "label_key": "none",
+   "label_text": "Επιλογή ημέρας",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Δύσκολη έξοδος για την Manchester City στην έδρα της Everton, αλλά τα προγνωστικά είναι με το μέρος της. Η Manchester City έχει να χάσει 7 αγώνες, ενώ η Everton ψάχνει νίκη εδώ και 7 αγώνες. Η απόδοση κάθεται κοντά στη δίκαιη τιμή· η κάρτα δείχνει τα στοιχεία για να κρίνεις. Η φόρμα των τελευταίων 5 στηρίζει την ανάγνωση. Η έγκυρη αγορά το τιμά στο 60%, δηλαδή δίκαιη απόδοση 1,66. Απουσίες: Everton: J. Grealish, C. Norgaard · Manchester City: M. Kovacic. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 3,29 γκολ. Χωρίς εγγύηση: περίπου 40 στις 100 φορές αυτό δεν βγαίνει.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 0,
+     "d": 1,
+     "l": 4,
+     "gf": 5,
+     "ga": 10,
+     "cs": 0,
+     "scored_in": 4,
+     "le3": 4,
+     "ge3": 4,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 7,
+     "venue": "home",
+     "vn": 5,
+     "vw": 1,
+     "vd": 2,
+     "vl": 2
+    },
+    "away": {
+     "n": 5,
+     "w": 3,
+     "d": 2,
+     "l": 0,
+     "gf": 10,
+     "ga": 6,
+     "cs": 1,
+     "scored_in": 5,
+     "le3": 4,
+     "ge3": 3,
+     "win_streak": 2,
+     "unbeaten": 7,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 1,
+     "vd": 2,
+     "vl": 2
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Νίκη φιλοξενούμενου (2)"
+    ],
+    [
+     "Απόδοση",
+     "1,65"
+    ],
+    [
+     "Δίκαιη",
+     "1,66 (60%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Everton 1β. (0-1-4), Manchester City 11β. (3-2-0) — συμφωνεί."
+    ],
+    [
+     "Απουσίες",
+     "Everton: Friedkin Group, Norgaard"
+    ]
+   ],
+   "slug": "2026-12-29-everton-manchester-city-2"
+  },
+  {
+   "id": "f5b8580780c0",
+   "category": "board_points",
+   "label": "Σημεία – Top 5",
+   "date": "2026-12-29",
+   "ko": "21:45",
+   "league": "ENG2",
+   "league_name": "Championship",
+   "home": "Burnley",
+   "away": "Lincoln",
+   "sel": "Νίκη γηπεδούχου (1)",
+   "sel_code": "1",
+   "price": 2.3,
+   "p_model": 0.434,
+   "form_status": "contradicts",
+   "form_line": "Φόρμα (τελ. 5): Burnley 3β. (0-3-2), Lincoln 6β. (1-3-1) — αντίθετη.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "points",
+   "rank": 5,
+   "fair_odds": 2.3,
+   "fair_p": 0.4342,
+   "edge": -0.0013,
+   "label_key": "none",
+   "label_text": "Επιλογή ημέρας",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Η Burnley υποδέχεται την Lincoln για τη Championship και ψάχνει το τρίποντο. Η Burnley ψάχνει νίκη εδώ και 5 αγώνες, ενώ η Lincoln έχει μία νίκη, τρεις ισοπαλίες και μία ήττα στα πέντε τελευταία. Μπροστά στον κόσμο της η Burnley δεν έχει νίκη στα πέντε τελευταία ματς. Η απόδοση κάθεται κοντά στη δίκαιη τιμή· η κάρτα δείχνει τα στοιχεία για να κρίνεις. Η φόρμα των τελευταίων 5 δεν στηρίζει πλήρως την επιλογή. Η έγκυρη αγορά το τιμά στο 43%, δηλαδή δίκαιη απόδοση 2,30. Απουσίες: Burnley: B. Amos, M. Obafemi, S. Sambo, R. Hatate. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,82 γκολ. Χωρίς εγγύηση: περίπου 57 στις 100 φορές αυτό δεν βγαίνει.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 0,
+     "d": 3,
+     "l": 2,
+     "gf": 6,
+     "ga": 10,
+     "cs": 0,
+     "scored_in": 4,
+     "le3": 4,
+     "ge3": 3,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 5,
+     "venue": "home",
+     "vn": 5,
+     "vw": 0,
+     "vd": 4,
+     "vl": 1
+    },
+    "away": {
+     "n": 5,
+     "w": 1,
+     "d": 3,
+     "l": 1,
+     "gf": 7,
+     "ga": 6,
+     "cs": 2,
+     "scored_in": 4,
+     "le3": 3,
+     "ge3": 2,
+     "win_streak": 0,
+     "unbeaten": 4,
+     "winless": 3,
+     "venue": "away",
+     "vn": 5,
+     "vw": 0,
+     "vd": 1,
+     "vl": 4
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Νίκη γηπεδούχου (1)"
+    ],
+    [
+     "Απόδοση",
+     "2,30"
+    ],
+    [
+     "Δίκαιη",
+     "2,30 (43%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "δεν συμφωνεί · Burnley 3β. (0-3-2), Lincoln 6β. (1-3-1) — αντίθετη."
+    ]
+   ],
+   "slug": "2026-12-29-burnley-lincoln-1"
+  },
+  {
+   "id": "d81941b06375",
+   "category": "board_goals",
+   "label": "Γκολ – Top 5",
+   "date": "2026-12-29",
+   "ko": "21:45",
+   "league": "ENG2",
+   "league_name": "Championship",
+   "home": "Norwich",
+   "away": "Charlton",
+   "sel": "Under 3.5 γκολ",
+   "sel_code": "U3.5",
+   "price": 1.57,
+   "p_model": 0.631,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Norwich Under 3.5 σε 2/5, Charlton σε 5/5 — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "goals",
+   "rank": 1,
+   "fair_odds": 1.58,
+   "fair_p": 0.6312,
+   "edge": -0.009,
+   "label_key": "none",
+   "label_text": "Επιλογή ημέρας",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Ματς που μάλλον θα παιχτεί «κλειστό»: σε 7 από τα τελευταία 10 παιχνίδια τους τα γκολ δεν ξεπέρασαν τα τρία. Η απόδοση κάθεται κοντά στη δίκαιη τιμή· η κάρτα δείχνει τα στοιχεία για να κρίνεις. Η φόρμα των τελευταίων 5 στηρίζει την ανάγνωση. Η έγκυρη αγορά το τιμά στο 63%, δηλαδή δίκαιη απόδοση 1,58. Απουσίες: Norwich: M. Kvistgaarden (τιμωρία), K. McLean (τιμωρία) · Charlton: H. Knibbs, Tyler Bindon (τιμωρία), C. Sichenje. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,72 γκολ. Χωρίς εγγύηση: περίπου 37 στις 100 φορές αυτό δεν βγαίνει.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 1,
+     "d": 4,
+     "l": 0,
+     "gf": 9,
+     "ga": 7,
+     "cs": 0,
+     "scored_in": 5,
+     "le3": 2,
+     "ge3": 3,
+     "win_streak": 0,
+     "unbeaten": 12,
+     "winless": 1,
+     "venue": "home",
+     "vn": 5,
+     "vw": 3,
+     "vd": 2,
+     "vl": 0
+    },
+    "away": {
+     "n": 5,
+     "w": 2,
+     "d": 2,
+     "l": 1,
+     "gf": 6,
+     "ga": 6,
+     "cs": 0,
+     "scored_in": 4,
+     "le3": 5,
+     "ge3": 2,
+     "win_streak": 1,
+     "unbeaten": 3,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 0,
+     "vd": 1,
+     "vl": 4
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Under 3.5 γκολ"
+    ],
+    [
+     "Απόδοση",
+     "1,57"
+    ],
+    [
+     "Δίκαιη",
+     "1,58 (63%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Norwich Under 3.5 σε 2/5, Charlton σε 5/5 — συμφωνεί."
+    ]
+   ],
+   "slug": "2026-12-29-norwich-charlton-u3-5"
+  },
+  {
+   "id": "d7ce5a172b00",
+   "category": "board_goals",
+   "label": "Γκολ – Top 5",
+   "date": "2026-12-29",
+   "ko": "21:45",
+   "league": "ENG4",
+   "league_name": "League Two",
+   "home": "Crewe",
+   "away": "Tranmere",
+   "sel": "Under 3.5 γκολ",
+   "sel_code": "U3.5",
+   "price": 1.4,
+   "p_model": 0.701,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Crewe Under 3.5 σε 3/5, Tranmere σε 3/5 — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "goals",
+   "rank": 2,
+   "fair_odds": 1.43,
+   "fair_p": 0.7011,
+   "edge": -0.0185,
+   "label_key": "none",
+   "label_text": "Επιλογή ημέρας",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Ματς που μάλλον θα παιχτεί «κλειστό»: σε 6 από τα τελευταία 10 παιχνίδια τους τα γκολ δεν ξεπέρασαν τα τρία. Η απόδοση κάθεται κοντά στη δίκαιη τιμή· η κάρτα δείχνει τα στοιχεία για να κρίνεις. Η φόρμα των τελευταίων 5 στηρίζει την ανάγνωση. Η έγκυρη αγορά το τιμά στο 70%, δηλαδή δίκαιη απόδοση 1,43. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 3,37 γκολ. Χωρίς εγγύηση: περίπου 30 στις 100 φορές αυτό δεν βγαίνει.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 1,
+     "d": 2,
+     "l": 2,
+     "gf": 8,
+     "ga": 9,
+     "cs": 1,
+     "scored_in": 5,
+     "le3": 3,
+     "ge3": 2,
+     "win_streak": 0,
+     "unbeaten": 2,
+     "winless": 3,
+     "venue": "home",
+     "vn": 5,
+     "vw": 1,
+     "vd": 3,
+     "vl": 1
+    },
+    "away": {
+     "n": 5,
+     "w": 4,
+     "d": 1,
+     "l": 0,
+     "gf": 12,
+     "ga": 4,
+     "cs": 1,
+     "scored_in": 5,
+     "le3": 3,
+     "ge3": 4,
+     "win_streak": 1,
+     "unbeaten": 6,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 2,
+     "vd": 2,
+     "vl": 1
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Under 3.5 γκολ"
+    ],
+    [
+     "Απόδοση",
+     "1,40"
+    ],
+    [
+     "Δίκαιη",
+     "1,43 (70%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Crewe Under 3.5 σε 3/5, Tranmere σε 3/5 — συμφωνεί."
+    ]
+   ],
+   "slug": "2026-12-29-crewe-tranmere-u3-5"
+  },
+  {
+   "id": "2d741880a23d",
+   "category": "board_goals",
+   "label": "Γκολ – Top 5",
+   "date": "2026-12-29",
+   "ko": "21:45",
+   "league": "ENG3",
+   "league_name": "League One",
+   "home": "Plymouth",
+   "away": "Milton Keynes Dons",
+   "sel": "Under 3.5 γκολ",
+   "sel_code": "U3.5",
+   "price": 1.5,
+   "p_model": 0.654,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Plymouth Under 3.5 σε 3/5, Milton Keynes Dons σε 3/5 — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "goals",
+   "rank": 3,
+   "fair_odds": 1.53,
+   "fair_p": 0.6544,
+   "edge": -0.0185,
+   "label_key": "none",
+   "label_text": "Επιλογή ημέρας",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Δεν περιμένουμε πυροτεχνήματα: σε 6 από τα τελευταία 10 ματς των δύο ομάδων μπήκαν το πολύ τρία γκολ. Η απόδοση κάθεται κοντά στη δίκαιη τιμή· η κάρτα δείχνει τα στοιχεία για να κρίνεις. Η φόρμα των τελευταίων 5 στηρίζει την ανάγνωση. Η έγκυρη αγορά το τιμά στο 65%, δηλαδή δίκαιη απόδοση 1,53. Απουσίες: Milton Keynes Dons: R. Hepburn-Murphy, A. Gilbey, C. MacGillivray, C. Goode (τιμωρία) και άλλοι 2 · Plymouth: M. Sorinola, J. Edwards, B. Ibrahim (τιμωρία), Owen Oseni (τιμωρία) και άλλοι 4. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,44 γκολ. Χωρίς εγγύηση: περίπου 35 στις 100 φορές αυτό δεν βγαίνει.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 1,
+     "d": 3,
+     "l": 1,
+     "gf": 7,
+     "ga": 6,
+     "cs": 1,
+     "scored_in": 4,
+     "le3": 3,
+     "ge3": 2,
+     "win_streak": 1,
+     "unbeaten": 2,
+     "winless": 0,
+     "venue": "home",
+     "vn": 5,
+     "vw": 0,
+     "vd": 3,
+     "vl": 2
+    },
+    "away": {
+     "n": 5,
+     "w": 2,
+     "d": 2,
+     "l": 1,
+     "gf": 9,
+     "ga": 6,
+     "cs": 0,
+     "scored_in": 4,
+     "le3": 3,
+     "ge3": 2,
+     "win_streak": 1,
+     "unbeaten": 1,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 1,
+     "vd": 3,
+     "vl": 1
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Under 3.5 γκολ"
+    ],
+    [
+     "Απόδοση",
+     "1,50"
+    ],
+    [
+     "Δίκαιη",
+     "1,53 (65%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Plymouth Under 3.5 σε 3/5, Milton Keynes Dons σε 3/5 — συμφωνεί."
+    ]
+   ],
+   "slug": "2026-12-29-plymouth-milton-keynes-dons-u3-5"
+  },
+  {
+   "id": "dd93d6acb22a",
+   "category": "board_goals",
+   "label": "Γκολ – Top 5",
+   "date": "2026-12-29",
+   "ko": "21:45",
+   "league": "ENG2",
+   "league_name": "Championship",
+   "home": "Derby",
+   "away": "Sheffield Utd",
+   "sel": "Under 2.5 γκολ",
+   "sel_code": "U2.5",
+   "price": 1.85,
+   "p_model": 0.53,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Derby Under 2.5 σε 4/5 (μ.ό. 2.0 γκολ), Sheffield Utd σε 3/5 (μ.ό. 2.4 γκολ) — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "goals",
+   "rank": 4,
+   "fair_odds": 1.89,
+   "fair_p": 0.5298,
+   "edge": -0.0199,
+   "label_key": "none",
+   "label_text": "Επιλογή ημέρας",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Πρόσφατα τα γκολ δεν λείπουν (η Derby 10 στα πέντε, η Sheffield Utd 12), αλλά η τιμή του Under ξεχωρίζει σήμερα απέναντι στη δίκαιη αποτίμηση. Η απόδοση κάθεται κοντά στη δίκαιη τιμή· η κάρτα δείχνει τα στοιχεία για να κρίνεις. Η φόρμα των τελευταίων 5 στηρίζει την ανάγνωση. Η έγκυρη αγορά το τιμά στο 53%, δηλαδή δίκαιη απόδοση 1,89. Απουσίες: Sheffield Utd: T. Chong · Derby: M. Clarke, P. Agyemang, D. Murkin. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,39 γκολ. Πρόκειται για ντέρμπι, με ιδιαίτερη φόρτιση. Χωρίς εγγύηση: περίπου 47 στις 100 φορές αυτό δεν βγαίνει.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 2,
+     "d": 3,
+     "l": 0,
+     "gf": 7,
+     "ga": 3,
+     "cs": 2,
+     "scored_in": 5,
+     "le3": 5,
+     "ge3": 1,
+     "win_streak": 0,
+     "unbeaten": 6,
+     "winless": 2,
+     "venue": "home",
+     "vn": 5,
+     "vw": 2,
+     "vd": 2,
+     "vl": 1
+    },
+    "away": {
+     "n": 5,
+     "w": 2,
+     "d": 2,
+     "l": 1,
+     "gf": 7,
+     "ga": 5,
+     "cs": 2,
+     "scored_in": 4,
+     "le3": 4,
+     "ge3": 2,
+     "win_streak": 1,
+     "unbeaten": 1,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 1,
+     "vd": 2,
+     "vl": 2
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Under 2.5 γκολ"
+    ],
+    [
+     "Απόδοση",
+     "1,85"
+    ],
+    [
+     "Δίκαιη",
+     "1,89 (53%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Derby Under 2.5 σε 4/5 (μ.ό. 2.0 γκολ), Sheffield Utd σε 3/5 (μ.ό. 2.4 γκολ) — συμφωνεί."
+    ]
+   ],
+   "slug": "2026-12-29-derby-sheffield-utd-u2-5"
+  },
+  {
+   "id": "5ea6a10d80ba",
+   "category": "board_goals",
+   "label": "Γκολ – Top 5",
+   "date": "2026-12-29",
+   "ko": "21:45",
+   "league": "ENG4",
+   "league_name": "League Two",
+   "home": "Rochdale",
+   "away": "Salford City",
+   "sel": "Under 3.5 γκολ",
+   "sel_code": "U3.5",
+   "price": 1.55,
+   "p_model": 0.632,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Rochdale Under 3.5 σε 3/5, Salford City σε 5/5 — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "goals",
+   "rank": 5,
+   "fair_odds": 1.58,
+   "fair_p": 0.6316,
+   "edge": -0.021,
+   "label_key": "none",
+   "label_text": "Επιλογή ημέρας",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Ματς που μάλλον θα παιχτεί «κλειστό»: σε 8 από τα τελευταία 10 παιχνίδια τους τα γκολ δεν ξεπέρασαν τα τρία. Η απόδοση κάθεται κοντά στη δίκαιη τιμή· η κάρτα δείχνει τα στοιχεία για να κρίνεις. Η φόρμα των τελευταίων 5 στηρίζει την ανάγνωση. Η έγκυρη αγορά το τιμά στο 63%, δηλαδή δίκαιη απόδοση 1,58. Στα πέντε τελευταία της λίγκας το αναμενόμενο xG βγάζει σύνολο 2,74 γκολ. Χωρίς εγγύηση: περίπου 37 στις 100 φορές αυτό δεν βγαίνει.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 4,
+     "d": 0,
+     "l": 1,
+     "gf": 10,
+     "ga": 7,
+     "cs": 1,
+     "scored_in": 5,
+     "le3": 3,
+     "ge3": 4,
+     "win_streak": 2,
+     "unbeaten": 2,
+     "winless": 0,
+     "venue": "home",
+     "vn": 5,
+     "vw": 2,
+     "vd": 1,
+     "vl": 2
+    },
+    "away": {
+     "n": 5,
+     "w": 1,
+     "d": 2,
+     "l": 2,
+     "gf": 5,
+     "ga": 6,
+     "cs": 1,
+     "scored_in": 5,
+     "le3": 5,
+     "ge3": 2,
+     "win_streak": 0,
+     "unbeaten": 3,
+     "winless": 2,
+     "venue": "away",
+     "vn": 5,
+     "vw": 2,
+     "vd": 2,
+     "vl": 1
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Under 3.5 γκολ"
+    ],
+    [
+     "Απόδοση",
+     "1,55"
+    ],
+    [
+     "Δίκαιη",
+     "1,58 (63%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Rochdale Under 3.5 σε 3/5, Salford City σε 5/5 — συμφωνεί."
+    ]
+   ],
+   "slug": "2026-12-29-rochdale-salford-city-u3-5"
+  }
+ ],
+ "generator": "llm",
+ "model": "cloudflare:@cf/qwen/qwen3.8-27b",
+ "board_intro": "Οι κορυφαίες επιλογές πληρώνουν λίγο παραπάνω απ' ό,τι αξίζουν. Στο επίκεντρο: Wrexham – Blackburn (Νίκη γηπεδούχου (1)) · Everton – Manchester City (Over 2.5 γκολ).",
+ "facts": {
+  "76f1a440caa6": [
+   [
+    "Επιλογή",
+    "Νίκη γηπεδούχου (1)"
+   ],
+   [
+    "Απόδοση",
+    "1,88"
+   ],
+   [
+    "Δίκαιη",
+    "1,85 (54%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Wrexham 10β. (3-1-1), Blackburn 1β. (0-1-4) — συμφωνεί."
+   ]
+  ],
+  "a4519f2e3d90": [
+   [
+    "Επιλογή",
+    "Over 2.5 γκολ"
+   ],
+   [
+    "Απόδοση",
+    "1,62"
+   ],
+   [
+    "Δίκαιη",
+    "1,63 (61%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Everton Over 2.5 σε 4/5 (μ.ό. 3.0 γκολ), Manchester City σε 3/5 (μ.ό. 3.2 γκολ) — συμφωνεί."
+   ],
+   [
+    "Απουσίες",
+    "Everton: Friedkin Group, Norgaard"
+   ]
+  ],
+  "d0d7c3c1de35": [
+   [
+    "Επιλογή",
+    "Νίκη γηπεδούχου (1)"
+   ],
+   [
+    "Απόδοση",
+    "1,42"
+   ],
+   [
+    "Δίκαιη",
+    "1,40 (71%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "ουδέτερη · Middlesbrough 10β. (3-1-1), Bolton 12β. (4-0-1)."
+   ]
+  ],
+  "3eca4fb5c783": [
+   [
+    "Επιλογή",
+    "Νίκη γηπεδούχου (1)"
+   ],
+   [
+    "Απόδοση",
+    "1,65"
+   ],
+   [
+    "Δίκαιη",
+    "1,64 (61%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "δεν υπάρχουν αρκετά πρόσφατα ματς."
+   ],
+   [
+    "Απουσίες",
+    "Benfica: Jogadores PT"
+   ]
+  ],
+  "051fda026d64": [
+   [
+    "Επιλογή",
+    "Νίκη γηπεδούχου (1)"
+   ],
+   [
+    "Απόδοση",
+    "1,47"
+   ],
+   [
+    "Δίκαιη",
+    "1,48 (68%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "West Brom 8β. (2-2-1), Preston 3β. (0-3-2) — συμφωνεί."
+   ]
+  ],
+  "514a6bdd3d87": [
+   [
+    "Επιλογή",
+    "Νίκη φιλοξενούμενου (2)"
+   ],
+   [
+    "Απόδοση",
+    "1,65"
+   ],
+   [
+    "Δίκαιη",
+    "1,66 (60%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Everton 1β. (0-1-4), Manchester City 11β. (3-2-0) — συμφωνεί."
+   ],
+   [
+    "Απουσίες",
+    "Everton: Friedkin Group, Norgaard"
+   ]
+  ],
+  "f5b8580780c0": [
+   [
+    "Επιλογή",
+    "Νίκη γηπεδούχου (1)"
+   ],
+   [
+    "Απόδοση",
+    "2,30"
+   ],
+   [
+    "Δίκαιη",
+    "2,30 (43%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "δεν συμφωνεί · Burnley 3β. (0-3-2), Lincoln 6β. (1-3-1) — αντίθετη."
+   ]
+  ],
+  "d81941b06375": [
+   [
+    "Επιλογή",
+    "Under 3.5 γκολ"
+   ],
+   [
+    "Απόδοση",
+    "1,57"
+   ],
+   [
+    "Δίκαιη",
+    "1,58 (63%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Norwich Under 3.5 σε 2/5, Charlton σε 5/5 — συμφωνεί."
+   ]
+  ],
+  "d7ce5a172b00": [
+   [
+    "Επιλογή",
+    "Under 3.5 γκολ"
+   ],
+   [
+    "Απόδοση",
+    "1,40"
+   ],
+   [
+    "Δίκαιη",
+    "1,43 (70%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Crewe Under 3.5 σε 3/5, Tranmere σε 3/5 — συμφωνεί."
+   ]
+  ],
+  "2d741880a23d": [
+   [
+    "Επιλογή",
+    "Under 3.5 γκολ"
+   ],
+   [
+    "Απόδοση",
+    "1,50"
+   ],
+   [
+    "Δίκαιη",
+    "1,53 (65%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Plymouth Under 3.5 σε 3/5, Milton Keynes Dons σε 3/5 — συμφωνεί."
+   ]
+  ],
+  "dd93d6acb22a": [
+   [
+    "Επιλογή",
+    "Under 2.5 γκολ"
+   ],
+   [
+    "Απόδοση",
+    "1,85"
+   ],
+   [
+    "Δίκαιη",
+    "1,89 (53%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Derby Under 2.5 σε 4/5 (μ.ό. 2.0 γκολ), Sheffield Utd σε 3/5 (μ.ό. 2.4 γκολ) — συμφωνεί."
+   ]
+  ],
+  "5ea6a10d80ba": [
+   [
+    "Επιλογή",
+    "Under 3.5 γκολ"
+   ],
+   [
+    "Απόδοση",
+    "1,55"
+   ],
+   [
+    "Δίκαιη",
+    "1,58 (63%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Rochdale Under 3.5 σε 3/5, Salford City σε 5/5 — συμφωνεί."
+   ]
+  ]
+ }
+}
