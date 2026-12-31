@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
- "updated_at": "2026-12-31T00:08:58+02:00",
- "updated_hm": "00:08",
+ "updated_at": "2026-12-31T09:17:30+02:00",
+ "updated_hm": "09:17",
  "picks": {
   "4362e9590ee2": {
    "st": "ft",
@@ -76,10 +76,10 @@
    "locked": true
   },
   "4127f87e2ee2": {
-   "st": "live",
+   "st": "ft",
    "ko": "22:15",
-   "score": "2-4",
-   "min": "88′",
+   "score": "2-5",
+   "min": "",
    "out": "win",
    "locked": true
   },
