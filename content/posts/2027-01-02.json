@@ -1,0 +1,1518 @@
+{
+ "date": "2027-01-02",
+ "published_at": "2027-01-02T09:26:32+02:00",
+ "title": "Ευκαιρίες της Ημέρας: Σάββατο 2 Ιανουαρίου 2027",
+ "lede": "Σήμερα ξεχωρίζουν τρεις επιλογές με καθαρή value στα γκολ και στα σημεία, ενώ η φόρμα των ομάδων στηρίζει την ανάγνωση σε όλες τις περιπτώσεις. Στα Γκολ, το Under 3.5 στο Motherwell – ST Johnstone και το Under 2.5 στο Grenoble – Sochaux προσφέρουν απόδοση πάνω από τη δίκαιη τιμή, ενώ στη Serie A η Roma φαίνεται να έχει ελαφρύ πλεονέκτημα απέναντι στην Frosinone.",
+ "texts": {
+  "7de232bc6527": "Το Motherwell – ST Johnstone μοιάζει με ματς «κλειστό», καθώς σε 6 από τα τελευταία 10 παιχνίδια των δύο ομάδων τα γκολ δεν ξεπέρασαν τα τρία. Η Motherwell έχει Under 3.5 σε 5/5 στα τελευταία της 5, ενώ η ST Johnstone σε 1/5, με τη φόρμα να συμφωνεί πλήρως με την επιλογή. Η απόδοση 1,42 προσφέρει value απέναντι στη δίκαιη τιμή 1,38, χωρίς εγγύηση.",
+  "e0876e971b75": "Στο Grenoble – Sochaux, τα γκολ δεν λείπουν πρόσφατα (14 και 8 αντίστοιχα), αλλά η τιμή του Under 2.5 ξεχωρίζει απέναντι στη δίκαιη αποτίμηση. Η φόρμα των τελευταίων 5 στηρίζει την ανάγνωση, με τη Grenoble να έχει Under 2.5 σε 2/5 και τη Sochaux σε 4/5. Η απόδοση 1,65 προσφέρει value, χωρίς εγγύηση.",
+  "05b4501de1dc": "Η AS Roma υποδέχεται την Frosinone με ελαφρύ πλεονέκτημα στη δίκαιη τιμή, καθώς η έγκυρη αγορά το τιμά στο 70%. Στα πέντε τελευταία, η Roma έχει 2 νίκες και 3 ήττες, ενώ η Frosinone 2 νίκες, 1 ισοπαλία και 2 ήττες, με τη φόρμα να μην δίνει καθαρό σήμα. Η απόδοση 1,45 προσφέρει μικρή αξία, χωρίς εγγύηση.",
+  "578acf47e3d8": "Η Nottingham Forest υποδέχεται την Fulham, η οποία ψάχνει νίκη εδώ και 10 αγώνες. Η φόρμα των τελευταίων 5 στηρίζει την ανάγνωση, με τη Forest να έχει 1 νίκη, 3 ισοπαλίες και 1 ήττα, ενώ η Fulham 0 νίκες, 1 ισοπαλία και 4 ήττες. Η απόδοση 1,91 προσφέρει μικρή αξία, χωρίς εγγύηση.",
+  "24c8199115b1": "Στη Segunda División, η Eibar μπαίνει στο γήπεδο με τον ρόλο του φαβορί απέναντι στην Real Sociedad II. Η τιμή είναι ελαφρώς υπέρ της επιλογής, με τη δίκαιη απόδοση να είναι 1,69. Η φόρμα των τελευταίων 5 δεν είναι διαθέσιμη, χωρίς εγγύηση.",
+  "24d64a9f87c2": "Δύσκολη έξοδος για την Atletico Madrid στην έδρα της Rayo Vallecano, αλλά τα προγνωστικά είναι με το μέρος της. Η Rayo έχει 3 νίκες και 2 ήττες στα τελευταία 5, ενώ η Atletico 2 νίκες, 1 ισοπαλία και 2 ήττες, με τη φόρμα να μην στηρίζει πλήρως την επιλογή. Η απόδοση 1,72 προσφέρει μικρή αξία, χωρίς εγγύηση.",
+  "84608a65e27f": "Η Brighton έχει να χάσει 6 αγώνες, ενώ η Manchester United έχει 3 νίκες και 2 ήττες στα τελευταία 5. Η φόρμα των τελευταίων 5 στηρίζει την ανάγνωση, με τη Brighton να μετράει 4 νίκες στα 5 τελευταία στην έδρα της. Η απόδοση 1,82 κάθεται κοντά στη δίκαιη τιμή, χωρίς εγγύηση.",
+  "9e9ecf3c65ab": "Η Brentford υποδέχεται την Crystal Palace για τη Premier League, με τη Brentford να έχει 2 νίκες, 2 ισοπαλίες και 1 ήττα στα τελευταία 5. Η Crystal Palace έχει 1 νίκη, 3 ισοπαλίες και 1 ήττα, με τη φόρμα να στηρίζει την ανάγνωση. Η απόδοση 1,60 κάθεται κοντά στη δίκαιη τιμή, χωρίς εγγύηση.",
+  "531bc6fd5f70": "Over με στήριξη τιμής περισσότερο από φόρμας: σε 4 από τα τελευταία 10 ματς μπήκαν τρία+ γκολ. Η Cagliari έχει 8 γκολ στα πέντε τελευταία, η Genoa 15, με τη φόρμα να στηρίζει την ανάγνωση. Η απόδοση 1,50 προσφέρει μικρή αξία, χωρίς εγγύηση.",
+  "cd0ea5a61675": "Δεν περιμένουμε πυροτεχνήματα: σε 6 από τα τελευταία 10 ματς των δύο ομάδων μπήκαν το πολύ τρία γκολ. Η Rodez έχει Under 3.5 σε 3/5, η RED Star FC 93 σε 3/5, με τη φόρμα να στηρίζει την ανάγνωση. Η απόδοση 1,57 κάθεται κοντά στη δίκαιη τιμή, χωρίς εγγύηση.",
+  "e3bb57a870c8": "Ματς που μάλλον θα παιχτεί «κλειστό»: σε 6 από τα τελευταία 10 παιχνίδια τους τα γκολ δεν ξεπέρασαν τα τρία. Η Toulouse έχει Under 3.5 σε 3/5, η Angers σε 3/5, με τη φόρμα να στηρίζει την ανάγνωση. Η απόδοση 1,53 κάθεται κοντά στη δίκαιη τιμή, χωρίς εγγύηση.",
+  "78a4c3aa99c4": "Ματς που μάλλον θα παιχτεί «κλειστό»: σε 6 από τα τελευταία 10 παιχνίδια τους τα γκολ δεν ξεπέρασαν τα τρία. Η Dundee έχει Under 3.5 σε 3/5, η Dundee Utd σε 3/5, με τη φόρμα να στηρίζει την ανάγνωση. Η απόδοση 1,50 κάθεται κοντά στη δίκαιη τιμή, χωρίς εγγύηση.",
+  "55da009ffd4d": "Οι δύο ομάδες ανοίγουν τα ματς τους: σε 9 από τα τελευταία 10 είδαμε τουλάχιστον τρία γκολ. Η επίθεση της Frosinone έχει 13 γκολ στα πέντε τελευταία, με τη φόρμα να στηρίζει την ανάγνωση. Η απόδοση 1,47 κάθεται κοντά στη δίκαιη τιμή, χωρίς εγγύηση."
+ },
+ "closing": "Στις προτάσεις της προηγούμενης μέρας βγήκαν σωστές 9 από τις 12 που κρίθηκαν (+2,37 μονάδες). Συνολικό ρεκόρ: Σημεία 98/162 σωστά, ROI +2,1%, Γκολ 108/190 σωστά, ROI -6,0%.",
+ "picks": [
+  {
+   "id": "7de232bc6527",
+   "category": "board_top",
+   "label": "Ευκαιρία της ημέρας",
+   "date": "2027-01-02",
+   "ko": "17:00",
+   "league": "SCO",
+   "league_name": "Scottish Premiership",
+   "home": "Motherwell",
+   "away": "ST Johnstone",
+   "sel": "Under 3.5 γκολ",
+   "sel_code": "U3.5",
+   "price": 1.42,
+   "p_model": 0.725,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Motherwell Under 3.5 σε 5/5, ST Johnstone σε 1/5 — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "top",
+   "rank": 1,
+   "fair_odds": 1.38,
+   "fair_p": 0.7248,
+   "edge": 0.0292,
+   "label_key": "value",
+   "label_text": "VALUE",
+   "stake_units": 1.0,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Ματς που μάλλον θα παιχτεί «κλειστό»: σε 6 από τα τελευταία 10 παιχνίδια τους τα γκολ δεν ξεπέρασαν τα τρία. Το ενδιαφέρον είναι στην απόδοση: πληρώνει ξεκάθαρα περισσότερο απ' όσο αξίζει το σημείο. Η φόρμα των τελευταίων 5 στηρίζει την ανάγνωση. Η έγκυρη αγορά το τιμά στο 72%, δηλαδή δίκαιη απόδοση 1,38. Χωρίς εγγύηση: περίπου 28 στις 100 φορές αυτό δεν βγαίνει.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 1,
+     "d": 2,
+     "l": 2,
+     "gf": 4,
+     "ga": 6,
+     "cs": 1,
+     "scored_in": 3,
+     "le3": 5,
+     "ge3": 1,
+     "win_streak": 0,
+     "unbeaten": 3,
+     "winless": 2,
+     "venue": "home",
+     "vn": 5,
+     "vw": 3,
+     "vd": 0,
+     "vl": 2
+    },
+    "away": {
+     "n": 5,
+     "w": 0,
+     "d": 2,
+     "l": 3,
+     "gf": 6,
+     "ga": 14,
+     "cs": 1,
+     "scored_in": 4,
+     "le3": 1,
+     "ge3": 4,
+     "win_streak": 0,
+     "unbeaten": 1,
+     "winless": 5,
+     "venue": "away",
+     "vn": 5,
+     "vw": 1,
+     "vd": 2,
+     "vl": 2
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Under 3.5 γκολ"
+    ],
+    [
+     "Απόδοση",
+     "1,42"
+    ],
+    [
+     "Δίκαιη",
+     "1,38 (72%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Motherwell Under 3.5 σε 5/5, ST Johnstone σε 1/5 — συμφωνεί."
+    ]
+   ],
+   "slug": "2027-01-02-motherwell-st-johnstone-u3-5"
+  },
+  {
+   "id": "e0876e971b75",
+   "category": "board_top",
+   "label": "Ευκαιρία της ημέρας",
+   "date": "2027-01-02",
+   "ko": "20:00",
+   "league": "FRA2",
+   "league_name": "Ligue 2",
+   "home": "Grenoble",
+   "away": "Sochaux",
+   "sel": "Under 2.5 γκολ",
+   "sel_code": "U2.5",
+   "price": 1.65,
+   "p_model": 0.62,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Grenoble Under 2.5 σε 2/5 (μ.ό. 2.8 γκολ), Sochaux σε 4/5 (μ.ό. 1.6 γκολ) — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "top",
+   "rank": 2,
+   "fair_odds": 1.61,
+   "fair_p": 0.62,
+   "edge": 0.023,
+   "label_key": "value",
+   "label_text": "VALUE",
+   "stake_units": 1.0,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Πρόσφατα τα γκολ δεν λείπουν (η Grenoble 14 στα πέντε, η Sochaux 8), αλλά η τιμή του Under ξεχωρίζει σήμερα απέναντι στη δίκαιη αποτίμηση. Το ενδιαφέρον είναι στην απόδοση: πληρώνει ξεκάθαρα περισσότερο απ' όσο αξίζει το σημείο. Η φόρμα των τελευταίων 5 στηρίζει την ανάγνωση. Η έγκυρη αγορά το τιμά στο 62%, δηλαδή δίκαιη απόδοση 1,61. Απουσίες: Grenoble: Ange-Loïc N'Gatta. Χωρίς εγγύηση: περίπου 38 στις 100 φορές αυτό δεν βγαίνει.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 1,
+     "d": 0,
+     "l": 4,
+     "gf": 5,
+     "ga": 9,
+     "cs": 0,
+     "scored_in": 3,
+     "le3": 3,
+     "ge3": 3,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 3,
+     "venue": "home",
+     "vn": 5,
+     "vw": 1,
+     "vd": 1,
+     "vl": 3
+    },
+    "away": {
+     "n": 5,
+     "w": 0,
+     "d": 2,
+     "l": 3,
+     "gf": 2,
+     "ga": 6,
+     "cs": 2,
+     "scored_in": 1,
+     "le3": 4,
+     "ge3": 1,
+     "win_streak": 0,
+     "unbeaten": 2,
+     "winless": 9,
+     "venue": "away",
+     "vn": 5,
+     "vw": 0,
+     "vd": 2,
+     "vl": 3
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Under 2.5 γκολ"
+    ],
+    [
+     "Απόδοση",
+     "1,65"
+    ],
+    [
+     "Δίκαιη",
+     "1,61 (62%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Grenoble Under 2.5 σε 2/5 (μ.ό. 2.8 γκολ), Sochaux σε 4/5 (μ.ό. 1.6 γκολ) — συμφωνεί."
+    ],
+    [
+     "Απουσίες",
+     "Grenoble: Ange-Loïc N'Gatta"
+    ]
+   ],
+   "slug": "2027-01-02-grenoble-sochaux-u2-5"
+  },
+  {
+   "id": "05b4501de1dc",
+   "category": "board_top",
+   "label": "Ευκαιρία της ημέρας",
+   "date": "2027-01-02",
+   "ko": "19:00",
+   "league": "ITA",
+   "league_name": "Serie A",
+   "home": "AS Roma",
+   "away": "Frosinone",
+   "sel": "Νίκη γηπεδούχου (1)",
+   "sel_code": "1",
+   "price": 1.45,
+   "p_model": 0.699,
+   "form_status": "neutral",
+   "form_line": "Φόρμα (τελ. 5): AS Roma 6β. (2-0-3), Frosinone 7β. (2-1-2).",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "top",
+   "rank": 3,
+   "fair_odds": 1.43,
+   "fair_p": 0.6987,
+   "edge": 0.0131,
+   "label_key": "small",
+   "label_text": "Μικρή αξία",
+   "stake_units": 0.5,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Στην έδρα της η AS Roma θέλει να επιβάλει τον ρυθμό της απέναντι στην Frosinone. Στα πέντε τελευταία ματς, η AS Roma έχει δύο νίκες και τρεις ήττες, ενώ η Frosinone έχει δύο νίκες, μία ισοπαλία και δύο ήττες. Μπροστά στον κόσμο της η AS Roma μετράει τέσσερις νίκες στα πέντε τελευταία ματς. Η τιμή είναι ελαφρώς υπέρ της επιλογής. Η φόρμα των τελευταίων 5 δεν δίνει καθαρό σήμα. Η έγκυρη αγορά το τιμά στο 70%, δηλαδή δίκαιη απόδοση 1,43. Απουσίες: AS Roma: M. Hermoso, G. Mancini, N. Molina αμφίβολος · Frosinone: O. Fayed, A. Oyono. Χωρίς εγγύηση: περίπου 30 στις 100 φορές αυτό δεν βγαίνει.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 2,
+     "d": 0,
+     "l": 3,
+     "gf": 10,
+     "ga": 7,
+     "cs": 1,
+     "scored_in": 3,
+     "le3": 3,
+     "ge3": 4,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 3,
+     "venue": "home",
+     "vn": 5,
+     "vw": 4,
+     "vd": 0,
+     "vl": 1
+    },
+    "away": {
+     "n": 5,
+     "w": 2,
+     "d": 1,
+     "l": 2,
+     "gf": 13,
+     "ga": 17,
+     "cs": 1,
+     "scored_in": 5,
+     "le3": 1,
+     "ge3": 5,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 1,
+     "venue": "away",
+     "vn": 5,
+     "vw": 1,
+     "vd": 1,
+     "vl": 3
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Νίκη γηπεδούχου (1)"
+    ],
+    [
+     "Απόδοση",
+     "1,45"
+    ],
+    [
+     "Δίκαιη",
+     "1,43 (70%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "ουδέτερη · AS Roma 6β. (2-0-3), Frosinone 7β. (2-1-2)."
+    ],
+    [
+     "Απουσίες",
+     "Frosinone: Mario Hermoso, Gianluca Mancini, ANSA, Anthony Oyono και άλλοι 2"
+    ]
+   ],
+   "slug": "2027-01-02-as-roma-frosinone-1"
+  },
+  {
+   "id": "578acf47e3d8",
+   "category": "board_points",
+   "label": "Σημεία – Top 5",
+   "date": "2027-01-02",
+   "ko": "17:00",
+   "league": "EPL",
+   "league_name": "Premier League",
+   "home": "Nottingham Forest",
+   "away": "Fulham",
+   "sel": "Νίκη γηπεδούχου (1)",
+   "sel_code": "1",
+   "price": 1.91,
+   "p_model": 0.524,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Nottingham Forest 6β. (1-3-1), Fulham 1β. (0-1-4) — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "points",
+   "rank": 1,
+   "fair_odds": 1.91,
+   "fair_p": 0.5241,
+   "edge": 0.001,
+   "label_key": "small",
+   "label_text": "Μικρή αξία",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Στην έδρα της η Nottingham Forest θέλει να επιβάλει τον ρυθμό της απέναντι στην Fulham. Στα πέντε τελευταία ματς, η Nottingham Forest έχει μία νίκη, τρεις ισοπαλίες και μία ήττα, ενώ η Fulham ψάχνει νίκη εδώ και 10 αγώνες. Μπροστά στον κόσμο της η Nottingham Forest μετράει τρεις νίκες στα πέντε τελευταία ματς. Η τιμή είναι ελαφρώς υπέρ της επιλογής. Η φόρμα των τελευταίων 5 στηρίζει την ανάγνωση. Η έγκυρη αγορά το τιμά στο 52%, δηλαδή δίκαιη απόδοση 1,91. Απουσίες: Nottingham Forest: O. Diomande, D. Munoz, D. Ndoye, N. Savona · Fulham: O. Bobb, J. King, B. Lecomte, R. Sessegnon. Χωρίς εγγύηση: περίπου 48 στις 100 φορές αυτό δεν βγαίνει.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 1,
+     "d": 3,
+     "l": 1,
+     "gf": 6,
+     "ga": 7,
+     "cs": 1,
+     "scored_in": 3,
+     "le3": 3,
+     "ge3": 3,
+     "win_streak": 0,
+     "unbeaten": 1,
+     "winless": 2,
+     "venue": "home",
+     "vn": 5,
+     "vw": 3,
+     "vd": 1,
+     "vl": 1
+    },
+    "away": {
+     "n": 5,
+     "w": 0,
+     "d": 1,
+     "l": 4,
+     "gf": 3,
+     "ga": 13,
+     "cs": 0,
+     "scored_in": 2,
+     "le3": 3,
+     "ge3": 4,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 10,
+     "venue": "away",
+     "vn": 5,
+     "vw": 0,
+     "vd": 4,
+     "vl": 1
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Νίκη γηπεδούχου (1)"
+    ],
+    [
+     "Απόδοση",
+     "1,91"
+    ],
+    [
+     "Δίκαιη",
+     "1,91 (52%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Nottingham Forest 6β. (1-3-1), Fulham 1β. (0-1-4) — συμφωνεί."
+    ]
+   ],
+   "slug": "2027-01-02-nottingham-forest-fulham-1"
+  },
+  {
+   "id": "24c8199115b1",
+   "category": "board_points",
+   "label": "Σημεία – Top 5",
+   "date": "2027-01-02",
+   "ko": "15:00",
+   "league": "ESP2",
+   "league_name": "Segunda División",
+   "home": "Eibar",
+   "away": "Real Sociedad II",
+   "sel": "Νίκη γηπεδούχου (1)",
+   "sel_code": "1",
+   "price": 1.7,
+   "p_model": 0.591,
+   "form_status": "missing",
+   "form_line": "Φόρμα (τελ. 5): δεν υπάρχουν αρκετά πρόσφατα ματς.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "points",
+   "rank": 2,
+   "fair_odds": 1.69,
+   "fair_p": 0.5912,
+   "edge": 0.005,
+   "label_key": "small",
+   "label_text": "Μικρή αξία",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Στη Segunda División η Eibar μπαίνει στο γήπεδο με τον ρόλο του φαβορί απέναντι στην Real Sociedad II. Η τιμή είναι ελαφρώς υπέρ της επιλογής. Η φόρμα των τελευταίων 5 δεν είναι διαθέσιμη. Η έγκυρη αγορά το τιμά στο 59%, δηλαδή δίκαιη απόδοση 1,69. Χωρίς εγγύηση: περίπου 41 στις 100 φορές αυτό δεν βγαίνει.",
+   "story": null,
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Νίκη γηπεδούχου (1)"
+    ],
+    [
+     "Απόδοση",
+     "1,70"
+    ],
+    [
+     "Δίκαιη",
+     "1,69 (59%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "δεν υπάρχουν αρκετά πρόσφατα ματς."
+    ]
+   ],
+   "slug": "2027-01-02-eibar-real-sociedad-ii-1"
+  },
+  {
+   "id": "24d64a9f87c2",
+   "category": "board_points",
+   "label": "Σημεία – Top 5",
+   "date": "2027-01-02",
+   "ko": "15:00",
+   "league": "ESP",
+   "league_name": "La Liga",
+   "home": "Rayo Vallecano",
+   "away": "Atletico Madrid",
+   "sel": "Νίκη φιλοξενούμενου (2)",
+   "sel_code": "2",
+   "price": 1.72,
+   "p_model": 0.584,
+   "form_status": "contradicts",
+   "form_line": "Φόρμα (τελ. 5): Rayo Vallecano 9β. (3-0-2), Atletico Madrid 7β. (2-1-2) — αντίθετη.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "points",
+   "rank": 3,
+   "fair_odds": 1.71,
+   "fair_p": 0.5835,
+   "edge": 0.0037,
+   "label_key": "small",
+   "label_text": "Μικρή αξία",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Δύσκολη έξοδος για την Atletico Madrid στην έδρα της Rayo Vallecano, αλλά τα προγνωστικά είναι με το μέρος της. Στα πέντε τελευταία ματς, η Atletico Madrid έχει δύο νίκες, μία ισοπαλία και δύο ήττες, ενώ η Rayo Vallecano έχει τρεις νίκες και δύο ήττες. Εκτός έδρας η Atletico Madrid μετράει τέσσερις νίκες στα πέντε τελευταία ματς. Η τιμή είναι ελαφρώς υπέρ της επιλογής. Η φόρμα των τελευταίων 5 δεν στηρίζει πλήρως την επιλογή. Η έγκυρη αγορά το τιμά στο 58%, δηλαδή δίκαιη απόδοση 1,71. Απουσίες: Rayo Vallecano: A. Batalla, Luiz Felipe, F. Lejeune αμφίβολος, F. Perez αμφίβολος · Atletico Madrid: A. Baena, M. Hjulmand, A. Lookman. Ο Julián Álvarez επέστρεψε στους κανονικούς ρυθμούς και υπολογίζεται για το ματς. Πρόκειται για ντέρμπι, με ιδιαίτερη φόρτιση. Χωρίς εγγύηση: περίπου 42 στις 100 φορές αυτό δεν βγαίνει.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 3,
+     "d": 0,
+     "l": 2,
+     "gf": 6,
+     "ga": 6,
+     "cs": 1,
+     "scored_in": 3,
+     "le3": 4,
+     "ge3": 2,
+     "win_streak": 1,
+     "unbeaten": 1,
+     "winless": 0,
+     "venue": "home",
+     "vn": 5,
+     "vw": 3,
+     "vd": 0,
+     "vl": 2
+    },
+    "away": {
+     "n": 5,
+     "w": 2,
+     "d": 1,
+     "l": 2,
+     "gf": 13,
+     "ga": 12,
+     "cs": 1,
+     "scored_in": 5,
+     "le3": 2,
+     "ge3": 4,
+     "win_streak": 1,
+     "unbeaten": 2,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 4,
+     "vd": 0,
+     "vl": 1
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Νίκη φιλοξενούμενου (2)"
+    ],
+    [
+     "Απόδοση",
+     "1,72"
+    ],
+    [
+     "Δίκαιη",
+     "1,71 (58%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "δεν συμφωνεί · Rayo Vallecano 9β. (3-0-2), Atletico Madrid 7β. (2-1-2) — αντίθετη."
+    ]
+   ],
+   "slug": "2027-01-02-rayo-vallecano-atletico-madrid-2"
+  },
+  {
+   "id": "84608a65e27f",
+   "category": "board_points",
+   "label": "Σημεία – Top 5",
+   "date": "2027-01-02",
+   "ko": "14:30",
+   "league": "EPL",
+   "league_name": "Premier League",
+   "home": "Brighton",
+   "away": "Manchester United",
+   "sel": "Νίκη γηπεδούχου (1)",
+   "sel_code": "1",
+   "price": 1.82,
+   "p_model": 0.547,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Brighton 11β. (3-2-0), Manchester United 9β. (3-0-2) — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "points",
+   "rank": 4,
+   "fair_odds": 1.83,
+   "fair_p": 0.5473,
+   "edge": -0.0039,
+   "label_key": "none",
+   "label_text": "Επιλογή ημέρας",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Στην έδρα της η Brighton θέλει να επιβάλει τον ρυθμό της απέναντι στην Manchester United. Η Brighton έχει να χάσει 6 αγώνες, ενώ η Manchester United έχει τρεις νίκες και δύο ήττες στα πέντε τελευταία. Μπροστά στον κόσμο της η Brighton μετράει τέσσερις νίκες στα πέντε τελευταία ματς. Η απόδοση κάθεται κοντά στη δίκαιη τιμή· η κάρτα δείχνει τα στοιχεία για να κρίνεις. Η φόρμα των τελευταίων 5 στηρίζει την ανάγνωση. Η έγκυρη αγορά το τιμά στο 55%, δηλαδή δίκαιη απόδοση 1,83. Απουσίες: Brighton: L. Dunk, E. Ferguson, K. Mitoma, S. Tzimas και άλλοι 2 · Manchester United: C. Baleba, M. Cunha, L. Martinez, M. Mount και άλλοι 4. Χωρίς εγγύηση: περίπου 45 στις 100 φορές αυτό δεν βγαίνει.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 3,
+     "d": 2,
+     "l": 0,
+     "gf": 11,
+     "ga": 2,
+     "cs": 3,
+     "scored_in": 4,
+     "le3": 3,
+     "ge3": 3,
+     "win_streak": 0,
+     "unbeaten": 6,
+     "winless": 1,
+     "venue": "home",
+     "vn": 5,
+     "vw": 4,
+     "vd": 0,
+     "vl": 1
+    },
+    "away": {
+     "n": 5,
+     "w": 3,
+     "d": 0,
+     "l": 2,
+     "gf": 10,
+     "ga": 6,
+     "cs": 2,
+     "scored_in": 5,
+     "le3": 3,
+     "ge3": 3,
+     "win_streak": 2,
+     "unbeaten": 2,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 0,
+     "vd": 0,
+     "vl": 5
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Νίκη γηπεδούχου (1)"
+    ],
+    [
+     "Απόδοση",
+     "1,82"
+    ],
+    [
+     "Δίκαιη",
+     "1,83 (55%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Brighton 11β. (3-2-0), Manchester United 9β. (3-0-2) — συμφωνεί."
+    ],
+    [
+     "Απουσίες",
+     "Brighton: Andrey Santos, Man Utd, Lewis Dunk"
+    ]
+   ],
+   "slug": "2027-01-02-brighton-manchester-united-1"
+  },
+  {
+   "id": "9e9ecf3c65ab",
+   "category": "board_points",
+   "label": "Σημεία – Top 5",
+   "date": "2027-01-02",
+   "ko": "17:00",
+   "league": "EPL",
+   "league_name": "Premier League",
+   "home": "Brentford",
+   "away": "Crystal Palace",
+   "sel": "Νίκη γηπεδούχου (1)",
+   "sel_code": "1",
+   "price": 1.6,
+   "p_model": 0.622,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Brentford 8β. (2-2-1), Crystal Palace 6β. (1-3-1) — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "points",
+   "board": true,
+   "tier": "points",
+   "rank": 5,
+   "fair_odds": 1.61,
+   "fair_p": 0.6223,
+   "edge": -0.0044,
+   "label_key": "none",
+   "label_text": "Επιλογή ημέρας",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Η Brentford υποδέχεται την Crystal Palace για τη Premier League και ψάχνει το τρίποντο. Στα πέντε τελευταία ματς, η Brentford έχει δύο νίκες, δύο ισοπαλίες και μία ήττα, ενώ η Crystal Palace έχει μία νίκη, τρεις ισοπαλίες και μία ήττα. Η απόδοση κάθεται κοντά στη δίκαιη τιμή· η κάρτα δείχνει τα στοιχεία για να κρίνεις. Η φόρμα των τελευταίων 5 στηρίζει την ανάγνωση. Η έγκυρη αγορά το τιμά στο 62%, δηλαδή δίκαιη απόδοση 1,61. Απουσίες: Brentford: N. Collins, R. Henry, A. Hickey, M. Jensen και άλλοι 2 · Crystal Palace: H. Ahanor, D. Kamada (τιμωρία), J. Mateta, C. Riad και άλλοι 4. Χωρίς εγγύηση: περίπου 38 στις 100 φορές αυτό δεν βγαίνει.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 2,
+     "d": 2,
+     "l": 1,
+     "gf": 7,
+     "ga": 6,
+     "cs": 2,
+     "scored_in": 4,
+     "le3": 3,
+     "ge3": 2,
+     "win_streak": 1,
+     "unbeaten": 2,
+     "winless": 0,
+     "venue": "home",
+     "vn": 5,
+     "vw": 2,
+     "vd": 2,
+     "vl": 1
+    },
+    "away": {
+     "n": 5,
+     "w": 1,
+     "d": 3,
+     "l": 1,
+     "gf": 8,
+     "ga": 9,
+     "cs": 0,
+     "scored_in": 4,
+     "le3": 3,
+     "ge3": 3,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 3,
+     "venue": "away",
+     "vn": 5,
+     "vw": 0,
+     "vd": 2,
+     "vl": 3
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Νίκη γηπεδούχου (1)"
+    ],
+    [
+     "Απόδοση",
+     "1,60"
+    ],
+    [
+     "Δίκαιη",
+     "1,61 (62%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Brentford 8β. (2-2-1), Crystal Palace 6β. (1-3-1) — συμφωνεί."
+    ],
+    [
+     "Απουσίες",
+     "Crystal Palace: Mateta Remains"
+    ]
+   ],
+   "slug": "2027-01-02-brentford-crystal-palace-1"
+  },
+  {
+   "id": "531bc6fd5f70",
+   "category": "board_goals",
+   "label": "Γκολ – Top 5",
+   "date": "2027-01-02",
+   "ko": "13:30",
+   "league": "ITA",
+   "league_name": "Serie A",
+   "home": "Cagliari",
+   "away": "Genoa",
+   "sel": "Over 1.5 γκολ",
+   "sel_code": "O1.5",
+   "price": 1.5,
+   "p_model": 0.667,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Cagliari Over 1.5 σε 2/5, Genoa σε 5/5 — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "goals",
+   "rank": 1,
+   "fair_odds": 1.5,
+   "fair_p": 0.6673,
+   "edge": 0.001,
+   "label_key": "small",
+   "label_text": "Μικρή αξία",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Over με στήριξη τιμής περισσότερο από φόρμας: σε 4 από τα τελευταία 10 ματς μπήκαν τρία+ γκολ (η Cagliari 8 γκολ στα πέντε, η Genoa 15). Η τιμή είναι ελαφρώς υπέρ της επιλογής. Η φόρμα των τελευταίων 5 στηρίζει την ανάγνωση. Η έγκυρη αγορά το τιμά στο 67%, δηλαδή δίκαιη απόδοση 1,50. Απουσίες: Cagliari: K. Carlos, M. Felici, R. Kofler, J. Liteta και άλλοι 2 · Genoa: L. Colombo, Junior Messias, J. Nuredini. Χωρίς εγγύηση: περίπου 33 στις 100 φορές αυτό δεν βγαίνει.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 0,
+     "d": 1,
+     "l": 4,
+     "gf": 1,
+     "ga": 7,
+     "cs": 1,
+     "scored_in": 1,
+     "le3": 4,
+     "ge3": 1,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 5,
+     "venue": "home",
+     "vn": 5,
+     "vw": 1,
+     "vd": 2,
+     "vl": 2
+    },
+    "away": {
+     "n": 5,
+     "w": 1,
+     "d": 1,
+     "l": 3,
+     "gf": 4,
+     "ga": 11,
+     "cs": 1,
+     "scored_in": 2,
+     "le3": 3,
+     "ge3": 3,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 4,
+     "venue": "away",
+     "vn": 5,
+     "vw": 2,
+     "vd": 0,
+     "vl": 3
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Over 1.5 γκολ"
+    ],
+    [
+     "Απόδοση",
+     "1,50"
+    ],
+    [
+     "Δίκαιη",
+     "1,50 (67%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Cagliari Over 1.5 σε 2/5, Genoa σε 5/5 — συμφωνεί."
+    ],
+    [
+     "Απουσίες",
+     "Genoa: Junior Messias · Cagliari: Buongiorno, Francesco Camarda, Mina"
+    ]
+   ],
+   "slug": "2027-01-02-cagliari-genoa-o1-5"
+  },
+  {
+   "id": "cd0ea5a61675",
+   "category": "board_goals",
+   "label": "Γκολ – Top 5",
+   "date": "2027-01-02",
+   "ko": "20:00",
+   "league": "FRA2",
+   "league_name": "Ligue 2",
+   "home": "Rodez",
+   "away": "RED Star FC 93",
+   "sel": "Under 3.5 γκολ",
+   "sel_code": "U3.5",
+   "price": 1.57,
+   "p_model": 0.635,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Rodez Under 3.5 σε 3/5, RED Star FC 93 σε 3/5 — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "goals",
+   "rank": 2,
+   "fair_odds": 1.57,
+   "fair_p": 0.635,
+   "edge": -0.003,
+   "label_key": "none",
+   "label_text": "Επιλογή ημέρας",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Δεν περιμένουμε πυροτεχνήματα: σε 6 από τα τελευταία 10 ματς των δύο ομάδων μπήκαν το πολύ τρία γκολ. Η απόδοση κάθεται κοντά στη δίκαιη τιμή· η κάρτα δείχνει τα στοιχεία για να κρίνεις. Η φόρμα των τελευταίων 5 στηρίζει την ανάγνωση. Η έγκυρη αγορά το τιμά στο 64%, δηλαδή δίκαιη απόδοση 1,57. Χωρίς εγγύηση: περίπου 36 στις 100 φορές αυτό δεν βγαίνει.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 2,
+     "d": 0,
+     "l": 3,
+     "gf": 6,
+     "ga": 6,
+     "cs": 1,
+     "scored_in": 3,
+     "le3": 3,
+     "ge3": 2,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 2,
+     "venue": "home",
+     "vn": 5,
+     "vw": 1,
+     "vd": 0,
+     "vl": 4
+    },
+    "away": {
+     "n": 5,
+     "w": 2,
+     "d": 0,
+     "l": 3,
+     "gf": 6,
+     "ga": 9,
+     "cs": 1,
+     "scored_in": 4,
+     "le3": 3,
+     "ge3": 3,
+     "win_streak": 1,
+     "unbeaten": 1,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 2,
+     "vd": 0,
+     "vl": 3
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Under 3.5 γκολ"
+    ],
+    [
+     "Απόδοση",
+     "1,57"
+    ],
+    [
+     "Δίκαιη",
+     "1,57 (64%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Rodez Under 3.5 σε 3/5, RED Star FC 93 σε 3/5 — συμφωνεί."
+    ]
+   ],
+   "slug": "2027-01-02-rodez-red-star-fc-93-u3-5"
+  },
+  {
+   "id": "e3bb57a870c8",
+   "category": "board_goals",
+   "label": "Γκολ – Top 5",
+   "date": "2027-01-02",
+   "ko": "22:00",
+   "league": "FRA",
+   "league_name": "Ligue 1",
+   "home": "Toulouse",
+   "away": "Angers",
+   "sel": "Under 3.5 γκολ",
+   "sel_code": "U3.5",
+   "price": 1.53,
+   "p_model": 0.651,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Toulouse Under 3.5 σε 3/5, Angers σε 3/5 — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "goals",
+   "rank": 3,
+   "fair_odds": 1.54,
+   "fair_p": 0.6514,
+   "edge": -0.0033,
+   "label_key": "none",
+   "label_text": "Επιλογή ημέρας",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Ματς που μάλλον θα παιχτεί «κλειστό»: σε 6 από τα τελευταία 10 παιχνίδια τους τα γκολ δεν ξεπέρασαν τα τρία. Η απόδοση κάθεται κοντά στη δίκαιη τιμή· η κάρτα δείχνει τα στοιχεία για να κρίνεις. Η φόρμα των τελευταίων 5 στηρίζει την ανάγνωση. Η έγκυρη αγορά το τιμά στο 65%, δηλαδή δίκαιη απόδοση 1,54. Απουσίες: Toulouse: G. Bakhouche Piernas, S. Hidalgo, R. Nicolaisen, D. Odogu · Angers: E. Biumla, B. Diatta, M. Gernigon, J. Lefort. Χωρίς εγγύηση: περίπου 35 στις 100 φορές αυτό δεν βγαίνει.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 2,
+     "d": 2,
+     "l": 1,
+     "gf": 8,
+     "ga": 7,
+     "cs": 0,
+     "scored_in": 4,
+     "le3": 3,
+     "ge3": 2,
+     "win_streak": 0,
+     "unbeaten": 1,
+     "winless": 2,
+     "venue": "home",
+     "vn": 5,
+     "vw": 3,
+     "vd": 1,
+     "vl": 1
+    },
+    "away": {
+     "n": 5,
+     "w": 1,
+     "d": 0,
+     "l": 4,
+     "gf": 4,
+     "ga": 13,
+     "cs": 1,
+     "scored_in": 3,
+     "le3": 3,
+     "ge3": 3,
+     "win_streak": 1,
+     "unbeaten": 1,
+     "winless": 0,
+     "venue": "away",
+     "vn": 5,
+     "vw": 0,
+     "vd": 1,
+     "vl": 4
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Under 3.5 γκολ"
+    ],
+    [
+     "Απόδοση",
+     "1,53"
+    ],
+    [
+     "Δίκαιη",
+     "1,54 (65%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Toulouse Under 3.5 σε 3/5, Angers σε 3/5 — συμφωνεί."
+    ]
+   ],
+   "slug": "2027-01-02-toulouse-angers-u3-5"
+  },
+  {
+   "id": "78a4c3aa99c4",
+   "category": "board_goals",
+   "label": "Γκολ – Top 5",
+   "date": "2027-01-02",
+   "ko": "14:30",
+   "league": "SCO",
+   "league_name": "Scottish Premiership",
+   "home": "Dundee",
+   "away": "Dundee Utd",
+   "sel": "Under 3.5 γκολ",
+   "sel_code": "U3.5",
+   "price": 1.5,
+   "p_model": 0.663,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): Dundee Under 3.5 σε 3/5, Dundee Utd σε 3/5 — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "goals",
+   "rank": 4,
+   "fair_odds": 1.51,
+   "fair_p": 0.6629,
+   "edge": -0.0057,
+   "label_key": "none",
+   "label_text": "Επιλογή ημέρας",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Ματς που μάλλον θα παιχτεί «κλειστό»: σε 6 από τα τελευταία 10 παιχνίδια τους τα γκολ δεν ξεπέρασαν τα τρία. Η απόδοση κάθεται κοντά στη δίκαιη τιμή· η κάρτα δείχνει τα στοιχεία για να κρίνεις. Η φόρμα των τελευταίων 5 στηρίζει την ανάγνωση. Η έγκυρη αγορά το τιμά στο 66%, δηλαδή δίκαιη απόδοση 1,51. Χωρίς εγγύηση: περίπου 34 στις 100 φορές αυτό δεν βγαίνει.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 2,
+     "d": 0,
+     "l": 3,
+     "gf": 5,
+     "ga": 10,
+     "cs": 1,
+     "scored_in": 3,
+     "le3": 3,
+     "ge3": 3,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 1,
+     "venue": "home",
+     "vn": 5,
+     "vw": 3,
+     "vd": 0,
+     "vl": 2
+    },
+    "away": {
+     "n": 5,
+     "w": 2,
+     "d": 0,
+     "l": 3,
+     "gf": 5,
+     "ga": 10,
+     "cs": 1,
+     "scored_in": 3,
+     "le3": 3,
+     "ge3": 3,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 1,
+     "venue": "away",
+     "vn": 5,
+     "vw": 0,
+     "vd": 0,
+     "vl": 5
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Under 3.5 γκολ"
+    ],
+    [
+     "Απόδοση",
+     "1,50"
+    ],
+    [
+     "Δίκαιη",
+     "1,51 (66%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "Dundee Under 3.5 σε 3/5, Dundee Utd σε 3/5 — συμφωνεί."
+    ]
+   ],
+   "slug": "2027-01-02-dundee-dundee-utd-u3-5"
+  },
+  {
+   "id": "55da009ffd4d",
+   "category": "board_goals",
+   "label": "Γκολ – Top 5",
+   "date": "2027-01-02",
+   "ko": "19:00",
+   "league": "ITA",
+   "league_name": "Serie A",
+   "home": "AS Roma",
+   "away": "Frosinone",
+   "sel": "Over 3.5 γκολ",
+   "sel_code": "O3.5",
+   "price": 1.47,
+   "p_model": 0.675,
+   "form_status": "agrees",
+   "form_line": "Φόρμα (τελ. 5): AS Roma Over 3.5 σε 2/5, Frosinone σε 4/5 — συμφωνεί.",
+   "pattern": null,
+   "model_agrees": null,
+   "section": "goals",
+   "board": true,
+   "tier": "goals",
+   "rank": 5,
+   "fair_odds": 1.48,
+   "fair_p": 0.6746,
+   "edge": -0.0083,
+   "label_key": "none",
+   "label_text": "Επιλογή ημέρας",
+   "stake_units": null,
+   "estimated": false,
+   "fair_from_tipsaudit": false,
+   "price_is_market_avg": false,
+   "badges": [],
+   "why": "Οι δύο ομάδες ανοίγουν τα ματς τους: σε 9 από τα τελευταία 10 είδαμε τουλάχιστον τρία γκολ. Η επίθεση της Frosinone έχει 13 γκολ στα πέντε τελευταία. Η απόδοση κάθεται κοντά στη δίκαιη τιμή· η κάρτα δείχνει τα στοιχεία για να κρίνεις. Η φόρμα των τελευταίων 5 στηρίζει την ανάγνωση. Η έγκυρη αγορά το τιμά στο 67%, δηλαδή δίκαιη απόδοση 1,48. Απουσίες: AS Roma: M. Hermoso, G. Mancini, N. Molina αμφίβολος · Frosinone: O. Fayed, A. Oyono. Χωρίς εγγύηση: περίπου 33 στις 100 φορές αυτό δεν βγαίνει.",
+   "story": {
+    "home": {
+     "n": 5,
+     "w": 2,
+     "d": 0,
+     "l": 3,
+     "gf": 10,
+     "ga": 7,
+     "cs": 1,
+     "scored_in": 3,
+     "le3": 3,
+     "ge3": 4,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 3,
+     "venue": "home",
+     "vn": 5,
+     "vw": 4,
+     "vd": 0,
+     "vl": 1
+    },
+    "away": {
+     "n": 5,
+     "w": 2,
+     "d": 1,
+     "l": 2,
+     "gf": 13,
+     "ga": 17,
+     "cs": 1,
+     "scored_in": 5,
+     "le3": 1,
+     "ge3": 5,
+     "win_streak": 0,
+     "unbeaten": 0,
+     "winless": 1,
+     "venue": "away",
+     "vn": 5,
+     "vw": 1,
+     "vd": 1,
+     "vl": 3
+    }
+   },
+   "not_recommended": false,
+   "facts": [
+    [
+     "Επιλογή",
+     "Over 3.5 γκολ"
+    ],
+    [
+     "Απόδοση",
+     "1,47"
+    ],
+    [
+     "Δίκαιη",
+     "1,48 (67%)"
+    ],
+    [
+     "Φόρμα (τελ. 5)",
+     "AS Roma Over 3.5 σε 2/5, Frosinone σε 4/5 — συμφωνεί."
+    ],
+    [
+     "Απουσίες",
+     "Frosinone: Mario Hermoso, Gianluca Mancini, ANSA, Anthony Oyono και άλλοι 2"
+    ]
+   ],
+   "slug": "2027-01-02-as-roma-frosinone-o3-5"
+  }
+ ],
+ "generator": "llm",
+ "model": "cloudflare:@cf/qwen/qwen3.8-27b",
+ "board_intro": "Η μέρα έχει 2 ευκαιρίες με απόδοση που πληρώνει καθαρά παραπάνω απ' ό,τι αξίζει. Στο επίκεντρο: Motherwell – ST Johnstone (Under 3.5 γκολ) · Grenoble – Sochaux (Under 2.5 γκολ) · AS Roma – Frosinone (Νίκη γηπεδούχου (1)).",
+ "facts": {
+  "7de232bc6527": [
+   [
+    "Επιλογή",
+    "Under 3.5 γκολ"
+   ],
+   [
+    "Απόδοση",
+    "1,42"
+   ],
+   [
+    "Δίκαιη",
+    "1,38 (72%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Motherwell Under 3.5 σε 5/5, ST Johnstone σε 1/5 — συμφωνεί."
+   ]
+  ],
+  "e0876e971b75": [
+   [
+    "Επιλογή",
+    "Under 2.5 γκολ"
+   ],
+   [
+    "Απόδοση",
+    "1,65"
+   ],
+   [
+    "Δίκαιη",
+    "1,61 (62%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Grenoble Under 2.5 σε 2/5 (μ.ό. 2.8 γκολ), Sochaux σε 4/5 (μ.ό. 1.6 γκολ) — συμφωνεί."
+   ],
+   [
+    "Απουσίες",
+    "Grenoble: Ange-Loïc N'Gatta"
+   ]
+  ],
+  "05b4501de1dc": [
+   [
+    "Επιλογή",
+    "Νίκη γηπεδούχου (1)"
+   ],
+   [
+    "Απόδοση",
+    "1,45"
+   ],
+   [
+    "Δίκαιη",
+    "1,43 (70%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "ουδέτερη · AS Roma 6β. (2-0-3), Frosinone 7β. (2-1-2)."
+   ],
+   [
+    "Απουσίες",
+    "Frosinone: Mario Hermoso, Gianluca Mancini, ANSA, Anthony Oyono και άλλοι 2"
+   ]
+  ],
+  "578acf47e3d8": [
+   [
+    "Επιλογή",
+    "Νίκη γηπεδούχου (1)"
+   ],
+   [
+    "Απόδοση",
+    "1,91"
+   ],
+   [
+    "Δίκαιη",
+    "1,91 (52%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Nottingham Forest 6β. (1-3-1), Fulham 1β. (0-1-4) — συμφωνεί."
+   ]
+  ],
+  "24c8199115b1": [
+   [
+    "Επιλογή",
+    "Νίκη γηπεδούχου (1)"
+   ],
+   [
+    "Απόδοση",
+    "1,70"
+   ],
+   [
+    "Δίκαιη",
+    "1,69 (59%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "δεν υπάρχουν αρκετά πρόσφατα ματς."
+   ]
+  ],
+  "24d64a9f87c2": [
+   [
+    "Επιλογή",
+    "Νίκη φιλοξενούμενου (2)"
+   ],
+   [
+    "Απόδοση",
+    "1,72"
+   ],
+   [
+    "Δίκαιη",
+    "1,71 (58%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "δεν συμφωνεί · Rayo Vallecano 9β. (3-0-2), Atletico Madrid 7β. (2-1-2) — αντίθετη."
+   ]
+  ],
+  "84608a65e27f": [
+   [
+    "Επιλογή",
+    "Νίκη γηπεδούχου (1)"
+   ],
+   [
+    "Απόδοση",
+    "1,82"
+   ],
+   [
+    "Δίκαιη",
+    "1,83 (55%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Brighton 11β. (3-2-0), Manchester United 9β. (3-0-2) — συμφωνεί."
+   ],
+   [
+    "Απουσίες",
+    "Brighton: Andrey Santos, Man Utd, Lewis Dunk"
+   ]
+  ],
+  "9e9ecf3c65ab": [
+   [
+    "Επιλογή",
+    "Νίκη γηπεδούχου (1)"
+   ],
+   [
+    "Απόδοση",
+    "1,60"
+   ],
+   [
+    "Δίκαιη",
+    "1,61 (62%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Brentford 8β. (2-2-1), Crystal Palace 6β. (1-3-1) — συμφωνεί."
+   ],
+   [
+    "Απουσίες",
+    "Crystal Palace: Mateta Remains"
+   ]
+  ],
+  "531bc6fd5f70": [
+   [
+    "Επιλογή",
+    "Over 1.5 γκολ"
+   ],
+   [
+    "Απόδοση",
+    "1,50"
+   ],
+   [
+    "Δίκαιη",
+    "1,50 (67%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Cagliari Over 1.5 σε 2/5, Genoa σε 5/5 — συμφωνεί."
+   ],
+   [
+    "Απουσίες",
+    "Genoa: Junior Messias · Cagliari: Buongiorno, Francesco Camarda, Mina"
+   ]
+  ],
+  "cd0ea5a61675": [
+   [
+    "Επιλογή",
+    "Under 3.5 γκολ"
+   ],
+   [
+    "Απόδοση",
+    "1,57"
+   ],
+   [
+    "Δίκαιη",
+    "1,57 (64%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Rodez Under 3.5 σε 3/5, RED Star FC 93 σε 3/5 — συμφωνεί."
+   ]
+  ],
+  "e3bb57a870c8": [
+   [
+    "Επιλογή",
+    "Under 3.5 γκολ"
+   ],
+   [
+    "Απόδοση",
+    "1,53"
+   ],
+   [
+    "Δίκαιη",
+    "1,54 (65%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Toulouse Under 3.5 σε 3/5, Angers σε 3/5 — συμφωνεί."
+   ]
+  ],
+  "78a4c3aa99c4": [
+   [
+    "Επιλογή",
+    "Under 3.5 γκολ"
+   ],
+   [
+    "Απόδοση",
+    "1,50"
+   ],
+   [
+    "Δίκαιη",
+    "1,51 (66%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "Dundee Under 3.5 σε 3/5, Dundee Utd σε 3/5 — συμφωνεί."
+   ]
+  ],
+  "55da009ffd4d": [
+   [
+    "Επιλογή",
+    "Over 3.5 γκολ"
+   ],
+   [
+    "Απόδοση",
+    "1,47"
+   ],
+   [
+    "Δίκαιη",
+    "1,48 (67%)"
+   ],
+   [
+    "Φόρμα (τελ. 5)",
+    "AS Roma Over 3.5 σε 2/5, Frosinone σε 4/5 — συμφωνεί."
+   ],
+   [
+    "Απουσίες",
+    "Frosinone: Mario Hermoso, Gianluca Mancini, ANSA, Anthony Oyono και άλλοι 2"
+   ]
+  ]
+ }
+}
